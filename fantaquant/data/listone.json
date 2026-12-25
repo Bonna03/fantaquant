@@ -1,0 +1,10108 @@
+{
+  "meta": {
+    "schema_version": "1.0",
+    "season": "2026/27",
+    "generated_at": "2026-12-24T15:56:26Z",
+    "source_file": "Quotazioni_Fantacalcio_Stagione_2026_27.xlsx",
+    "total_players": 544,
+    "total_sold": 64,
+    "teams_count": 20,
+    "teams": [
+      "Atalanta",
+      "Bologna",
+      "Cagliari",
+      "Como",
+      "Fiorentina",
+      "Frosinone",
+      "Genoa",
+      "Inter",
+      "Juventus",
+      "Lazio",
+      "Lecce",
+      "Milan",
+      "Monza",
+      "Napoli",
+      "Parma",
+      "Roma",
+      "Sassuolo",
+      "Torino",
+      "Udinese",
+      "Venezia"
+    ],
+    "counts_by_role": {
+      "P": 66,
+      "D": 193,
+      "C": 195,
+      "A": 90
+    },
+    "counts_by_tier": {
+      "Top": 32,
+      "Semitop": 58,
+      "Titolare": 162,
+      "Scommessa": 196,
+      "Riserva": 96
+    }
+  },
+  "players": [
+    {
+      "id": 6482,
+      "name": "Mandas",
+      "search_key": "mandas",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Lazio",
+      "qt_a": 19,
+      "qt_i": 9,
+      "diff": 10,
+      "fvm": 68,
+      "base_price_500": 34,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 4312,
+      "name": "Maignan",
+      "search_key": "maignan",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Milan",
+      "qt_a": 14,
+      "qt_i": 15,
+      "diff": -1,
+      "fvm": 58,
+      "base_price_500": 29,
+      "trend": "stable",
+      "tier": "Top"
+    },
+    {
+      "id": 6966,
+      "name": "Butez",
+      "search_key": "butez",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Como",
+      "qt_a": 15,
+      "qt_i": 16,
+      "diff": -1,
+      "fvm": 57,
+      "base_price_500": 28,
+      "trend": "stable",
+      "tier": "Top"
+    },
+    {
+      "id": 5841,
+      "name": "Svilar",
+      "search_key": "svilar",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Roma",
+      "qt_a": 13,
+      "qt_i": 18,
+      "diff": -5,
+      "fvm": 55,
+      "base_price_500": 28,
+      "trend": "down",
+      "tier": "Top"
+    },
+    {
+      "id": 4964,
+      "name": "Vicario",
+      "search_key": "vicario",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Juventus",
+      "qt_a": 13,
+      "qt_i": 16,
+      "diff": -3,
+      "fvm": 51,
+      "base_price_500": 26,
+      "trend": "down",
+      "tier": "Top"
+    },
+    {
+      "id": 133,
+      "name": "Skorupski",
+      "search_key": "skorupski",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Bologna",
+      "qt_a": 16,
+      "qt_i": 10,
+      "diff": 6,
+      "fvm": 29,
+      "base_price_500": 14,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 4360,
+      "name": "Caprile",
+      "search_key": "caprile",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Cagliari",
+      "qt_a": 13,
+      "qt_i": 9,
+      "diff": 4,
+      "fvm": 26,
+      "base_price_500": 13,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5116,
+      "name": "Martinez Jo.",
+      "search_key": "martinez jo",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Inter",
+      "qt_a": 8,
+      "qt_i": 17,
+      "diff": -9,
+      "fvm": 25,
+      "base_price_500": 12,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 2170,
+      "name": "Milinkovic-Savic V.",
+      "search_key": "milinkovic savic v",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Napoli",
+      "qt_a": 13,
+      "qt_i": 5,
+      "diff": 8,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 4431,
+      "name": "Carnesecchi",
+      "search_key": "carnesecchi",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Atalanta",
+      "qt_a": 10,
+      "qt_i": 16,
+      "diff": -6,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 572,
+      "name": "Meret",
+      "search_key": "meret",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Napoli",
+      "qt_a": 6,
+      "qt_i": 11,
+      "diff": -5,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6415,
+      "name": "Palmisani",
+      "search_key": "palmisani",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Frosinone",
+      "qt_a": 8,
+      "qt_i": 4,
+      "diff": 4,
+      "fvm": 16,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 2814,
+      "name": "Provedel",
+      "search_key": "provedel",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Inter",
+      "qt_a": 7,
+      "qt_i": 2,
+      "diff": 5,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 4,
+      "name": "Sportiello",
+      "search_key": "sportiello",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Atalanta",
+      "qt_a": 3,
+      "qt_i": 1,
+      "diff": 2,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7411,
+      "name": "Daffara",
+      "search_key": "daffara",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Parma",
+      "qt_a": 11,
+      "qt_i": 7,
+      "diff": 4,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6248,
+      "name": "Stankovic F.",
+      "search_key": "stankovic f",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Venezia",
+      "qt_a": 11,
+      "qt_i": 6,
+      "diff": 5,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6534,
+      "name": "Perri",
+      "search_key": "perri",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Torino",
+      "qt_a": 9,
+      "qt_i": 9,
+      "diff": 0,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7332,
+      "name": "Bijlow",
+      "search_key": "bijlow",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Genoa",
+      "qt_a": 8,
+      "qt_i": 8,
+      "diff": 0,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2134,
+      "name": "Falcone",
+      "search_key": "falcone",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Lecce",
+      "qt_a": 7,
+      "qt_i": 8,
+      "diff": -1,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4236,
+      "name": "Muric",
+      "search_key": "muric",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 6,
+      "qt_i": 7,
+      "diff": -1,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6462,
+      "name": "Okoye",
+      "search_key": "okoye",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Udinese",
+      "qt_a": 6,
+      "qt_i": 9,
+      "diff": -3,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4485,
+      "name": "Thiam",
+      "search_key": "thiam",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Monza",
+      "qt_a": 4,
+      "qt_i": 5,
+      "diff": -1,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2521,
+      "name": "De Gea",
+      "search_key": "de gea",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 4,
+      "qt_i": 13,
+      "diff": -9,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 610,
+      "name": "Gollini",
+      "search_key": "gollini",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Roma",
+      "qt_a": 6,
+      "qt_i": 1,
+      "diff": 5,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6344,
+      "name": "Sanchez Ro.",
+      "search_key": "sanchez ro",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Como",
+      "qt_a": 5,
+      "qt_i": 8,
+      "diff": -3,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6662,
+      "name": "Corvi",
+      "search_key": "corvi",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Parma",
+      "qt_a": 4,
+      "qt_i": 1,
+      "diff": 3,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7301,
+      "name": "Tornqvist",
+      "search_key": "tornqvist",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Monza",
+      "qt_a": 4,
+      "qt_i": 1,
+      "diff": 3,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6403,
+      "name": "Christensen O.",
+      "search_key": "christensen o",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7172,
+      "name": "Pessina Mas.",
+      "search_key": "pessina mas",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Bologna",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 4867,
+      "name": "Turati",
+      "search_key": "turati",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 4468,
+      "name": "Bleve",
+      "search_key": "bleve",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Lecce",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 2845,
+      "name": "Contini",
+      "search_key": "contini",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Napoli",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7048,
+      "name": "De Marzi",
+      "search_key": "de marzi",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Roma",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7463,
+      "name": "Desplanches",
+      "search_key": "desplanches",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Frosinone",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 1926,
+      "name": "Di Gennaro",
+      "search_key": "di gennaro",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Inter",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 2874,
+      "name": "Ghidotti",
+      "search_key": "ghidotti",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Parma",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7603,
+      "name": "Grabara",
+      "search_key": "grabara",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Juventus",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6671,
+      "name": "Grandi",
+      "search_key": "grandi",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Venezia",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7533,
+      "name": "Happonen",
+      "search_key": "happonen",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Bologna",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 158,
+      "name": "Lezzerini",
+      "search_key": "lezzerini",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7466,
+      "name": "Lolic",
+      "search_key": "lolic",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Frosinone",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7457,
+      "name": "Mascardi",
+      "search_key": "mascardi",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Torino",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 4957,
+      "name": "Montipò",
+      "search_key": "montipo",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Venezia",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7337,
+      "name": "Motta",
+      "search_key": "motta",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Lazio",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7611,
+      "name": "Mrozek",
+      "search_key": "mrozek",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Udinese",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 283,
+      "name": "Neto",
+      "search_key": "neto",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Juventus",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 543,
+      "name": "Padelli",
+      "search_key": "padelli",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Udinese",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7557,
+      "name": "Penev",
+      "search_key": "penev",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Lecce",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 1930,
+      "name": "Pinsoglio",
+      "search_key": "pinsoglio",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Juventus",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7560,
+      "name": "Pisseri",
+      "search_key": "pisseri",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Frosinone",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7626,
+      "name": "Pompei",
+      "search_key": "pompei",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Atalanta",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7531,
+      "name": "Pozzi",
+      "search_key": "pozzi",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Venezia",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 3,
+      "name": "Radunovic",
+      "search_key": "radunovic",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Cagliari",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7534,
+      "name": "Renzetti",
+      "search_key": "renzetti",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Lazio",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 4518,
+      "name": "Russo A.",
+      "search_key": "russo a",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 2127,
+      "name": "Satalino",
+      "search_key": "satalino",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6650,
+      "name": "Sherri",
+      "search_key": "sherri",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Cagliari",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7363,
+      "name": "Siviero",
+      "search_key": "siviero",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Torino",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 219,
+      "name": "Sommariva",
+      "search_key": "sommariva",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Genoa",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7653,
+      "name": "Sonzogni",
+      "search_key": "sonzogni",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Atalanta",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6569,
+      "name": "Stolz",
+      "search_key": "stolz",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Genoa",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7475,
+      "name": "Strajnar",
+      "search_key": "strajnar",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Monza",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 2815,
+      "name": "Terracciano",
+      "search_key": "terracciano",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Milan",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6813,
+      "name": "Torriani",
+      "search_key": "torriani",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Milan",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6125,
+      "name": "Vasquez D.",
+      "search_key": "vasquez d",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Roma",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 2809,
+      "name": "Vigorito",
+      "search_key": "vigorito",
+      "role": "P",
+      "roles_mantra": [
+        "Por"
+      ],
+      "team": "Como",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 254,
+      "name": "Dimarco",
+      "search_key": "dimarco",
+      "role": "D",
+      "roles_mantra": [
+        "E",
+        "W"
+      ],
+      "team": "Inter",
+      "qt_a": 19,
+      "qt_i": 32,
+      "diff": -13,
+      "fvm": 130,
+      "base_price_500": 65,
+      "trend": "down",
+      "tier": "Top"
+    },
+    {
+      "id": 6869,
+      "name": "Ramon",
+      "search_key": "ramon",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Como",
+      "qt_a": 23,
+      "qt_i": 10,
+      "diff": 13,
+      "fvm": 102,
+      "base_price_500": 51,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 7181,
+      "name": "Wesley",
+      "search_key": "wesley",
+      "role": "D",
+      "roles_mantra": [
+        "E"
+      ],
+      "team": "Roma",
+      "qt_a": 20,
+      "qt_i": 17,
+      "diff": 3,
+      "fvm": 90,
+      "base_price_500": 45,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 5620,
+      "name": "Tavares N.",
+      "search_key": "tavares n",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Lazio",
+      "qt_a": 17,
+      "qt_i": 6,
+      "diff": 11,
+      "fvm": 80,
+      "base_price_500": 40,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 2788,
+      "name": "Bremer",
+      "search_key": "bremer",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Juventus",
+      "qt_a": 19,
+      "qt_i": 15,
+      "diff": 4,
+      "fvm": 75,
+      "base_price_500": 38,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 4734,
+      "name": "Miranda J.",
+      "search_key": "miranda j",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Bologna",
+      "qt_a": 17,
+      "qt_i": 8,
+      "diff": 9,
+      "fvm": 44,
+      "base_price_500": 22,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 5022,
+      "name": "Pavlovic",
+      "search_key": "pavlovic",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Milan",
+      "qt_a": 11,
+      "qt_i": 14,
+      "diff": -3,
+      "fvm": 43,
+      "base_price_500": 22,
+      "trend": "down",
+      "tier": "Top"
+    },
+    {
+      "id": 4807,
+      "name": "Hermoso",
+      "search_key": "hermoso",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Roma",
+      "qt_a": 15,
+      "qt_i": 10,
+      "diff": 5,
+      "fvm": 40,
+      "base_price_500": 20,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 4409,
+      "name": "Rrahmani",
+      "search_key": "rrahmani",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Napoli",
+      "qt_a": 11,
+      "qt_i": 14,
+      "diff": -3,
+      "fvm": 38,
+      "base_price_500": 19,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6821,
+      "name": "Hainaut",
+      "search_key": "hainaut",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Venezia",
+      "qt_a": 16,
+      "qt_i": 3,
+      "diff": 13,
+      "fvm": 37,
+      "base_price_500": 18,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6727,
+      "name": "Couto",
+      "search_key": "couto",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Como",
+      "qt_a": 12,
+      "qt_i": 8,
+      "diff": 4,
+      "fvm": 35,
+      "base_price_500": 18,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6531,
+      "name": "Jimenez A.",
+      "search_key": "jimenez a",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 15,
+      "qt_i": 8,
+      "diff": 7,
+      "fvm": 33,
+      "base_price_500": 16,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 4998,
+      "name": "Molina N.",
+      "search_key": "molina n",
+      "role": "D",
+      "roles_mantra": [
+        "E"
+      ],
+      "team": "Roma",
+      "qt_a": 13,
+      "qt_i": 18,
+      "diff": -5,
+      "fvm": 32,
+      "base_price_500": 16,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7012,
+      "name": "Provstgaard",
+      "search_key": "provstgaard",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Lazio",
+      "qt_a": 13,
+      "qt_i": 3,
+      "diff": 10,
+      "fvm": 31,
+      "base_price_500": 16,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7131,
+      "name": "Floriani Mussolini",
+      "search_key": "floriani mussolini",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Lazio",
+      "qt_a": 13,
+      "qt_i": 3,
+      "diff": 10,
+      "fvm": 30,
+      "base_price_500": 15,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7485,
+      "name": "Mangas",
+      "search_key": "mangas",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Monza",
+      "qt_a": 16,
+      "qt_i": 6,
+      "diff": 10,
+      "fvm": 28,
+      "base_price_500": 14,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 2120,
+      "name": "Bastoni",
+      "search_key": "bastoni",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Inter",
+      "qt_a": 10,
+      "qt_i": 14,
+      "diff": -4,
+      "fvm": 28,
+      "base_price_500": 14,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 2296,
+      "name": "Mancini",
+      "search_key": "mancini",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Roma",
+      "qt_a": 9,
+      "qt_i": 15,
+      "diff": -6,
+      "fvm": 26,
+      "base_price_500": 13,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5877,
+      "name": "Carlos Augusto",
+      "search_key": "carlos augusto",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Ds",
+        "E"
+      ],
+      "team": "Inter",
+      "qt_a": 16,
+      "qt_i": 7,
+      "diff": 9,
+      "fvm": 25,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5833,
+      "name": "Gila",
+      "search_key": "gila",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Milan",
+      "qt_a": 16,
+      "qt_i": 12,
+      "diff": 4,
+      "fvm": 25,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7599,
+      "name": "Lulli",
+      "search_key": "lulli",
+      "role": "D",
+      "roles_mantra": [
+        "E"
+      ],
+      "team": "Roma",
+      "qt_a": 13,
+      "qt_i": 1,
+      "diff": 12,
+      "fvm": 25,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 4705,
+      "name": "Balerdi",
+      "search_key": "balerdi",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Roma",
+      "qt_a": 16,
+      "qt_i": 6,
+      "diff": 10,
+      "fvm": 24,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 4317,
+      "name": "Ndicka",
+      "search_key": "ndicka",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Roma",
+      "qt_a": 11,
+      "qt_i": 13,
+      "diff": -2,
+      "fvm": 23,
+      "base_price_500": 12,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6217,
+      "name": "Bisseck",
+      "search_key": "bisseck",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Inter",
+      "qt_a": 12,
+      "qt_i": 11,
+      "diff": 1,
+      "fvm": 22,
+      "base_price_500": 11,
+      "trend": "stable",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6867,
+      "name": "Valle",
+      "search_key": "valle",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Como",
+      "qt_a": 8,
+      "qt_i": 6,
+      "diff": 2,
+      "fvm": 22,
+      "base_price_500": 11,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4976,
+      "name": "Kalulu",
+      "search_key": "kalulu",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Juventus",
+      "qt_a": 9,
+      "qt_i": 13,
+      "diff": -4,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4887,
+      "name": "Bellanova",
+      "search_key": "bellanova",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Atalanta",
+      "qt_a": 7,
+      "qt_i": 6,
+      "diff": 1,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6664,
+      "name": "Delprato",
+      "search_key": "delprato",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Dd",
+        "E"
+      ],
+      "team": "Parma",
+      "qt_a": 6,
+      "qt_i": 8,
+      "diff": -2,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5750,
+      "name": "Ostigard",
+      "search_key": "ostigard",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Genoa",
+      "qt_a": 6,
+      "qt_i": 11,
+      "diff": -5,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5862,
+      "name": "Valeri",
+      "search_key": "valeri",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Parma",
+      "qt_a": 8,
+      "qt_i": 8,
+      "diff": 0,
+      "fvm": 18,
+      "base_price_500": 9,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5641,
+      "name": "Chalobah T.",
+      "search_key": "chalobah t",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Como",
+      "qt_a": 7,
+      "qt_i": 9,
+      "diff": -2,
+      "fvm": 18,
+      "base_price_500": 9,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7414,
+      "name": "Kaiki",
+      "search_key": "kaiki",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Como",
+      "qt_a": 15,
+      "qt_i": 7,
+      "diff": 8,
+      "fvm": 17,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4751,
+      "name": "Tomori",
+      "search_key": "tomori",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Milan",
+      "qt_a": 12,
+      "qt_i": 7,
+      "diff": 5,
+      "fvm": 17,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5526,
+      "name": "Scalvini",
+      "search_key": "scalvini",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Atalanta",
+      "qt_a": 5,
+      "qt_i": 10,
+      "diff": -5,
+      "fvm": 17,
+      "base_price_500": 8,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6021,
+      "name": "Abankwah",
+      "search_key": "abankwah",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Udinese",
+      "qt_a": 12,
+      "qt_i": 1,
+      "diff": 11,
+      "fvm": 16,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6989,
+      "name": "Tiago Gabriel",
+      "search_key": "tiago gabriel",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Lecce",
+      "qt_a": 11,
+      "qt_i": 7,
+      "diff": 4,
+      "fvm": 16,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4159,
+      "name": "Akanji",
+      "search_key": "akanji",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Inter",
+      "qt_a": 9,
+      "qt_i": 16,
+      "diff": -7,
+      "fvm": 16,
+      "base_price_500": 8,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5739,
+      "name": "De Winter",
+      "search_key": "de winter",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Milan",
+      "qt_a": 8,
+      "qt_i": 3,
+      "diff": 5,
+      "fvm": 16,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7220,
+      "name": "Belghali",
+      "search_key": "belghali",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Torino",
+      "qt_a": 13,
+      "qt_i": 7,
+      "diff": 6,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2816,
+      "name": "Di Lorenzo",
+      "search_key": "di lorenzo",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Napoli",
+      "qt_a": 10,
+      "qt_i": 12,
+      "diff": -2,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6672,
+      "name": "Idzes",
+      "search_key": "idzes",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 6,
+      "qt_i": 7,
+      "diff": -1,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5514,
+      "name": "Vasquez",
+      "search_key": "vasquez",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Genoa",
+      "qt_a": 5,
+      "qt_i": 9,
+      "diff": -4,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6238,
+      "name": "Oyono A.",
+      "search_key": "oyono a",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Frosinone",
+      "qt_a": 13,
+      "qt_i": 5,
+      "diff": 8,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7469,
+      "name": "Bracaglia",
+      "search_key": "bracaglia",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 11,
+      "qt_i": 5,
+      "diff": 6,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5838,
+      "name": "Birindelli",
+      "search_key": "birindelli",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Monza",
+      "qt_a": 8,
+      "qt_i": 4,
+      "diff": 4,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4925,
+      "name": "Carboni A.",
+      "search_key": "carboni a",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Monza",
+      "qt_a": 6,
+      "qt_i": 3,
+      "diff": 3,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5982,
+      "name": "Spence",
+      "search_key": "spence",
+      "role": "D",
+      "roles_mantra": [
+        "E"
+      ],
+      "team": "Inter",
+      "qt_a": 6,
+      "qt_i": 12,
+      "diff": -6,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7268,
+      "name": "Rodriguez Ju.",
+      "search_key": "rodriguez ju",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Cagliari",
+      "qt_a": 5,
+      "qt_i": 3,
+      "diff": 2,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4177,
+      "name": "Pavard",
+      "search_key": "pavard",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Inter",
+      "qt_a": 3,
+      "qt_i": 6,
+      "diff": -3,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5498,
+      "name": "Casale",
+      "search_key": "casale",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Bologna",
+      "qt_a": 12,
+      "qt_i": 3,
+      "diff": 9,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5675,
+      "name": "Theate",
+      "search_key": "theate",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Bologna",
+      "qt_a": 11,
+      "qt_i": 8,
+      "diff": 3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4433,
+      "name": "Zortea",
+      "search_key": "zortea",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Bologna",
+      "qt_a": 9,
+      "qt_i": 6,
+      "diff": 3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6642,
+      "name": "Coco",
+      "search_key": "coco",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Torino",
+      "qt_a": 8,
+      "qt_i": 7,
+      "diff": 1,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6893,
+      "name": "Kempf",
+      "search_key": "kempf",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Como",
+      "qt_a": 8,
+      "qt_i": 5,
+      "diff": 3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7238,
+      "name": "Kouadio",
+      "search_key": "kouadio",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Monza",
+      "qt_a": 8,
+      "qt_i": 3,
+      "diff": 5,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5520,
+      "name": "Cambiaso",
+      "search_key": "cambiaso",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Juventus",
+      "qt_a": 6,
+      "qt_i": 9,
+      "diff": -3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6956,
+      "name": "Solet",
+      "search_key": "solet",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Udinese",
+      "qt_a": 6,
+      "qt_i": 13,
+      "diff": -7,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7274,
+      "name": "Zè Pedro",
+      "search_key": "ze pedro",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Cagliari",
+      "qt_a": 5,
+      "qt_i": 5,
+      "diff": 0,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5701,
+      "name": "Obert",
+      "search_key": "obert",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Ds",
+        "E"
+      ],
+      "team": "Cagliari",
+      "qt_a": 4,
+      "qt_i": 7,
+      "diff": -3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5555,
+      "name": "Kamara H.",
+      "search_key": "kamara h",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Udinese",
+      "qt_a": 14,
+      "qt_i": 6,
+      "diff": 8,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2525,
+      "name": "Darmian",
+      "search_key": "darmian",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Dd",
+        "E"
+      ],
+      "team": "Bologna",
+      "qt_a": 9,
+      "qt_i": 3,
+      "diff": 6,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6320,
+      "name": "Doekhi",
+      "search_key": "doekhi",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Lazio",
+      "qt_a": 8,
+      "qt_i": 7,
+      "diff": 1,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4502,
+      "name": "Gallo",
+      "search_key": "gallo",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Lecce",
+      "qt_a": 7,
+      "qt_i": 6,
+      "diff": 1,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 1852,
+      "name": "Spinazzola",
+      "search_key": "spinazzola",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Napoli",
+      "qt_a": 6,
+      "qt_i": 8,
+      "diff": -2,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4994,
+      "name": "Vojvoda",
+      "search_key": "vojvoda",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Udinese",
+      "qt_a": 5,
+      "qt_i": 8,
+      "diff": -3,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7525,
+      "name": "Diawara S.",
+      "search_key": "diawara s",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Milan",
+      "qt_a": 4,
+      "qt_i": 2,
+      "diff": 2,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 256,
+      "name": "Juan Jesus",
+      "search_key": "juan jesus",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Venezia",
+      "qt_a": 4,
+      "qt_i": 4,
+      "diff": 0,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 554,
+      "name": "Zappacosta",
+      "search_key": "zappacosta",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Atalanta",
+      "qt_a": 4,
+      "qt_i": 8,
+      "diff": -4,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6485,
+      "name": "Kristensen T.",
+      "search_key": "kristensen t",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Atalanta",
+      "qt_a": 3,
+      "qt_i": 7,
+      "diff": -4,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6631,
+      "name": "Ghilardi",
+      "search_key": "ghilardi",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Roma",
+      "qt_a": 11,
+      "qt_i": 4,
+      "diff": 7,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6495,
+      "name": "Comuzzo",
+      "search_key": "comuzzo",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Torino",
+      "qt_a": 9,
+      "qt_i": 6,
+      "diff": 3,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7260,
+      "name": "Ziolkowski",
+      "search_key": "ziolkowski",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Monza",
+      "qt_a": 7,
+      "qt_i": 1,
+      "diff": 6,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7175,
+      "name": "Joao Mario",
+      "search_key": "joao mario",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 6,
+      "qt_i": 3,
+      "diff": 3,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7467,
+      "name": "Calvani",
+      "search_key": "calvani",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 5,
+      "qt_i": 4,
+      "diff": 1,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6638,
+      "name": "Marin R.",
+      "search_key": "marin r",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Napoli",
+      "qt_a": 5,
+      "qt_i": 2,
+      "diff": 3,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7240,
+      "name": "Siebert",
+      "search_key": "siebert",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Lecce",
+      "qt_a": 5,
+      "qt_i": 4,
+      "diff": 1,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7235,
+      "name": "Troilo",
+      "search_key": "troilo",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Parma",
+      "qt_a": 5,
+      "qt_i": 3,
+      "diff": 2,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6990,
+      "name": "Veiga D.",
+      "search_key": "veiga d",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Lecce",
+      "qt_a": 5,
+      "qt_i": 5,
+      "diff": 0,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5757,
+      "name": "Cittadini",
+      "search_key": "cittadini",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 3,
+      "qt_i": 3,
+      "diff": 0,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5851,
+      "name": "Doig",
+      "search_key": "doig",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 10,
+      "qt_i": 4,
+      "diff": 6,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4952,
+      "name": "Monterisi",
+      "search_key": "monterisi",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 9,
+      "qt_i": 6,
+      "diff": 3,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5481,
+      "name": "Mazzocchi",
+      "search_key": "mazzocchi",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Venezia",
+      "qt_a": 8,
+      "qt_i": 1,
+      "diff": 7,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5010,
+      "name": "Ismajli",
+      "search_key": "ismajli",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Torino",
+      "qt_a": 7,
+      "qt_i": 7,
+      "diff": 0,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4657,
+      "name": "Celik",
+      "search_key": "celik",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Dd",
+        "E"
+      ],
+      "team": "Juventus",
+      "qt_a": 6,
+      "qt_i": 8,
+      "diff": -2,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6047,
+      "name": "Ehizibue",
+      "search_key": "ehizibue",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Genoa",
+      "qt_a": 6,
+      "qt_i": 4,
+      "diff": 2,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6042,
+      "name": "Lucumì",
+      "search_key": "lucumi",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Juventus",
+      "qt_a": 5,
+      "qt_i": 8,
+      "diff": -3,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5840,
+      "name": "Olivera",
+      "search_key": "olivera",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Ds",
+        "E"
+      ],
+      "team": "Napoli",
+      "qt_a": 5,
+      "qt_i": 5,
+      "diff": 0,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6660,
+      "name": "Marcandalli",
+      "search_key": "marcandalli",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Genoa",
+      "qt_a": 4,
+      "qt_i": 6,
+      "diff": -2,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5365,
+      "name": "Dragusin",
+      "search_key": "dragusin",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 3,
+      "qt_i": 8,
+      "diff": -5,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4378,
+      "name": "Ranieri L.",
+      "search_key": "ranieri l",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 2,
+      "qt_i": 3,
+      "diff": -1,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4374,
+      "name": "Walukiewicz",
+      "search_key": "walukiewicz",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 2,
+      "qt_i": 4,
+      "diff": -2,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7563,
+      "name": "Favasuli",
+      "search_key": "favasuli",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Napoli",
+      "qt_a": 7,
+      "qt_i": 4,
+      "diff": 3,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6319,
+      "name": "Leite",
+      "search_key": "leite",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Lazio",
+      "qt_a": 6,
+      "qt_i": 6,
+      "diff": 0,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5695,
+      "name": "Haps",
+      "search_key": "haps",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Venezia",
+      "qt_a": 5,
+      "qt_i": 5,
+      "diff": 0,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2640,
+      "name": "Kolasinac",
+      "search_key": "kolasinac",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Atalanta",
+      "qt_a": 5,
+      "qt_i": 5,
+      "diff": 0,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6496,
+      "name": "Bartesaghi",
+      "search_key": "bartesaghi",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Milan",
+      "qt_a": 4,
+      "qt_i": 8,
+      "diff": -4,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4137,
+      "name": "Diego Carlos",
+      "search_key": "diego carlos",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Parma",
+      "qt_a": 4,
+      "qt_i": 8,
+      "diff": -4,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4263,
+      "name": "Kabasele",
+      "search_key": "kabasele",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Udinese",
+      "qt_a": 4,
+      "qt_i": 4,
+      "diff": 0,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6766,
+      "name": "Kelly L.",
+      "search_key": "kelly l",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Juventus",
+      "qt_a": 4,
+      "qt_i": 5,
+      "diff": -1,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6659,
+      "name": "Lucchesi",
+      "search_key": "lucchesi",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Monza",
+      "qt_a": 4,
+      "qt_i": 4,
+      "diff": 0,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6632,
+      "name": "Gaspar K.",
+      "search_key": "gaspar k",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Lecce",
+      "qt_a": 3,
+      "qt_i": 5,
+      "diff": -2,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4210,
+      "name": "Mina",
+      "search_key": "mina",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Cagliari",
+      "qt_a": 3,
+      "qt_i": 8,
+      "diff": -5,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6986,
+      "name": "Rensch",
+      "search_key": "rensch",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Dd",
+        "E"
+      ],
+      "team": "Roma",
+      "qt_a": 3,
+      "qt_i": 5,
+      "diff": -2,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7253,
+      "name": "Bella-Kotchap",
+      "search_key": "bella kotchap",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Venezia",
+      "qt_a": 2,
+      "qt_i": 6,
+      "diff": -4,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5831,
+      "name": "Gatti",
+      "search_key": "gatti",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Juventus",
+      "qt_a": 9,
+      "qt_i": 4,
+      "diff": 5,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2404,
+      "name": "Alaba",
+      "search_key": "alaba",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Udinese",
+      "qt_a": 7,
+      "qt_i": 10,
+      "diff": -3,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4817,
+      "name": "Pedraza",
+      "search_key": "pedraza",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Lazio",
+      "qt_a": 7,
+      "qt_i": 5,
+      "diff": 2,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2514,
+      "name": "Stones",
+      "search_key": "stones",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Inter",
+      "qt_a": 6,
+      "qt_i": 12,
+      "diff": -6,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6202,
+      "name": "Beukema",
+      "search_key": "beukema",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Napoli",
+      "qt_a": 5,
+      "qt_i": 6,
+      "diff": -1,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5603,
+      "name": "Pongracic",
+      "search_key": "pongracic",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 5,
+      "qt_i": 4,
+      "diff": 1,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7294,
+      "name": "Valdepenas",
+      "search_key": "valdepenas",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 5,
+      "qt_i": 6,
+      "diff": -1,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4147,
+      "name": "Caleta-Car",
+      "search_key": "caleta car",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 4,
+      "qt_i": 6,
+      "diff": -2,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7580,
+      "name": "Sutalo J.",
+      "search_key": "sutalo j",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Lazio",
+      "qt_a": 4,
+      "qt_i": 7,
+      "diff": -3,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5527,
+      "name": "Zanoli",
+      "search_key": "zanoli",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Udinese",
+      "qt_a": 4,
+      "qt_i": 4,
+      "diff": 0,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6925,
+      "name": "Palma",
+      "search_key": "palma",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Udinese",
+      "qt_a": 6,
+      "qt_i": 2,
+      "diff": 4,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7538,
+      "name": "Halhal",
+      "search_key": "halhal",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Venezia",
+      "qt_a": 4,
+      "qt_i": 4,
+      "diff": 0,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6890,
+      "name": "Moreno M.",
+      "search_key": "moreno m",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Venezia",
+      "qt_a": 4,
+      "qt_i": 5,
+      "diff": -1,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7410,
+      "name": "Viery",
+      "search_key": "viery",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 4,
+      "qt_i": 6,
+      "diff": -2,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7255,
+      "name": "Britschgi",
+      "search_key": "britschgi",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Parma",
+      "qt_a": 3,
+      "qt_i": 3,
+      "diff": 0,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4845,
+      "name": "Correia T.",
+      "search_key": "correia t",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Venezia",
+      "qt_a": 3,
+      "qt_i": 4,
+      "diff": -1,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7014,
+      "name": "Smolcic I.",
+      "search_key": "smolcic i",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Como",
+      "qt_a": 3,
+      "qt_i": 4,
+      "diff": -1,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6896,
+      "name": "Van Der Brempt",
+      "search_key": "van der brempt",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 2,
+      "qt_i": 2,
+      "diff": 0,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6046,
+      "name": "Hien",
+      "search_key": "hien",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Atalanta",
+      "qt_a": 1,
+      "qt_i": 8,
+      "diff": -7,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6537,
+      "name": "Goglichidze",
+      "search_key": "goglichidze",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Monza",
+      "qt_a": 10,
+      "qt_i": 2,
+      "diff": 8,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4375,
+      "name": "Terzic",
+      "search_key": "terzic",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Frosinone",
+      "qt_a": 7,
+      "qt_i": 4,
+      "diff": 3,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7154,
+      "name": "Odenthal",
+      "search_key": "odenthal",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 5,
+      "qt_i": 1,
+      "diff": 4,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4664,
+      "name": "Badiashile",
+      "search_key": "badiashile",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Napoli",
+      "qt_a": 4,
+      "qt_i": 7,
+      "diff": -3,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7573,
+      "name": "Cinquegrano",
+      "search_key": "cinquegrano",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 4,
+      "qt_i": 1,
+      "diff": 3,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7212,
+      "name": "Heggem",
+      "search_key": "heggem",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Bologna",
+      "qt_a": 4,
+      "qt_i": 6,
+      "diff": -2,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7529,
+      "name": "Koulierakis",
+      "search_key": "koulierakis",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Roma",
+      "qt_a": 4,
+      "qt_i": 8,
+      "diff": -4,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7202,
+      "name": "Ndiaye",
+      "search_key": "ndiaye",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Parma",
+      "qt_a": 4,
+      "qt_i": 1,
+      "diff": 3,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7329,
+      "name": "Obrador",
+      "search_key": "obrador",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 4,
+      "qt_i": 6,
+      "diff": -2,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5751,
+      "name": "Patterson",
+      "search_key": "patterson",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Torino",
+      "qt_a": 4,
+      "qt_i": 5,
+      "diff": -1,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7483,
+      "name": "Alhassane",
+      "search_key": "alhassane",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Bologna",
+      "qt_a": 3,
+      "qt_i": 2,
+      "diff": 1,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5885,
+      "name": "Dodò",
+      "search_key": "dodo",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 3,
+      "qt_i": 10,
+      "diff": -7,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5273,
+      "name": "Estupinan",
+      "search_key": "estupinan",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Milan",
+      "qt_a": 3,
+      "qt_i": 3,
+      "diff": 0,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7326,
+      "name": "Helland",
+      "search_key": "helland",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Bologna",
+      "qt_a": 3,
+      "qt_i": 2,
+      "diff": 1,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7537,
+      "name": "Mitaj",
+      "search_key": "mitaj",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Genoa",
+      "qt_a": 3,
+      "qt_i": 4,
+      "diff": -1,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5994,
+      "name": "Ebosse",
+      "search_key": "ebosse",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Udinese",
+      "qt_a": 2,
+      "qt_i": 2,
+      "diff": 0,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4401,
+      "name": "Gabbia",
+      "search_key": "gabbia",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Milan",
+      "qt_a": 2,
+      "qt_i": 7,
+      "diff": -5,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7662,
+      "name": "Grandu",
+      "search_key": "grandu",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Cagliari",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 791,
+      "name": "Sabelli",
+      "search_key": "sabelli",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Genoa",
+      "qt_a": 2,
+      "qt_i": 2,
+      "diff": 0,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7068,
+      "name": "Vitik",
+      "search_key": "vitik",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Bologna",
+      "qt_a": 2,
+      "qt_i": 5,
+      "diff": -3,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2724,
+      "name": "Buongiorno",
+      "search_key": "buongiorno",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Napoli",
+      "qt_a": 1,
+      "qt_i": 7,
+      "diff": -6,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7526,
+      "name": "Comert",
+      "search_key": "comert",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Torino",
+      "qt_a": 5,
+      "qt_i": 4,
+      "diff": 1,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7069,
+      "name": "Fortini",
+      "search_key": "fortini",
+      "role": "D",
+      "roles_mantra": [
+        "E"
+      ],
+      "team": "Torino",
+      "qt_a": 5,
+      "qt_i": 5,
+      "diff": 0,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7621,
+      "name": "Sugawara",
+      "search_key": "sugawara",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Cagliari",
+      "qt_a": 4,
+      "qt_i": 6,
+      "diff": -2,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7182,
+      "name": "Ndaba",
+      "search_key": "ndaba",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Lecce",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2169,
+      "name": "Rodriguez R.",
+      "search_key": "rodriguez r",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Ds",
+        "E"
+      ],
+      "team": "Torino",
+      "qt_a": 2,
+      "qt_i": 5,
+      "diff": -3,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7605,
+      "name": "Tchato",
+      "search_key": "tchato",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Frosinone",
+      "qt_a": 2,
+      "qt_i": 3,
+      "diff": -1,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 252,
+      "name": "Biraghi",
+      "search_key": "biraghi",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Ds",
+        "E"
+      ],
+      "team": "Torino",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5578,
+      "name": "Kossounou",
+      "search_key": "kossounou",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Atalanta",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6809,
+      "name": "Marianucci",
+      "search_key": "marianucci",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Napoli",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6977,
+      "name": "Otoa",
+      "search_key": "otoa",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Genoa",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6039,
+      "name": "Cabal",
+      "search_key": "cabal",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Ds",
+        "E"
+      ],
+      "team": "Juventus",
+      "qt_a": 6,
+      "qt_i": 1,
+      "diff": 5,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7564,
+      "name": "Leysen F.",
+      "search_key": "leysen f",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 6,
+      "qt_i": 5,
+      "diff": 1,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7219,
+      "name": "Bernasconi",
+      "search_key": "bernasconi",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Atalanta",
+      "qt_a": 4,
+      "qt_i": 6,
+      "diff": -2,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7532,
+      "name": "Kofler",
+      "search_key": "kofler",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Cagliari",
+      "qt_a": 3,
+      "qt_i": 5,
+      "diff": -2,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2263,
+      "name": "Lazzari",
+      "search_key": "lazzari",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Lazio",
+      "qt_a": 2,
+      "qt_i": 2,
+      "diff": 0,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7540,
+      "name": "Akpoguma",
+      "search_key": "akpoguma",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7312,
+      "name": "Arizala",
+      "search_key": "arizala",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Udinese",
+      "qt_a": 1,
+      "qt_i": 4,
+      "diff": -3,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6149,
+      "name": "Carboni F.",
+      "search_key": "carboni f",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Parma",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2188,
+      "name": "Marusic",
+      "search_key": "marusic",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Lazio",
+      "qt_a": 1,
+      "qt_i": 6,
+      "diff": -5,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5307,
+      "name": "Valenti",
+      "search_key": "valenti",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Parma",
+      "qt_a": 1,
+      "qt_i": 4,
+      "diff": -3,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6681,
+      "name": "Sagrado",
+      "search_key": "sagrado",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Venezia",
+      "qt_a": 4,
+      "qt_i": 2,
+      "diff": 2,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5678,
+      "name": "Holm",
+      "search_key": "holm",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Bologna",
+      "qt_a": 3,
+      "qt_i": 5,
+      "diff": -2,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5820,
+      "name": "Bertola",
+      "search_key": "bertola",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "Dc"
+      ],
+      "team": "Udinese",
+      "qt_a": 2,
+      "qt_i": 4,
+      "diff": -2,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7548,
+      "name": "Aurelio",
+      "search_key": "aurelio",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Cagliari",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6985,
+      "name": "Candè",
+      "search_key": "cande",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6601,
+      "name": "Kambwala",
+      "search_key": "kambwala",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Dc"
+      ],
+      "team": "Como",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 5449,
+      "name": "Parisi",
+      "search_key": "parisi",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 1,
+      "qt_i": 5,
+      "diff": -4,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 2728,
+      "name": "Pellegrini Lu.",
+      "search_key": "pellegrini lu",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Lazio",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6892,
+      "name": "Schingtienne",
+      "search_key": "schingtienne",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Venezia",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 5812,
+      "name": "Terracciano F.",
+      "search_key": "terracciano f",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Dd",
+        "Ds"
+      ],
+      "team": "Milan",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7476,
+      "name": "Bakoune",
+      "search_key": "bakoune",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Monza",
+      "qt_a": 3,
+      "qt_i": 1,
+      "diff": 2,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6826,
+      "name": "Dembelè A.",
+      "search_key": "dembele a",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Lecce",
+      "qt_a": 3,
+      "qt_i": 1,
+      "diff": 2,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5424,
+      "name": "Amey",
+      "search_key": "amey",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 487,
+      "name": "De Silvestri",
+      "search_key": "de silvestri",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "E"
+      ],
+      "team": "Bologna",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7615,
+      "name": "Drobnic",
+      "search_key": "drobnic",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Parma",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 5399,
+      "name": "Antov",
+      "search_key": "antov",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Monza",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 5742,
+      "name": "Drameh",
+      "search_key": "drameh",
+      "role": "D",
+      "roles_mantra": [
+        "Dd",
+        "Ds",
+        "E"
+      ],
+      "team": "Genoa",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7478,
+      "name": "Franjic",
+      "search_key": "franjic",
+      "role": "D",
+      "roles_mantra": [
+        "B",
+        "Ds",
+        "E"
+      ],
+      "team": "Venezia",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 418,
+      "name": "Goldaniga",
+      "search_key": "goldaniga",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Como",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7454,
+      "name": "Gomes",
+      "search_key": "gomes",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Venezia",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7125,
+      "name": "Idrissi R.",
+      "search_key": "idrissi r",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Cagliari",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6883,
+      "name": "Jean",
+      "search_key": "jean",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Lecce",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7604,
+      "name": "Maye",
+      "search_key": "maye",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Monza",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7633,
+      "name": "Obric",
+      "search_key": "obric",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Atalanta",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7553,
+      "name": "Omar Fayed",
+      "search_key": "omar fayed",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7156,
+      "name": "Pieragnolo",
+      "search_key": "pieragnolo",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7413,
+      "name": "Puczka",
+      "search_key": "puczka",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "E"
+      ],
+      "team": "Genoa",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 294,
+      "name": "Rugani",
+      "search_key": "rugani",
+      "role": "D",
+      "roles_mantra": [
+        "Dc"
+      ],
+      "team": "Juventus",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6673,
+      "name": "Sverko",
+      "search_key": "sverko",
+      "role": "D",
+      "roles_mantra": [
+        "Ds",
+        "Dc"
+      ],
+      "team": "Venezia",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 2379,
+      "name": "Rabiot",
+      "search_key": "rabiot",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Milan",
+      "qt_a": 30,
+      "qt_i": 22,
+      "diff": 8,
+      "fvm": 235,
+      "base_price_500": 118,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 2423,
+      "name": "Pulisic",
+      "search_key": "pulisic",
+      "role": "C",
+      "roles_mantra": [
+        "T",
+        "A"
+      ],
+      "team": "Milan",
+      "qt_a": 32,
+      "qt_i": 25,
+      "diff": 7,
+      "fvm": 230,
+      "base_price_500": 115,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 6875,
+      "name": "Paz N.",
+      "search_key": "paz n",
+      "role": "C",
+      "roles_mantra": [
+        "T",
+        "A"
+      ],
+      "team": "Como",
+      "qt_a": 30,
+      "qt_i": 30,
+      "diff": 0,
+      "fvm": 230,
+      "base_price_500": 115,
+      "trend": "stable",
+      "tier": "Top"
+    },
+    {
+      "id": 4777,
+      "name": "McTominay",
+      "search_key": "mctominay",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Napoli",
+      "qt_a": 22,
+      "qt_i": 28,
+      "diff": -6,
+      "fvm": 200,
+      "base_price_500": 100,
+      "trend": "down",
+      "tier": "Top"
+    },
+    {
+      "id": 632,
+      "name": "Zaccagni",
+      "search_key": "zaccagni",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Lazio",
+      "qt_a": 27,
+      "qt_i": 16,
+      "diff": 11,
+      "fvm": 175,
+      "base_price_500": 88,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 2848,
+      "name": "Frattesi",
+      "search_key": "frattesi",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Lazio",
+      "qt_a": 22,
+      "qt_i": 7,
+      "diff": 15,
+      "fvm": 170,
+      "base_price_500": 85,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 6398,
+      "name": "Isaksen",
+      "search_key": "isaksen",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Lazio",
+      "qt_a": 26,
+      "qt_i": 9,
+      "diff": 17,
+      "fvm": 165,
+      "base_price_500": 82,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 2194,
+      "name": "Calhanoglu",
+      "search_key": "calhanoglu",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Inter",
+      "qt_a": 23,
+      "qt_i": 27,
+      "diff": -4,
+      "fvm": 130,
+      "base_price_500": 65,
+      "trend": "down",
+      "tier": "Top"
+    },
+    {
+      "id": 6372,
+      "name": "Moreira",
+      "search_key": "moreira",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "W"
+      ],
+      "team": "Milan",
+      "qt_a": 23,
+      "qt_i": 12,
+      "diff": 11,
+      "fvm": 110,
+      "base_price_500": 55,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 2167,
+      "name": "Orsolini",
+      "search_key": "orsolini",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Bologna",
+      "qt_a": 18,
+      "qt_i": 26,
+      "diff": -8,
+      "fvm": 95,
+      "base_price_500": 48,
+      "trend": "down",
+      "tier": "Top"
+    },
+    {
+      "id": 7556,
+      "name": "Mora",
+      "search_key": "mora",
+      "role": "C",
+      "roles_mantra": [
+        "T"
+      ],
+      "team": "Roma",
+      "qt_a": 26,
+      "qt_i": 19,
+      "diff": 7,
+      "fvm": 94,
+      "base_price_500": 47,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7472,
+      "name": "Calò",
+      "search_key": "calo",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Frosinone",
+      "qt_a": 23,
+      "qt_i": 7,
+      "diff": 16,
+      "fvm": 91,
+      "base_price_500": 46,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 2766,
+      "name": "Zaniolo",
+      "search_key": "zaniolo",
+      "role": "C",
+      "roles_mantra": [
+        "T",
+        "A"
+      ],
+      "team": "Udinese",
+      "qt_a": 17,
+      "qt_i": 18,
+      "diff": -1,
+      "fvm": 86,
+      "base_price_500": 43,
+      "trend": "stable",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6618,
+      "name": "Cissè A.",
+      "search_key": "cisse a",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Milan",
+      "qt_a": 16,
+      "qt_i": 3,
+      "diff": 13,
+      "fvm": 83,
+      "base_price_500": 42,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 1870,
+      "name": "Barella",
+      "search_key": "barella",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Inter",
+      "qt_a": 22,
+      "qt_i": 17,
+      "diff": 5,
+      "fvm": 81,
+      "base_price_500": 40,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7551,
+      "name": "Schmid",
+      "search_key": "schmid",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Frosinone",
+      "qt_a": 23,
+      "qt_i": 8,
+      "diff": 15,
+      "fvm": 76,
+      "base_price_500": 38,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7126,
+      "name": "Baturina",
+      "search_key": "baturina",
+      "role": "C",
+      "roles_mantra": [
+        "T"
+      ],
+      "team": "Como",
+      "qt_a": 18,
+      "qt_i": 19,
+      "diff": -1,
+      "fvm": 75,
+      "base_price_500": 38,
+      "trend": "stable",
+      "tier": "Semitop"
+    },
+    {
+      "id": 2517,
+      "name": "De Bruyne",
+      "search_key": "de bruyne",
+      "role": "C",
+      "roles_mantra": [
+        "T"
+      ],
+      "team": "Napoli",
+      "qt_a": 23,
+      "qt_i": 15,
+      "diff": 8,
+      "fvm": 70,
+      "base_price_500": 35,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5559,
+      "name": "Da Cunha",
+      "search_key": "da cunha",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Como",
+      "qt_a": 17,
+      "qt_i": 18,
+      "diff": -1,
+      "fvm": 66,
+      "base_price_500": 33,
+      "trend": "stable",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7314,
+      "name": "Taylor K.",
+      "search_key": "taylor k",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Lazio",
+      "qt_a": 18,
+      "qt_i": 13,
+      "diff": 5,
+      "fvm": 65,
+      "base_price_500": 32,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 4479,
+      "name": "Elmas",
+      "search_key": "elmas",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Atalanta",
+      "qt_a": 15,
+      "qt_i": 7,
+      "diff": 8,
+      "fvm": 60,
+      "base_price_500": 30,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 2606,
+      "name": "Modric",
+      "search_key": "modric",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Milan",
+      "qt_a": 13,
+      "qt_i": 12,
+      "diff": 1,
+      "fvm": 55,
+      "base_price_500": 28,
+      "trend": "stable",
+      "tier": "Semitop"
+    },
+    {
+      "id": 4973,
+      "name": "McKennie",
+      "search_key": "mckennie",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Juventus",
+      "qt_a": 13,
+      "qt_i": 17,
+      "diff": -4,
+      "fvm": 52,
+      "base_price_500": 26,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6827,
+      "name": "Njie",
+      "search_key": "njie",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 15,
+      "qt_i": 4,
+      "diff": 11,
+      "fvm": 51,
+      "base_price_500": 26,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6274,
+      "name": "Diouf",
+      "search_key": "diouf",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "C"
+      ],
+      "team": "Inter",
+      "qt_a": 17,
+      "qt_i": 8,
+      "diff": 9,
+      "fvm": 50,
+      "base_price_500": 25,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 779,
+      "name": "Cristante",
+      "search_key": "cristante",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Roma",
+      "qt_a": 17,
+      "qt_i": 8,
+      "diff": 9,
+      "fvm": 48,
+      "base_price_500": 24,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5422,
+      "name": "Zalewski",
+      "search_key": "zalewski",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Atalanta",
+      "qt_a": 19,
+      "qt_i": 6,
+      "diff": 13,
+      "fvm": 47,
+      "base_price_500": 24,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5589,
+      "name": "Konè M.",
+      "search_key": "kone m",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Roma",
+      "qt_a": 16,
+      "qt_i": 10,
+      "diff": 6,
+      "fvm": 45,
+      "base_price_500": 22,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7078,
+      "name": "Mastantuono",
+      "search_key": "mastantuono",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 16,
+      "qt_i": 12,
+      "diff": 4,
+      "fvm": 45,
+      "base_price_500": 22,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6884,
+      "name": "Conceicao",
+      "search_key": "conceicao",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Juventus",
+      "qt_a": 15,
+      "qt_i": 12,
+      "diff": 3,
+      "fvm": 43,
+      "base_price_500": 22,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 536,
+      "name": "Politano",
+      "search_key": "politano",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Napoli",
+      "qt_a": 18,
+      "qt_i": 10,
+      "diff": 8,
+      "fvm": 41,
+      "base_price_500": 20,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6684,
+      "name": "Ekkelenkamp",
+      "search_key": "ekkelenkamp",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Udinese",
+      "qt_a": 18,
+      "qt_i": 10,
+      "diff": 8,
+      "fvm": 39,
+      "base_price_500": 20,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4436,
+      "name": "Cambiaghi",
+      "search_key": "cambiaghi",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Bologna",
+      "qt_a": 14,
+      "qt_i": 8,
+      "diff": 6,
+      "fvm": 38,
+      "base_price_500": 19,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 1933,
+      "name": "Mandragora",
+      "search_key": "mandragora",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Torino",
+      "qt_a": 16,
+      "qt_i": 9,
+      "diff": 7,
+      "fvm": 37,
+      "base_price_500": 18,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5844,
+      "name": "Thorstvedt",
+      "search_key": "thorstvedt",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 10,
+      "qt_i": 10,
+      "diff": 0,
+      "fvm": 35,
+      "base_price_500": 18,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 184,
+      "name": "Bernardeschi",
+      "search_key": "bernardeschi",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Bologna",
+      "qt_a": 18,
+      "qt_i": 9,
+      "diff": 9,
+      "fvm": 33,
+      "base_price_500": 16,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7070,
+      "name": "Sucic P.",
+      "search_key": "sucic p",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Inter",
+      "qt_a": 16,
+      "qt_i": 8,
+      "diff": 8,
+      "fvm": 30,
+      "base_price_500": 15,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 1850,
+      "name": "Kessiè",
+      "search_key": "kessie",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Atalanta",
+      "qt_a": 14,
+      "qt_i": 12,
+      "diff": 2,
+      "fvm": 30,
+      "base_price_500": 15,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5687,
+      "name": "Vlasic",
+      "search_key": "vlasic",
+      "role": "C",
+      "roles_mantra": [
+        "T"
+      ],
+      "team": "Torino",
+      "qt_a": 9,
+      "qt_i": 14,
+      "diff": -5,
+      "fvm": 28,
+      "base_price_500": 14,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4970,
+      "name": "Messias",
+      "search_key": "messias",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Genoa",
+      "qt_a": 19,
+      "qt_i": 3,
+      "diff": 16,
+      "fvm": 27,
+      "base_price_500": 14,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2741,
+      "name": "Pessina",
+      "search_key": "pessina",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Monza",
+      "qt_a": 11,
+      "qt_i": 7,
+      "diff": 4,
+      "fvm": 27,
+      "base_price_500": 14,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 152,
+      "name": "Zielinski",
+      "search_key": "zielinski",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Inter",
+      "qt_a": 17,
+      "qt_i": 10,
+      "diff": 7,
+      "fvm": 25,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7203,
+      "name": "Jashari",
+      "search_key": "jashari",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Milan",
+      "qt_a": 12,
+      "qt_i": 4,
+      "diff": 8,
+      "fvm": 25,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7625,
+      "name": "Goncalves P.",
+      "search_key": "goncalves p",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 10,
+      "qt_i": 12,
+      "diff": -2,
+      "fvm": 25,
+      "base_price_500": 12,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2765,
+      "name": "Odgaard",
+      "search_key": "odgaard",
+      "role": "C",
+      "roles_mantra": [
+        "T"
+      ],
+      "team": "Bologna",
+      "qt_a": 8,
+      "qt_i": 8,
+      "diff": 0,
+      "fvm": 24,
+      "base_price_500": 12,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5298,
+      "name": "Pobega",
+      "search_key": "pobega",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Bologna",
+      "qt_a": 18,
+      "qt_i": 6,
+      "diff": 12,
+      "fvm": 23,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6191,
+      "name": "Belahyane",
+      "search_key": "belahyane",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lazio",
+      "qt_a": 13,
+      "qt_i": 1,
+      "diff": 12,
+      "fvm": 23,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5998,
+      "name": "Zerbin",
+      "search_key": "zerbin",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Frosinone",
+      "qt_a": 12,
+      "qt_i": 5,
+      "diff": 7,
+      "fvm": 23,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6908,
+      "name": "Atta",
+      "search_key": "atta",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 8,
+      "qt_i": 17,
+      "diff": -9,
+      "fvm": 23,
+      "base_price_500": 12,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7436,
+      "name": "Alajbegovic",
+      "search_key": "alajbegovic",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Juventus",
+      "qt_a": 14,
+      "qt_i": 12,
+      "diff": 2,
+      "fvm": 22,
+      "base_price_500": 11,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2857,
+      "name": "Traorè Hj.",
+      "search_key": "traore hj",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Genoa",
+      "qt_a": 9,
+      "qt_i": 5,
+      "diff": 4,
+      "fvm": 21,
+      "base_price_500": 10,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6917,
+      "name": "Masini",
+      "search_key": "masini",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Frosinone",
+      "qt_a": 13,
+      "qt_i": 2,
+      "diff": 11,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5858,
+      "name": "Ferguson",
+      "search_key": "ferguson",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Bologna",
+      "qt_a": 12,
+      "qt_i": 7,
+      "diff": 5,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6677,
+      "name": "Adzic",
+      "search_key": "adzic",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 11,
+      "qt_i": 5,
+      "diff": 6,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6020,
+      "name": "Ellertsson",
+      "search_key": "ellertsson",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "C"
+      ],
+      "team": "Genoa",
+      "qt_a": 11,
+      "qt_i": 6,
+      "diff": 5,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4459,
+      "name": "Rovella",
+      "search_key": "rovella",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lazio",
+      "qt_a": 8,
+      "qt_i": 6,
+      "diff": 2,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4892,
+      "name": "Saelemaekers",
+      "search_key": "saelemaekers",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "W"
+      ],
+      "team": "Milan",
+      "qt_a": 8,
+      "qt_i": 10,
+      "diff": -2,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6151,
+      "name": "Perrone",
+      "search_key": "perrone",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Como",
+      "qt_a": 8,
+      "qt_i": 10,
+      "diff": -2,
+      "fvm": 19,
+      "base_price_500": 10,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4870,
+      "name": "Adopo",
+      "search_key": "adopo",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Cagliari",
+      "qt_a": 13,
+      "qt_i": 6,
+      "diff": 7,
+      "fvm": 18,
+      "base_price_500": 9,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5761,
+      "name": "Zhegrova",
+      "search_key": "zhegrova",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Juventus",
+      "qt_a": 13,
+      "qt_i": 6,
+      "diff": 7,
+      "fvm": 18,
+      "base_price_500": 9,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7311,
+      "name": "Romano",
+      "search_key": "romano",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Cagliari",
+      "qt_a": 12,
+      "qt_i": 5,
+      "diff": 7,
+      "fvm": 18,
+      "base_price_500": 9,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5295,
+      "name": "Musah",
+      "search_key": "musah",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "W"
+      ],
+      "team": "Milan",
+      "qt_a": 9,
+      "qt_i": 2,
+      "diff": 7,
+      "fvm": 18,
+      "base_price_500": 9,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6844,
+      "name": "Rowe",
+      "search_key": "rowe",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Atalanta",
+      "qt_a": 7,
+      "qt_i": 11,
+      "diff": -4,
+      "fvm": 18,
+      "base_price_500": 9,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5792,
+      "name": "Ederson D.S.",
+      "search_key": "ederson d s",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Atalanta",
+      "qt_a": 9,
+      "qt_i": 12,
+      "diff": -3,
+      "fvm": 17,
+      "base_price_500": 8,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7060,
+      "name": "Cacciamani",
+      "search_key": "cacciamani",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "W"
+      ],
+      "team": "Torino",
+      "qt_a": 9,
+      "qt_i": 5,
+      "diff": 4,
+      "fvm": 16,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5504,
+      "name": "Coulibaly L.",
+      "search_key": "coulibaly l",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lecce",
+      "qt_a": 16,
+      "qt_i": 6,
+      "diff": 10,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2528,
+      "name": "Matic",
+      "search_key": "matic",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 13,
+      "qt_i": 5,
+      "diff": 8,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6190,
+      "name": "Pisilli",
+      "search_key": "pisilli",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Roma",
+      "qt_a": 13,
+      "qt_i": 5,
+      "diff": 8,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 795,
+      "name": "El Shaarawy",
+      "search_key": "el shaarawy",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Genoa",
+      "qt_a": 10,
+      "qt_i": 7,
+      "diff": 3,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4179,
+      "name": "Gonzalez N.",
+      "search_key": "gonzalez n",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Juventus",
+      "qt_a": 10,
+      "qt_i": 11,
+      "diff": -1,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 827,
+      "name": "Locatelli",
+      "search_key": "locatelli",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Juventus",
+      "qt_a": 5,
+      "qt_i": 8,
+      "diff": -3,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6717,
+      "name": "Konè I.",
+      "search_key": "kone i",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "qt_i": 9,
+      "diff": -8,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6833,
+      "name": "Mbangula",
+      "search_key": "mbangula",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Bologna",
+      "qt_a": 13,
+      "qt_i": 8,
+      "diff": 5,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6680,
+      "name": "Karlstrom",
+      "search_key": "karlstrom",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Udinese",
+      "qt_a": 8,
+      "qt_i": 6,
+      "diff": 2,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7412,
+      "name": "Milla",
+      "search_key": "milla",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Como",
+      "qt_a": 8,
+      "qt_i": 5,
+      "diff": 3,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4220,
+      "name": "Zambo Anguissa",
+      "search_key": "zambo anguissa",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Napoli",
+      "qt_a": 8,
+      "qt_i": 11,
+      "diff": -3,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5507,
+      "name": "Busio",
+      "search_key": "busio",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Venezia",
+      "qt_a": 7,
+      "qt_i": 5,
+      "diff": 2,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4911,
+      "name": "Douglas Luiz",
+      "search_key": "douglas luiz",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Juventus",
+      "qt_a": 7,
+      "qt_i": 4,
+      "diff": 3,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5791,
+      "name": "Frendrup",
+      "search_key": "frendrup",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Genoa",
+      "qt_a": 7,
+      "qt_i": 7,
+      "diff": 0,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5172,
+      "name": "Jones C.",
+      "search_key": "jones c",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Inter",
+      "qt_a": 7,
+      "qt_i": 12,
+      "diff": -5,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6666,
+      "name": "Bernabè",
+      "search_key": "bernabe",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Parma",
+      "qt_a": 4,
+      "qt_i": 7,
+      "diff": -3,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6629,
+      "name": "Dele-Bashiru",
+      "search_key": "dele bashiru",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Lazio",
+      "qt_a": 14,
+      "qt_i": 5,
+      "diff": 9,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5823,
+      "name": "Baldanzi",
+      "search_key": "baldanzi",
+      "role": "C",
+      "roles_mantra": [
+        "T"
+      ],
+      "team": "Genoa",
+      "qt_a": 11,
+      "qt_i": 11,
+      "diff": 0,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5674,
+      "name": "Basic",
+      "search_key": "basic",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Venezia",
+      "qt_a": 9,
+      "qt_i": 6,
+      "diff": 3,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5685,
+      "name": "Koopmeiners",
+      "search_key": "koopmeiners",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Juventus",
+      "qt_a": 17,
+      "qt_i": 5,
+      "diff": 12,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4287,
+      "name": "Lobotka",
+      "search_key": "lobotka",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Napoli",
+      "qt_a": 12,
+      "qt_i": 7,
+      "diff": 5,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7618,
+      "name": "Hutchinson",
+      "search_key": "hutchinson",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Milan",
+      "qt_a": 11,
+      "qt_i": 8,
+      "diff": 3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6593,
+      "name": "Akinsanmiro",
+      "search_key": "akinsanmiro",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Monza",
+      "qt_a": 9,
+      "qt_i": 6,
+      "diff": 3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7624,
+      "name": "Braganca",
+      "search_key": "braganca",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Torino",
+      "qt_a": 9,
+      "qt_i": 6,
+      "diff": 3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5850,
+      "name": "Lovric",
+      "search_key": "lovric",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Udinese",
+      "qt_a": 9,
+      "qt_i": 1,
+      "diff": 8,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6994,
+      "name": "Perez K.",
+      "search_key": "perez k",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Venezia",
+      "qt_a": 7,
+      "qt_i": 5,
+      "diff": 2,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7146,
+      "name": "Tourè I.",
+      "search_key": "toure i",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "M"
+      ],
+      "team": "Monza",
+      "qt_a": 7,
+      "qt_i": 6,
+      "diff": 1,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4260,
+      "name": "Winks",
+      "search_key": "winks",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Cagliari",
+      "qt_a": 7,
+      "qt_i": 6,
+      "diff": 1,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6895,
+      "name": "Dominguez B.",
+      "search_key": "dominguez b",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 6,
+      "qt_i": 3,
+      "diff": 3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2077,
+      "name": "Pasalic",
+      "search_key": "pasalic",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Atalanta",
+      "qt_a": 6,
+      "qt_i": 9,
+      "diff": -3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6294,
+      "name": "Ndour",
+      "search_key": "ndour",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 5,
+      "qt_i": 8,
+      "diff": -3,
+      "fvm": 12,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5131,
+      "name": "Gilmour",
+      "search_key": "gilmour",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Napoli",
+      "qt_a": 13,
+      "qt_i": 3,
+      "diff": 10,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5036,
+      "name": "Caqueret",
+      "search_key": "caqueret",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Como",
+      "qt_a": 10,
+      "qt_i": 6,
+      "diff": 4,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6206,
+      "name": "Fabbian",
+      "search_key": "fabbian",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Parma",
+      "qt_a": 10,
+      "qt_i": 4,
+      "diff": 6,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4465,
+      "name": "Fagioli",
+      "search_key": "fagioli",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 7,
+      "qt_i": 8,
+      "diff": -1,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6898,
+      "name": "Keita M.",
+      "search_key": "keita m",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Parma",
+      "qt_a": 7,
+      "qt_i": 5,
+      "diff": 2,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2529,
+      "name": "Mkhitaryan",
+      "search_key": "mkhitaryan",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Inter",
+      "qt_a": 6,
+      "qt_i": 5,
+      "diff": 1,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6054,
+      "name": "Moro N.",
+      "search_key": "moro n",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Bologna",
+      "qt_a": 3,
+      "qt_i": 4,
+      "diff": -1,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6678,
+      "name": "Liberali",
+      "search_key": "liberali",
+      "role": "C",
+      "roles_mantra": [
+        "T"
+      ],
+      "team": "Como",
+      "qt_a": 10,
+      "qt_i": 6,
+      "diff": 4,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4856,
+      "name": "Chukwueze",
+      "search_key": "chukwueze",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "W"
+      ],
+      "team": "Milan",
+      "qt_a": 9,
+      "qt_i": 6,
+      "diff": 3,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4364,
+      "name": "Gaetano",
+      "search_key": "gaetano",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Atalanta",
+      "qt_a": 9,
+      "qt_i": 7,
+      "diff": 2,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5800,
+      "name": "Gudmundsson A.",
+      "search_key": "gudmundsson a",
+      "role": "C",
+      "roles_mantra": [
+        "T",
+        "A"
+      ],
+      "team": "Lazio",
+      "qt_a": 9,
+      "qt_i": 13,
+      "diff": -4,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6010,
+      "name": "Fazzini",
+      "search_key": "fazzini",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Cagliari",
+      "qt_a": 5,
+      "qt_i": 7,
+      "diff": -2,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5319,
+      "name": "Sohm",
+      "search_key": "sohm",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Venezia",
+      "qt_a": 5,
+      "qt_i": 5,
+      "diff": 0,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5946,
+      "name": "Sow",
+      "search_key": "sow",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Genoa",
+      "qt_a": 5,
+      "qt_i": 7,
+      "diff": -2,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7129,
+      "name": "Rodriguez Je.",
+      "search_key": "rodriguez je",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Como",
+      "qt_a": 4,
+      "qt_i": 12,
+      "diff": -8,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5453,
+      "name": "Ricci S.",
+      "search_key": "ricci s",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Como",
+      "qt_a": 3,
+      "qt_i": 4,
+      "diff": -1,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5500,
+      "name": "Cancellieri",
+      "search_key": "cancellieri",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Lazio",
+      "qt_a": 11,
+      "qt_i": 9,
+      "diff": 2,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7198,
+      "name": "Piotrowski",
+      "search_key": "piotrowski",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Udinese",
+      "qt_a": 7,
+      "qt_i": 5,
+      "diff": 2,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7619,
+      "name": "Monteiro J.",
+      "search_key": "monteiro j",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Lecce",
+      "qt_a": 6,
+      "qt_i": 7,
+      "diff": -1,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5680,
+      "name": "Sarr P.",
+      "search_key": "sarr p",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Juventus",
+      "qt_a": 4,
+      "qt_i": 7,
+      "diff": -3,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6783,
+      "name": "Unai Gomez",
+      "search_key": "unai gomez",
+      "role": "C",
+      "roles_mantra": [
+        "T"
+      ],
+      "team": "Udinese",
+      "qt_a": 4,
+      "qt_i": 7,
+      "diff": -3,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7036,
+      "name": "Bakola",
+      "search_key": "bakola",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 10,
+      "qt_i": 5,
+      "diff": 5,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5119,
+      "name": "Samardzic",
+      "search_key": "samardzic",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Atalanta",
+      "qt_a": 10,
+      "qt_i": 12,
+      "diff": -2,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6170,
+      "name": "Gineitis",
+      "search_key": "gineitis",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Torino",
+      "qt_a": 9,
+      "qt_i": 5,
+      "diff": 4,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5888,
+      "name": "Casadei",
+      "search_key": "casadei",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Torino",
+      "qt_a": 7,
+      "qt_i": 10,
+      "diff": -3,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6815,
+      "name": "Fadera",
+      "search_key": "fadera",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Cagliari",
+      "qt_a": 6,
+      "qt_i": 2,
+      "diff": 4,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5301,
+      "name": "Luis Henrique",
+      "search_key": "luis henrique",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "W"
+      ],
+      "team": "Inter",
+      "qt_a": 6,
+      "qt_i": 4,
+      "diff": 2,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7127,
+      "name": "Addai",
+      "search_key": "addai",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Como",
+      "qt_a": 3,
+      "qt_i": 5,
+      "diff": -2,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4349,
+      "name": "Nicolussi Caviglia",
+      "search_key": "nicolussi caviglia",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Parma",
+      "qt_a": 3,
+      "qt_i": 6,
+      "diff": -3,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5562,
+      "name": "Thuram K.",
+      "search_key": "thuram k",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Juventus",
+      "qt_a": 2,
+      "qt_i": 10,
+      "diff": -8,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5457,
+      "name": "Maleh",
+      "search_key": "maleh",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lecce",
+      "qt_a": 7,
+      "qt_i": 2,
+      "diff": 5,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 22,
+      "name": "De Roon",
+      "search_key": "de roon",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Roma",
+      "qt_a": 6,
+      "qt_i": 4,
+      "diff": 2,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 1871,
+      "name": "Deiola",
+      "search_key": "deiola",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Cagliari",
+      "qt_a": 5,
+      "qt_i": 3,
+      "diff": 2,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7574,
+      "name": "Foe Ondoa",
+      "search_key": "foe ondoa",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Monza",
+      "qt_a": 5,
+      "qt_i": 1,
+      "diff": 4,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6212,
+      "name": "Zarraga",
+      "search_key": "zarraga",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Udinese",
+      "qt_a": 5,
+      "qt_i": 1,
+      "diff": 4,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7477,
+      "name": "Colombo L.",
+      "search_key": "colombo l",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Monza",
+      "qt_a": 4,
+      "qt_i": 3,
+      "diff": 1,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7322,
+      "name": "Ngom",
+      "search_key": "ngom",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lecce",
+      "qt_a": 4,
+      "qt_i": 4,
+      "diff": 0,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 530,
+      "name": "Pellegrini Lo.",
+      "search_key": "pellegrini lo",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Roma",
+      "qt_a": 3,
+      "qt_i": 10,
+      "diff": -7,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6252,
+      "name": "Folorunsho",
+      "search_key": "folorunsho",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Monza",
+      "qt_a": 2,
+      "qt_i": 4,
+      "diff": -2,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7208,
+      "name": "Miller L.",
+      "search_key": "miller l",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Udinese",
+      "qt_a": 2,
+      "qt_i": 3,
+      "diff": -1,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7418,
+      "name": "Chakvetadze",
+      "search_key": "chakvetadze",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Udinese",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7535,
+      "name": "Fitz-Jim",
+      "search_key": "fitz jim",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Torino",
+      "qt_a": 9,
+      "qt_i": 4,
+      "diff": 5,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4947,
+      "name": "Brescianini",
+      "search_key": "brescianini",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 5,
+      "qt_i": 3,
+      "diff": 2,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6218,
+      "name": "Oristanio",
+      "search_key": "oristanio",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Torino",
+      "qt_a": 4,
+      "qt_i": 7,
+      "diff": -3,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7138,
+      "name": "Ordonez C.",
+      "search_key": "ordonez c",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Parma",
+      "qt_a": 3,
+      "qt_i": 2,
+      "diff": 1,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6503,
+      "name": "Stankovic A.",
+      "search_key": "stankovic a",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Inter",
+      "qt_a": 3,
+      "qt_i": 3,
+      "diff": 0,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 333,
+      "name": "Cataldi",
+      "search_key": "cataldi",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lazio",
+      "qt_a": 1,
+      "qt_i": 4,
+      "diff": -3,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7223,
+      "name": "Vergara",
+      "search_key": "vergara",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Napoli",
+      "qt_a": 9,
+      "qt_i": 8,
+      "diff": 1,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5735,
+      "name": "Volpato",
+      "search_key": "volpato",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 9,
+      "qt_i": 7,
+      "diff": 2,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6207,
+      "name": "Almqvist",
+      "search_key": "almqvist",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Parma",
+      "qt_a": 7,
+      "qt_i": 4,
+      "diff": 3,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7628,
+      "name": "Sierro",
+      "search_key": "sierro",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Parma",
+      "qt_a": 7,
+      "qt_i": 1,
+      "diff": 6,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6015,
+      "name": "Berisha M.",
+      "search_key": "berisha m",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Lecce",
+      "qt_a": 5,
+      "qt_i": 5,
+      "diff": 0,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7248,
+      "name": "Gorter",
+      "search_key": "gorter",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lecce",
+      "qt_a": 5,
+      "qt_i": 1,
+      "diff": 4,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7464,
+      "name": "Oulai",
+      "search_key": "oulai",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 5,
+      "qt_i": 6,
+      "diff": -1,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6024,
+      "name": "Sulemana I.",
+      "search_key": "sulemana i",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 5,
+      "qt_i": 3,
+      "diff": 2,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5007,
+      "name": "Ilic",
+      "search_key": "ilic",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lecce",
+      "qt_a": 3,
+      "qt_i": 1,
+      "diff": 2,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4199,
+      "name": "Loftus-Cheek",
+      "search_key": "loftus cheek",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Milan",
+      "qt_a": 3,
+      "qt_i": 4,
+      "diff": -1,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6549,
+      "name": "Pierotti",
+      "search_key": "pierotti",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Lecce",
+      "qt_a": 3,
+      "qt_i": 6,
+      "diff": -3,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7528,
+      "name": "Amondarain",
+      "search_key": "amondarain",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Bologna",
+      "qt_a": 2,
+      "qt_i": 5,
+      "diff": -3,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6225,
+      "name": "El Azzouzi O.",
+      "search_key": "el azzouzi o",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Bologna",
+      "qt_a": 2,
+      "qt_i": 2,
+      "diff": 0,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6640,
+      "name": "Felici",
+      "search_key": "felici",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Cagliari",
+      "qt_a": 1,
+      "qt_i": 5,
+      "diff": -4,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 801,
+      "name": "Gagliardini",
+      "search_key": "gagliardini",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Cagliari",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7550,
+      "name": "Grillitsch",
+      "search_key": "grillitsch",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Frosinone",
+      "qt_a": 1,
+      "qt_i": 5,
+      "diff": -4,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7473,
+      "name": "Cichella",
+      "search_key": "cichella",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Frosinone",
+      "qt_a": 8,
+      "qt_i": 4,
+      "diff": 4,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5878,
+      "name": "Colpani",
+      "search_key": "colpani",
+      "role": "C",
+      "roles_mantra": [
+        "T"
+      ],
+      "team": "Monza",
+      "qt_a": 7,
+      "qt_i": 8,
+      "diff": -1,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6506,
+      "name": "Fini",
+      "search_key": "fini",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Frosinone",
+      "qt_a": 5,
+      "qt_i": 3,
+      "diff": 2,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7579,
+      "name": "Massolin",
+      "search_key": "massolin",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Cagliari",
+      "qt_a": 3,
+      "qt_i": 4,
+      "diff": -1,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7318,
+      "name": "Gandelman",
+      "search_key": "gandelman",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Lecce",
+      "qt_a": 2,
+      "qt_i": 5,
+      "diff": -3,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6005,
+      "name": "Ilkhan",
+      "search_key": "ilkhan",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Torino",
+      "qt_a": 2,
+      "qt_i": 4,
+      "diff": -2,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7341,
+      "name": "Amorim",
+      "search_key": "amorim",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Genoa",
+      "qt_a": 4,
+      "qt_i": 4,
+      "diff": 0,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5872,
+      "name": "Helgason",
+      "search_key": "helgason",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Venezia",
+      "qt_a": 4,
+      "qt_i": 3,
+      "diff": 1,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7608,
+      "name": "Wiafe",
+      "search_key": "wiafe",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Genoa",
+      "qt_a": 3,
+      "qt_i": 1,
+      "diff": 2,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7481,
+      "name": "Dagasso",
+      "search_key": "dagasso",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Venezia",
+      "qt_a": 3,
+      "qt_i": 1,
+      "diff": 2,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7409,
+      "name": "Meichtry",
+      "search_key": "meichtry",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Genoa",
+      "qt_a": 3,
+      "qt_i": 5,
+      "diff": -2,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7232,
+      "name": "Fernandez T.",
+      "search_key": "fernandez t",
+      "role": "C",
+      "roles_mantra": [
+        "T",
+        "A"
+      ],
+      "team": "Venezia",
+      "qt_a": 2,
+      "qt_i": 3,
+      "diff": -1,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7092,
+      "name": "Jovanovic",
+      "search_key": "jovanovic",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Udinese",
+      "qt_a": 2,
+      "qt_i": 2,
+      "diff": 0,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6246,
+      "name": "Lipani",
+      "search_key": "lipani",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 2,
+      "qt_i": 2,
+      "diff": 0,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7276,
+      "name": "Cremaschi",
+      "search_key": "cremaschi",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "C"
+      ],
+      "team": "Parma",
+      "qt_a": 3,
+      "qt_i": 1,
+      "diff": 2,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6903,
+      "name": "Hasa",
+      "search_key": "hasa",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Frosinone",
+      "qt_a": 3,
+      "qt_i": 2,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6980,
+      "name": "Venturino",
+      "search_key": "venturino",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Genoa",
+      "qt_a": 3,
+      "qt_i": 2,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7183,
+      "name": "Aboukhlal",
+      "search_key": "aboukhlal",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Torino",
+      "qt_a": 2,
+      "qt_i": 3,
+      "diff": -1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7536,
+      "name": "Diallo O.",
+      "search_key": "diallo o",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Parma",
+      "qt_a": 2,
+      "qt_i": 3,
+      "diff": -1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7456,
+      "name": "El Azzouzi A.",
+      "search_key": "el azzouzi a",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Frosinone",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7319,
+      "name": "Fofana Sa.",
+      "search_key": "fofana sa",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lecce",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7357,
+      "name": "Lahdo",
+      "search_key": "lahdo",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Como",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7575,
+      "name": "Mout",
+      "search_key": "mout",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Monza",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6219,
+      "name": "Boloca",
+      "search_key": "boloca",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 5462,
+      "name": "Ciervo",
+      "search_key": "ciervo",
+      "role": "C",
+      "roles_mantra": [
+        "W"
+      ],
+      "team": "Cagliari",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 5880,
+      "name": "Ciurria",
+      "search_key": "ciurria",
+      "role": "C",
+      "roles_mantra": [
+        "E",
+        "W"
+      ],
+      "team": "Monza",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7572,
+      "name": "Comotto",
+      "search_key": "comotto",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Milan",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 526,
+      "name": "Duncan",
+      "search_key": "duncan",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Venezia",
+      "qt_a": 1,
+      "qt_i": 2,
+      "diff": -1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6592,
+      "name": "Forson O.",
+      "search_key": "forson o",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Monza",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6241,
+      "name": "Gelli F.",
+      "search_key": "gelli f",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Frosinone",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 6410,
+      "name": "Kaba",
+      "search_key": "kaba",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Lecce",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 5725,
+      "name": "Kone B.",
+      "search_key": "kone b",
+      "role": "C",
+      "roles_mantra": [
+        "C"
+      ],
+      "team": "Frosinone",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7571,
+      "name": "Laerke",
+      "search_key": "laerke",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Lecce",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7629,
+      "name": "Libra",
+      "search_key": "libra",
+      "role": "C",
+      "roles_mantra": [
+        "C",
+        "T"
+      ],
+      "team": "Bologna",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7165,
+      "name": "Liteta",
+      "search_key": "liteta",
+      "role": "C",
+      "roles_mantra": [
+        "M",
+        "C"
+      ],
+      "team": "Cagliari",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7345,
+      "name": "Przyborek",
+      "search_key": "przyborek",
+      "role": "C",
+      "roles_mantra": [
+        "W",
+        "T"
+      ],
+      "team": "Lazio",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 5585,
+      "name": "Malen",
+      "search_key": "malen",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Roma",
+      "qt_a": 40,
+      "qt_i": 34,
+      "diff": 6,
+      "fvm": 505,
+      "base_price_500": 252,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 4871,
+      "name": "Thuram",
+      "search_key": "thuram",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Inter",
+      "qt_a": 39,
+      "qt_i": 29,
+      "diff": 10,
+      "fvm": 400,
+      "base_price_500": 200,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 2764,
+      "name": "Martinez L.",
+      "search_key": "martinez l",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Inter",
+      "qt_a": 36,
+      "qt_i": 35,
+      "diff": 1,
+      "fvm": 400,
+      "base_price_500": 200,
+      "trend": "stable",
+      "tier": "Top"
+    },
+    {
+      "id": 7523,
+      "name": "Varela G.",
+      "search_key": "varela g",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Monza",
+      "qt_a": 27,
+      "qt_i": 3,
+      "diff": 24,
+      "fvm": 250,
+      "base_price_500": 125,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 6435,
+      "name": "Krstovic",
+      "search_key": "krstovic",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Atalanta",
+      "qt_a": 32,
+      "qt_i": 18,
+      "diff": 14,
+      "fvm": 245,
+      "base_price_500": 122,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 7017,
+      "name": "Douvikas",
+      "search_key": "douvikas",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Como",
+      "qt_a": 28,
+      "qt_i": 20,
+      "diff": 8,
+      "fvm": 160,
+      "base_price_500": 80,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 6556,
+      "name": "Noslin",
+      "search_key": "noslin",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Lazio",
+      "qt_a": 24,
+      "qt_i": 6,
+      "diff": 18,
+      "fvm": 160,
+      "base_price_500": 80,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 7071,
+      "name": "Esposito F.P.",
+      "search_key": "esposito f p",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Inter",
+      "qt_a": 30,
+      "qt_i": 16,
+      "diff": 14,
+      "fvm": 155,
+      "base_price_500": 78,
+      "trend": "up",
+      "tier": "Top"
+    },
+    {
+      "id": 6052,
+      "name": "Hojlund",
+      "search_key": "hojlund",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Napoli",
+      "qt_a": 20,
+      "qt_i": 28,
+      "diff": -8,
+      "fvm": 130,
+      "base_price_500": 65,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6752,
+      "name": "Woltemade",
+      "search_key": "woltemade",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Juventus",
+      "qt_a": 25,
+      "qt_i": 23,
+      "diff": 2,
+      "fvm": 97,
+      "base_price_500": 48,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5734,
+      "name": "Soulè",
+      "search_key": "soule",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Roma",
+      "qt_a": 26,
+      "qt_i": 12,
+      "diff": 14,
+      "fvm": 95,
+      "base_price_500": 48,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6397,
+      "name": "Ramos G.",
+      "search_key": "ramos g",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Milan",
+      "qt_a": 15,
+      "qt_i": 27,
+      "diff": -12,
+      "fvm": 90,
+      "base_price_500": 45,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7023,
+      "name": "Pellegrino M.",
+      "search_key": "pellegrino m",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 20,
+      "qt_i": 15,
+      "diff": 5,
+      "fvm": 86,
+      "base_price_500": 43,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7600,
+      "name": "Osmajic",
+      "search_key": "osmajic",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Genoa",
+      "qt_a": 21,
+      "qt_i": 8,
+      "diff": 13,
+      "fvm": 83,
+      "base_price_500": 42,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6530,
+      "name": "Ghedjemis",
+      "search_key": "ghedjemis",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Frosinone",
+      "qt_a": 22,
+      "qt_i": 9,
+      "diff": 13,
+      "fvm": 81,
+      "base_price_500": 40,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6646,
+      "name": "Adams C.",
+      "search_key": "adams c",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Torino",
+      "qt_a": 22,
+      "qt_i": 9,
+      "diff": 13,
+      "fvm": 75,
+      "base_price_500": 38,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5951,
+      "name": "Kolo Muani",
+      "search_key": "kolo muani",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Juventus",
+      "qt_a": 15,
+      "qt_i": 26,
+      "diff": -11,
+      "fvm": 68,
+      "base_price_500": 34,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 2061,
+      "name": "Simeone",
+      "search_key": "simeone",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Torino",
+      "qt_a": 19,
+      "qt_i": 15,
+      "diff": 4,
+      "fvm": 60,
+      "base_price_500": 30,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5995,
+      "name": "De Ketelaere",
+      "search_key": "de ketelaere",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Atalanta",
+      "qt_a": 16,
+      "qt_i": 17,
+      "diff": -1,
+      "fvm": 57,
+      "base_price_500": 28,
+      "trend": "stable",
+      "tier": "Semitop"
+    },
+    {
+      "id": 5436,
+      "name": "Raimondo",
+      "search_key": "raimondo",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 20,
+      "qt_i": 7,
+      "diff": 13,
+      "fvm": 52,
+      "base_price_500": 26,
+      "trend": "up",
+      "tier": "Semitop"
+    },
+    {
+      "id": 6434,
+      "name": "Yildiz",
+      "search_key": "yildiz",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Juventus",
+      "qt_a": 9,
+      "qt_i": 23,
+      "diff": -14,
+      "fvm": 52,
+      "base_price_500": 26,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 531,
+      "name": "Berardi",
+      "search_key": "berardi",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 12,
+      "qt_i": 18,
+      "diff": -6,
+      "fvm": 50,
+      "base_price_500": 25,
+      "trend": "down",
+      "tier": "Semitop"
+    },
+    {
+      "id": 7612,
+      "name": "Bobcek",
+      "search_key": "bobcek",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 12,
+      "qt_i": 9,
+      "diff": 3,
+      "fvm": 44,
+      "base_price_500": 22,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7546,
+      "name": "Robinson J.",
+      "search_key": "robinson j",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Monza",
+      "qt_a": 18,
+      "qt_i": 4,
+      "diff": 14,
+      "fvm": 42,
+      "base_price_500": 21,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4896,
+      "name": "Maldini",
+      "search_key": "maldini",
+      "role": "A",
+      "roles_mantra": [
+        "T",
+        "A"
+      ],
+      "team": "Cagliari",
+      "qt_a": 19,
+      "qt_i": 5,
+      "diff": 14,
+      "fvm": 40,
+      "base_price_500": 20,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6204,
+      "name": "Kvernadze",
+      "search_key": "kvernadze",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Frosinone",
+      "qt_a": 18,
+      "qt_i": 4,
+      "diff": 14,
+      "fvm": 38,
+      "base_price_500": 19,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6060,
+      "name": "Laurientè",
+      "search_key": "lauriente",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 14,
+      "qt_i": 15,
+      "diff": -1,
+      "fvm": 37,
+      "base_price_500": 18,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 309,
+      "name": "Dybala",
+      "search_key": "dybala",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Roma",
+      "qt_a": 16,
+      "qt_i": 14,
+      "diff": 2,
+      "fvm": 30,
+      "base_price_500": 15,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4463,
+      "name": "Esposito Se.",
+      "search_key": "esposito se",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 21,
+      "qt_i": 13,
+      "diff": 8,
+      "fvm": 27,
+      "base_price_500": 14,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2137,
+      "name": "Scamacca",
+      "search_key": "scamacca",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Atalanta",
+      "qt_a": 13,
+      "qt_i": 19,
+      "diff": -6,
+      "fvm": 25,
+      "base_price_500": 12,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7484,
+      "name": "Adams A.",
+      "search_key": "adams a",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Venezia",
+      "qt_a": 12,
+      "qt_i": 12,
+      "diff": 0,
+      "fvm": 24,
+      "base_price_500": 12,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6967,
+      "name": "Diao",
+      "search_key": "diao",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Como",
+      "qt_a": 13,
+      "qt_i": 11,
+      "diff": 2,
+      "fvm": 23,
+      "base_price_500": 12,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7342,
+      "name": "Elphege",
+      "search_key": "elphege",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Parma",
+      "qt_a": 9,
+      "qt_i": 3,
+      "diff": 6,
+      "fvm": 22,
+      "base_price_500": 11,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7120,
+      "name": "Lang",
+      "search_key": "lang",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Napoli",
+      "qt_a": 14,
+      "qt_i": 3,
+      "diff": 11,
+      "fvm": 21,
+      "base_price_500": 10,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6572,
+      "name": "Castro S.",
+      "search_key": "castro s",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Roma",
+      "qt_a": 15,
+      "qt_i": 14,
+      "diff": 1,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5637,
+      "name": "Davis K.",
+      "search_key": "davis k",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Udinese",
+      "qt_a": 9,
+      "qt_i": 19,
+      "diff": -10,
+      "fvm": 20,
+      "base_price_500": 10,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2038,
+      "name": "Pinamonti",
+      "search_key": "pinamonti",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Lazio",
+      "qt_a": 15,
+      "qt_i": 13,
+      "diff": 2,
+      "fvm": 18,
+      "base_price_500": 9,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5882,
+      "name": "Mota",
+      "search_key": "mota",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Monza",
+      "qt_a": 14,
+      "qt_i": 5,
+      "diff": 9,
+      "fvm": 17,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4387,
+      "name": "Adorante",
+      "search_key": "adorante",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Venezia",
+      "qt_a": 8,
+      "qt_i": 5,
+      "diff": 3,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5029,
+      "name": "Geubbels",
+      "search_key": "geubbels",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Lecce",
+      "qt_a": 8,
+      "qt_i": 9,
+      "diff": -1,
+      "fvm": 15,
+      "base_price_500": 8,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 6669,
+      "name": "Bonny",
+      "search_key": "bonny",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Inter",
+      "qt_a": 16,
+      "qt_i": 7,
+      "diff": 9,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5336,
+      "name": "Nzola",
+      "search_key": "nzola",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Cagliari",
+      "qt_a": 11,
+      "qt_i": 4,
+      "diff": 7,
+      "fvm": 14,
+      "base_price_500": 7,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7561,
+      "name": "Lontani",
+      "search_key": "lontani",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Parma",
+      "qt_a": 14,
+      "qt_i": 1,
+      "diff": 13,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 4359,
+      "name": "Piccoli",
+      "search_key": "piccoli",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Bologna",
+      "qt_a": 11,
+      "qt_i": 8,
+      "diff": 3,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7347,
+      "name": "Bowie",
+      "search_key": "bowie",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 10,
+      "qt_i": 10,
+      "diff": 0,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "stable",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7351,
+      "name": "Santos A.",
+      "search_key": "santos a",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Napoli",
+      "qt_a": 6,
+      "qt_i": 14,
+      "diff": -8,
+      "fvm": 13,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Titolare"
+    },
+    {
+      "id": 2832,
+      "name": "Boga",
+      "search_key": "boga",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Juventus",
+      "qt_a": 11,
+      "qt_i": 6,
+      "diff": 5,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 7001,
+      "name": "N'Dri",
+      "search_key": "n dri",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Lecce",
+      "qt_a": 11,
+      "qt_i": 3,
+      "diff": 8,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "up",
+      "tier": "Titolare"
+    },
+    {
+      "id": 5694,
+      "name": "Beto",
+      "search_key": "beto",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 8,
+      "qt_i": 14,
+      "diff": -6,
+      "fvm": 11,
+      "base_price_500": 6,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2097,
+      "name": "Kean",
+      "search_key": "kean",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Como",
+      "qt_a": 12,
+      "qt_i": 25,
+      "diff": -13,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7620,
+      "name": "Zeballos",
+      "search_key": "zeballos",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Monza",
+      "qt_a": 9,
+      "qt_i": 6,
+      "diff": 3,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6904,
+      "name": "Yeboah J.",
+      "search_key": "yeboah j",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Venezia",
+      "qt_a": 7,
+      "qt_i": 8,
+      "diff": -1,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6229,
+      "name": "Tourè E.",
+      "search_key": "toure e",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Parma",
+      "qt_a": 6,
+      "qt_i": 11,
+      "diff": -5,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4923,
+      "name": "Colombo",
+      "search_key": "colombo",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Genoa",
+      "qt_a": 4,
+      "qt_i": 11,
+      "diff": -7,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7623,
+      "name": "Gnonto",
+      "search_key": "gnonto",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Fiorentina",
+      "qt_a": 4,
+      "qt_i": 7,
+      "diff": -3,
+      "fvm": 10,
+      "base_price_500": 5,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7554,
+      "name": "Romero D.",
+      "search_key": "romero d",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Parma",
+      "qt_a": 14,
+      "qt_i": 10,
+      "diff": 4,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7374,
+      "name": "Mendy P.",
+      "search_key": "mendy p",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Cagliari",
+      "qt_a": 13,
+      "qt_i": 4,
+      "diff": 9,
+      "fvm": 9,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7610,
+      "name": "Birligea",
+      "search_key": "birligea",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Frosinone",
+      "qt_a": 8,
+      "qt_i": 5,
+      "diff": 3,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6215,
+      "name": "Lucca",
+      "search_key": "lucca",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Napoli",
+      "qt_a": 3,
+      "qt_i": 3,
+      "diff": 0,
+      "fvm": 8,
+      "base_price_500": 4,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 4371,
+      "name": "Raspadori",
+      "search_key": "raspadori",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Atalanta",
+      "qt_a": 10,
+      "qt_i": 13,
+      "diff": -3,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2155,
+      "name": "Cutrone",
+      "search_key": "cutrone",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Monza",
+      "qt_a": 3,
+      "qt_i": 9,
+      "diff": -6,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6831,
+      "name": "Neres",
+      "search_key": "neres",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Napoli",
+      "qt_a": 3,
+      "qt_i": 6,
+      "diff": -3,
+      "fvm": 7,
+      "base_price_500": 4,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 2103,
+      "name": "Pellegri",
+      "search_key": "pellegri",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Torino",
+      "qt_a": 4,
+      "qt_i": 1,
+      "diff": 3,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 608,
+      "name": "Zapata D.",
+      "search_key": "zapata d",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Torino",
+      "qt_a": 3,
+      "qt_i": 7,
+      "diff": -4,
+      "fvm": 6,
+      "base_price_500": 3,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7349,
+      "name": "Kulenovic",
+      "search_key": "kulenovic",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Torino",
+      "qt_a": 10,
+      "qt_i": 4,
+      "diff": 6,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7602,
+      "name": "Fatah",
+      "search_key": "fatah",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Lecce",
+      "qt_a": 8,
+      "qt_i": 4,
+      "diff": 4,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7162,
+      "name": "Giovane",
+      "search_key": "giovane",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Napoli",
+      "qt_a": 5,
+      "qt_i": 4,
+      "diff": 1,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6164,
+      "name": "Vitinha O.",
+      "search_key": "vitinha o",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Genoa",
+      "qt_a": 4,
+      "qt_i": 8,
+      "diff": -4,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6822,
+      "name": "Ekhator",
+      "search_key": "ekhator",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Juventus",
+      "qt_a": 1,
+      "qt_i": 3,
+      "diff": -2,
+      "fvm": 5,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6675,
+      "name": "Dovbyk",
+      "search_key": "dovbyk",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Bologna",
+      "qt_a": 7,
+      "qt_i": 16,
+      "diff": -9,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7252,
+      "name": "Stulic",
+      "search_key": "stulic",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Lecce",
+      "qt_a": 4,
+      "qt_i": 7,
+      "diff": -3,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7627,
+      "name": "Enem",
+      "search_key": "enem",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Bologna",
+      "qt_a": 2,
+      "qt_i": 2,
+      "diff": 0,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7449,
+      "name": "Rrahmani Al.",
+      "search_key": "rrahmani al",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Venezia",
+      "qt_a": 2,
+      "qt_i": 8,
+      "diff": -6,
+      "fvm": 4,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7272,
+      "name": "Gueye",
+      "search_key": "gueye",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Udinese",
+      "qt_a": 8,
+      "qt_i": 4,
+      "diff": 4,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7547,
+      "name": "Kevin Carlos",
+      "search_key": "kevin carlos",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Cagliari",
+      "qt_a": 4,
+      "qt_i": 13,
+      "diff": -9,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7161,
+      "name": "Bayo V.",
+      "search_key": "bayo v",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Udinese",
+      "qt_a": 3,
+      "qt_i": 1,
+      "diff": 2,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "up",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7213,
+      "name": "Frigan",
+      "search_key": "frigan",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Parma",
+      "qt_a": 3,
+      "qt_i": 5,
+      "diff": -2,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6145,
+      "name": "Ngonge",
+      "search_key": "ngonge",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Monza",
+      "qt_a": 2,
+      "qt_i": 5,
+      "diff": -3,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 7647,
+      "name": "Esteban",
+      "search_key": "esteban",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Lecce",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "stable",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 5918,
+      "name": "Sulemana K.",
+      "search_key": "sulemana k",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Atalanta",
+      "qt_a": 1,
+      "qt_i": 6,
+      "diff": -5,
+      "fvm": 3,
+      "base_price_500": 2,
+      "trend": "down",
+      "tier": "Scommessa"
+    },
+    {
+      "id": 6519,
+      "name": "Camarda",
+      "search_key": "camarda",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Milan",
+      "qt_a": 2,
+      "qt_i": 5,
+      "diff": -3,
+      "fvm": 2,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7482,
+      "name": "Lauberbach",
+      "search_key": "lauberbach",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Venezia",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7317,
+      "name": "Trepy",
+      "search_key": "trepy",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Cagliari",
+      "qt_a": 2,
+      "qt_i": 1,
+      "diff": 1,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7568,
+      "name": "De Martis",
+      "search_key": "de martis",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Parma",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7453,
+      "name": "Havel",
+      "search_key": "havel",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Genoa",
+      "qt_a": 1,
+      "qt_i": 4,
+      "diff": -3,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7408,
+      "name": "Lisman",
+      "search_key": "lisman",
+      "role": "A",
+      "roles_mantra": [
+        "W",
+        "A"
+      ],
+      "team": "Venezia",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 2012,
+      "name": "Milik",
+      "search_key": "milik",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Juventus",
+      "qt_a": 1,
+      "qt_i": 5,
+      "diff": -4,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "down",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7622,
+      "name": "Robinho Junior",
+      "search_key": "robinho junior",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Genoa",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7159,
+      "name": "Skjellerup",
+      "search_key": "skjellerup",
+      "role": "A",
+      "roles_mantra": [
+        "Pc"
+      ],
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    },
+    {
+      "id": 7652,
+      "name": "Vinciati",
+      "search_key": "vinciati",
+      "role": "A",
+      "roles_mantra": [
+        "A"
+      ],
+      "team": "Udinese",
+      "qt_a": 1,
+      "qt_i": 1,
+      "diff": 0,
+      "fvm": 1,
+      "base_price_500": 1,
+      "trend": "stable",
+      "tier": "Riserva"
+    }
+  ],
+  "sold": [
+    {
+      "id": 6641,
+      "name": "Suzuki",
+      "role": "P",
+      "team": "Parma",
+      "qt_a": 7,
+      "fvm": 20
+    },
+    {
+      "id": 5876,
+      "name": "Di Gregorio",
+      "role": "P",
+      "team": "Juventus",
+      "qt_a": 9,
+      "fvm": 10
+    },
+    {
+      "id": 218,
+      "name": "Perin",
+      "role": "P",
+      "team": "Juventus",
+      "qt_a": 6,
+      "fvm": 5
+    },
+    {
+      "id": 4929,
+      "name": "Ciocci",
+      "role": "P",
+      "team": "Cagliari",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 2401,
+      "name": "Fruchtl",
+      "role": "P",
+      "team": "Lecce",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 5320,
+      "name": "Paleari",
+      "role": "P",
+      "team": "Torino",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 5707,
+      "name": "Piana",
+      "role": "P",
+      "team": "Udinese",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 6682,
+      "name": "Pizzignacco",
+      "role": "P",
+      "team": "Monza",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 2297,
+      "name": "Rossi F.",
+      "role": "P",
+      "team": "Atalanta",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 6523,
+      "name": "Samooja",
+      "role": "P",
+      "team": "Lecce",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 7545,
+      "name": "Vismara",
+      "role": "P",
+      "team": "Atalanta",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 5427,
+      "name": "Gutierrez",
+      "role": "D",
+      "team": "Napoli",
+      "qt_a": 8,
+      "fvm": 26
+    },
+    {
+      "id": 460,
+      "name": "Romagnoli",
+      "role": "D",
+      "team": "Lazio",
+      "qt_a": 6,
+      "fvm": 20
+    },
+    {
+      "id": 6663,
+      "name": "Circati",
+      "role": "D",
+      "team": "Parma",
+      "qt_a": 6,
+      "fvm": 18
+    },
+    {
+      "id": 787,
+      "name": "Djimsiti",
+      "role": "D",
+      "team": "Atalanta",
+      "qt_a": 7,
+      "fvm": 16
+    },
+    {
+      "id": 6814,
+      "name": "Norton-Cuffy",
+      "role": "D",
+      "team": "Genoa",
+      "qt_a": 8,
+      "fvm": 15
+    },
+    {
+      "id": 6916,
+      "name": "Ahanor",
+      "role": "D",
+      "team": "Atalanta",
+      "qt_a": 6,
+      "fvm": 13
+    },
+    {
+      "id": 4772,
+      "name": "Angelino",
+      "role": "D",
+      "team": "Roma",
+      "qt_a": 3,
+      "fvm": 12
+    },
+    {
+      "id": 6426,
+      "name": "Pedersen",
+      "role": "D",
+      "team": "Torino",
+      "qt_a": 5,
+      "fvm": 12
+    },
+    {
+      "id": 2115,
+      "name": "Delli Carri",
+      "role": "D",
+      "team": "Monza",
+      "qt_a": 4,
+      "fvm": 11
+    },
+    {
+      "id": 7211,
+      "name": "Athekame",
+      "role": "D",
+      "team": "Milan",
+      "qt_a": 3,
+      "fvm": 8
+    },
+    {
+      "id": 7407,
+      "name": "Cuenca A.",
+      "role": "D",
+      "team": "Como",
+      "qt_a": 1,
+      "fvm": 8
+    },
+    {
+      "id": 2593,
+      "name": "Martin",
+      "role": "D",
+      "team": "Genoa",
+      "qt_a": 4,
+      "fvm": 8
+    },
+    {
+      "id": 4461,
+      "name": "Zappa",
+      "role": "D",
+      "team": "Cagliari",
+      "qt_a": 4,
+      "fvm": 7
+    },
+    {
+      "id": 7356,
+      "name": "Mlacic",
+      "role": "D",
+      "team": "Udinese",
+      "qt_a": 1,
+      "fvm": 3
+    },
+    {
+      "id": 6244,
+      "name": "Matturro",
+      "role": "D",
+      "team": "Genoa",
+      "qt_a": 1,
+      "fvm": 2
+    },
+    {
+      "id": 6189,
+      "name": "Missori",
+      "role": "D",
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "fvm": 2
+    },
+    {
+      "id": 7470,
+      "name": "Oyono J.",
+      "role": "D",
+      "team": "Frosinone",
+      "qt_a": 1,
+      "fvm": 2
+    },
+    {
+      "id": 6245,
+      "name": "Vogliacco",
+      "role": "D",
+      "team": "Genoa",
+      "qt_a": 1,
+      "fvm": 2
+    },
+    {
+      "id": 7471,
+      "name": "Corrado",
+      "role": "D",
+      "team": "Frosinone",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 7468,
+      "name": "Gelli J.",
+      "role": "D",
+      "team": "Frosinone",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 7396,
+      "name": "Macchioni",
+      "role": "D",
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 327,
+      "name": "Patric",
+      "role": "D",
+      "team": "Lazio",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 7164,
+      "name": "Perez M.",
+      "role": "D",
+      "team": "Lecce",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 7346,
+      "name": "Raterink",
+      "role": "D",
+      "team": "Cagliari",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 6984,
+      "name": "Ondrejka",
+      "role": "C",
+      "team": "Parma",
+      "qt_a": 5,
+      "fvm": 18
+    },
+    {
+      "id": 6271,
+      "name": "El Aynaoui",
+      "role": "C",
+      "team": "Roma",
+      "qt_a": 4,
+      "fvm": 13
+    },
+    {
+      "id": 7209,
+      "name": "Sorensen O.",
+      "role": "C",
+      "team": "Parma",
+      "qt_a": 3,
+      "fvm": 12
+    },
+    {
+      "id": 7474,
+      "name": "Koutsoupias",
+      "role": "C",
+      "team": "Frosinone",
+      "qt_a": 4,
+      "fvm": 11
+    },
+    {
+      "id": 4686,
+      "name": "Fofana Y.",
+      "role": "C",
+      "team": "Milan",
+      "qt_a": 4,
+      "fvm": 10
+    },
+    {
+      "id": 5813,
+      "name": "Miretti",
+      "role": "C",
+      "team": "Juventus",
+      "qt_a": 3,
+      "fvm": 7
+    },
+    {
+      "id": 6424,
+      "name": "Prati",
+      "role": "C",
+      "team": "Cagliari",
+      "qt_a": 4,
+      "fvm": 7
+    },
+    {
+      "id": 6889,
+      "name": "Anjorin",
+      "role": "C",
+      "team": "Torino",
+      "qt_a": 1,
+      "fvm": 4
+    },
+    {
+      "id": 5485,
+      "name": "Bjarkason",
+      "role": "C",
+      "team": "Venezia",
+      "qt_a": 1,
+      "fvm": 3
+    },
+    {
+      "id": 7392,
+      "name": "Camara A.",
+      "role": "C",
+      "team": "Udinese",
+      "qt_a": 1,
+      "fvm": 3
+    },
+    {
+      "id": 7157,
+      "name": "Iannoni",
+      "role": "C",
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 4510,
+      "name": "Leao",
+      "role": "A",
+      "team": "Milan",
+      "qt_a": 18,
+      "fvm": 75
+    },
+    {
+      "id": 2531,
+      "name": "Lukaku",
+      "role": "A",
+      "team": "Napoli",
+      "qt_a": 10,
+      "fvm": 45
+    },
+    {
+      "id": 5544,
+      "name": "David",
+      "role": "A",
+      "team": "Juventus",
+      "qt_a": 8,
+      "fvm": 25
+    },
+    {
+      "id": 7313,
+      "name": "Ratkov",
+      "role": "A",
+      "team": "Lazio",
+      "qt_a": 9,
+      "fvm": 22
+    },
+    {
+      "id": 5672,
+      "name": "Dia",
+      "role": "A",
+      "team": "Lazio",
+      "qt_a": 10,
+      "fvm": 20
+    },
+    {
+      "id": 4728,
+      "name": "Nkunku",
+      "role": "A",
+      "team": "Milan",
+      "qt_a": 13,
+      "fvm": 20
+    },
+    {
+      "id": 6643,
+      "name": "Dallinga",
+      "role": "A",
+      "team": "Bologna",
+      "qt_a": 8,
+      "fvm": 10
+    },
+    {
+      "id": 7008,
+      "name": "Gimenez",
+      "role": "A",
+      "team": "Milan",
+      "qt_a": 6,
+      "fvm": 10
+    },
+    {
+      "id": 6243,
+      "name": "Borrelli",
+      "role": "A",
+      "team": "Cagliari",
+      "qt_a": 4,
+      "fvm": 9
+    },
+    {
+      "id": 313,
+      "name": "Morata",
+      "role": "A",
+      "team": "Como",
+      "qt_a": 4,
+      "fvm": 7
+    },
+    {
+      "id": 6598,
+      "name": "Mutandwa",
+      "role": "A",
+      "team": "Cagliari",
+      "qt_a": 6,
+      "fvm": 7
+    },
+    {
+      "id": 7128,
+      "name": "Kuhn",
+      "role": "A",
+      "team": "Como",
+      "qt_a": 3,
+      "fvm": 5
+    },
+    {
+      "id": 383,
+      "name": "Petagna",
+      "role": "A",
+      "team": "Monza",
+      "qt_a": 2,
+      "fvm": 5
+    },
+    {
+      "id": 7249,
+      "name": "Buksa",
+      "role": "A",
+      "team": "Udinese",
+      "qt_a": 2,
+      "fvm": 4
+    },
+    {
+      "id": 6981,
+      "name": "Vaz",
+      "role": "A",
+      "team": "Roma",
+      "qt_a": 1,
+      "fvm": 4
+    },
+    {
+      "id": 7338,
+      "name": "Albarracin",
+      "role": "A",
+      "team": "Cagliari",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 7027,
+      "name": "Azon",
+      "role": "A",
+      "team": "Como",
+      "qt_a": 1,
+      "fvm": 1
+    },
+    {
+      "id": 7158,
+      "name": "Moro L.",
+      "role": "A",
+      "team": "Sassuolo",
+      "qt_a": 1,
+      "fvm": 1
+    }
+  ]
+}
