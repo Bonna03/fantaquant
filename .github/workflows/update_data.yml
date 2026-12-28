@@ -1,0 +1,59 @@
+name: Aggiorna Statistiche e Calendario FantaQuant
+
+on:
+  schedule:
+    # 9 aggiornamenti automatici a settimana (gratuiti su repo pubblici):
+    # - Ogni mattina alle 07:30 ora italiana (06:30 UTC)
+    # - Domenica e Lunedi sera alle 23:30 ora italiana (22:30 UTC)
+    - cron: '30 6 * * *'
+    - cron: '30 22 * * 0,1'
+  workflow_dispatch:
+    inputs:
+      refresh_history:
+        description: 'Forza aggiornamento storico stagioni passate (true/false)'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+
+jobs:
+  update-fantaquant-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Installa dipendenze
+        run: pip install -r requirements.txt
+
+      - name: Esegui fetch_stats_calendar.py (Opzione A - Zero Excel)
+        env:
+          FOOTBALL_DATA_API_KEY: ${{ secrets.FOOTBALL_DATA_API_KEY }}
+        run: |
+          if [ "${{ github.event.inputs.refresh_history }}" = "true" ]; then
+            python scripts/fetch_stats_calendar.py --refresh-history --max-history-fetch 120
+          else
+            python scripts/fetch_stats_calendar.py --max-history-fetch 90
+          fi
+
+      - name: Commit e push solo se i dati sono cambiati
+        run: |
+          git config user.name "fantaquant-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/stats_calendar.json
+          if git diff --staged --quiet; then
+            echo "Nessuna modifica ai dati, salto il commit."
+          else
+            git commit -m "chore: aggiorna stats_calendar.json"
+            git push
+          fi
