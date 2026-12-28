@@ -3,7 +3,7 @@
     "schema_version": "2.0",
     "mode": "auto_zero_excel",
     "season": "2026/27",
-    "generated_at": "2026-12-28T02:26:09Z",
+    "generated_at": "2026-12-28T17:09:48Z",
     "current_matchday": 17,
     "sources": {
       "calendar": "football-data.org v4 (SA)",
@@ -4279,152 +4279,41 @@
       ]
     },
     "next_by_team": {
-      "Torino": [
+      "Inter": [
         {
           "matchday": 17,
-          "opponent": "Venezia",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-02T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Juventus",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-06T11:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Atalanta",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-10T17:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Milan",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-17T17:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Lecce",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-23T14:00:00Z"
-        }
-      ],
-      "Roma": [
-        {
-          "matchday": 17,
-          "opponent": "Frosinone",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-02T17:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Venezia",
-          "home": false,
-          "difficulty": 2,
-          "date": "2027-01-05T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Milan",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-09T17:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Atalanta",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-15T19:45:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Udinese",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-23T19:45:00Z"
-        }
-      ],
-      "Genoa": [
-        {
-          "matchday": 17,
-          "opponent": "Cagliari",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-02T11:30:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Monza",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-05T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Bologna",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-09T19:45:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Juventus",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-17T19:45:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Parma",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-24T11:30:00Z"
-        }
-      ],
-      "Cagliari": [
-        {
-          "matchday": 17,
-          "opponent": "Genoa",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-02T11:30:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Napoli",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-07T19:45:00Z"
-        },
-        {
-          "matchday": 19,
           "opponent": "Sassuolo",
           "home": true,
           "difficulty": 2,
-          "date": "2027-01-11T17:30:00Z"
+          "date": "2027-01-03T11:30:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Lazio",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-06T19:45:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Juventus",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-10T19:45:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Como",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-16T14:00:00Z"
+          "opponent": "Parma",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-15T17:30:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Juventus",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-24T19:45:00Z"
+          "opponent": "Venezia",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-23T17:00:00Z"
         }
       ],
       "Venezia": [
@@ -4464,189 +4353,78 @@
           "date": "2027-01-23T17:00:00Z"
         }
       ],
-      "Inter": [
+      "Parma": [
         {
           "matchday": 17,
-          "opponent": "Sassuolo",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-03T11:30:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Lazio",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-06T19:45:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Juventus",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-10T19:45:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Parma",
-          "home": false,
-          "difficulty": 2,
-          "date": "2027-01-15T17:30:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Venezia",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-23T17:00:00Z"
-        }
-      ],
-      "Udinese": [
-        {
-          "matchday": 17,
-          "opponent": "Atalanta",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-03T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Sassuolo",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-07T17:30:00Z"
-        },
-        {
-          "matchday": 19,
           "opponent": "Napoli",
           "home": true,
           "difficulty": 3,
-          "date": "2027-01-11T19:45:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Lecce",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-17T11:30:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Roma",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-23T19:45:00Z"
-        }
-      ],
-      "Frosinone": [
-        {
-          "matchday": 17,
-          "opponent": "Roma",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-02T17:00:00Z"
+          "date": "2027-01-03T17:00:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Bologna",
-          "home": true,
+          "opponent": "Lecce",
+          "home": false,
           "difficulty": 3,
           "date": "2027-01-06T14:00:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Monza",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-09T14:00:00Z"
+          "opponent": "Venezia",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-10T14:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Venezia",
-          "home": false,
-          "difficulty": 2,
-          "date": "2027-01-18T19:45:00Z"
+          "opponent": "Inter",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-15T17:30:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Milan",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-24T17:00:00Z"
+          "opponent": "Genoa",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-24T11:30:00Z"
         }
       ],
-      "Monza": [
+      "Milan": [
         {
           "matchday": 17,
-          "opponent": "Milan",
-          "home": true,
+          "opponent": "Monza",
+          "home": false,
           "difficulty": 4,
           "date": "2027-01-02T19:45:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Genoa",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-05T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Frosinone",
+          "opponent": "Fiorentina",
           "home": true,
-          "difficulty": 3,
-          "date": "2027-01-09T14:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Sassuolo",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-17T14:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Lazio",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-25T19:45:00Z"
-        }
-      ],
-      "Fiorentina": [
-        {
-          "matchday": 17,
-          "opponent": "Lazio",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-02T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Milan",
-          "home": false,
-          "difficulty": 5,
+          "difficulty": 2,
           "date": "2027-01-05T19:45:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Lecce",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-10T14:00:00Z"
+          "opponent": "Roma",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-09T17:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Napoli",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-16T19:45:00Z"
+          "opponent": "Torino",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-17T17:00:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Sassuolo",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-23T14:00:00Z"
+          "opponent": "Frosinone",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-24T17:00:00Z"
         }
       ],
       "Napoli": [
@@ -4683,43 +4461,6 @@
           "opponent": "Como",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-24T14:00:00Z"
-        }
-      ],
-      "Como": [
-        {
-          "matchday": 17,
-          "opponent": "Lecce",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-03T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Atalanta",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-06T17:00:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Lazio",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-10T11:30:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Cagliari",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-16T14:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Napoli",
-          "home": true,
-          "difficulty": 3,
           "date": "2027-01-24T14:00:00Z"
         }
       ],
@@ -4760,78 +4501,226 @@
           "date": "2027-01-25T19:45:00Z"
         }
       ],
-      "Bologna": [
+      "Como": [
         {
           "matchday": 17,
-          "opponent": "Juventus",
+          "opponent": "Lecce",
           "home": true,
-          "difficulty": 3,
-          "date": "2027-01-03T19:45:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Frosinone",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-06T14:00:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Genoa",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-09T19:45:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Lazio",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-16T17:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Atalanta",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-22T19:45:00Z"
-        }
-      ],
-      "Atalanta": [
-        {
-          "matchday": 17,
-          "opponent": "Udinese",
-          "home": false,
           "difficulty": 2,
           "date": "2027-01-03T14:00:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Como",
-          "home": true,
-          "difficulty": 3,
+          "opponent": "Atalanta",
+          "home": false,
+          "difficulty": 4,
           "date": "2027-01-06T17:00:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Torino",
+          "opponent": "Lazio",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-10T11:30:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Cagliari",
           "home": false,
           "difficulty": 4,
+          "date": "2027-01-16T14:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Napoli",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-24T14:00:00Z"
+        }
+      ],
+      "Torino": [
+        {
+          "matchday": 17,
+          "opponent": "Venezia",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-02T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Juventus",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-06T11:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Atalanta",
+          "home": true,
+          "difficulty": 3,
           "date": "2027-01-10T17:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Roma",
+          "opponent": "Milan",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-17T17:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Lecce",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-23T14:00:00Z"
+        }
+      ],
+      "Cagliari": [
+        {
+          "matchday": 17,
+          "opponent": "Genoa",
           "home": true,
+          "difficulty": 2,
+          "date": "2027-01-02T11:30:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Napoli",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-07T19:45:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Sassuolo",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-11T17:30:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Como",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-16T14:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Juventus",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-24T19:45:00Z"
+        }
+      ],
+      "Roma": [
+        {
+          "matchday": 17,
+          "opponent": "Frosinone",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Venezia",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-05T17:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Milan",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-09T17:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Atalanta",
+          "home": false,
           "difficulty": 4,
           "date": "2027-01-15T19:45:00Z"
         },
         {
           "matchday": 21,
+          "opponent": "Udinese",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-23T19:45:00Z"
+        }
+      ],
+      "Frosinone": [
+        {
+          "matchday": 17,
+          "opponent": "Roma",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchday": 18,
           "opponent": "Bologna",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-06T14:00:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Monza",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-22T19:45:00Z"
+          "date": "2027-01-09T14:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Venezia",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-18T19:45:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Milan",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-24T17:00:00Z"
+        }
+      ],
+      "Fiorentina": [
+        {
+          "matchday": 17,
+          "opponent": "Lazio",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-02T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Milan",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-05T19:45:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Lecce",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-10T14:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Napoli",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-16T19:45:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Sassuolo",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-23T14:00:00Z"
         }
       ],
       "Sassuolo": [
@@ -4871,78 +4760,189 @@
           "date": "2027-01-23T14:00:00Z"
         }
       ],
-      "Milan": [
+      "Genoa": [
         {
           "matchday": 17,
-          "opponent": "Monza",
+          "opponent": "Cagliari",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-02T19:45:00Z"
+          "date": "2027-01-02T11:30:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Fiorentina",
+          "opponent": "Monza",
           "home": true,
-          "difficulty": 2,
-          "date": "2027-01-05T19:45:00Z"
+          "difficulty": 3,
+          "date": "2027-01-05T17:30:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Roma",
+          "opponent": "Bologna",
           "home": false,
-          "difficulty": 5,
-          "date": "2027-01-09T17:00:00Z"
+          "difficulty": 4,
+          "date": "2027-01-09T19:45:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Torino",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-17T17:00:00Z"
+          "opponent": "Juventus",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-17T19:45:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Frosinone",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-24T17:00:00Z"
+          "opponent": "Parma",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-24T11:30:00Z"
         }
       ],
-      "Parma": [
+      "Bologna": [
         {
           "matchday": 17,
-          "opponent": "Napoli",
+          "opponent": "Juventus",
           "home": true,
           "difficulty": 3,
-          "date": "2027-01-03T17:00:00Z"
+          "date": "2027-01-03T19:45:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Lecce",
+          "opponent": "Frosinone",
           "home": false,
-          "difficulty": 3,
+          "difficulty": 4,
           "date": "2027-01-06T14:00:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Venezia",
+          "opponent": "Genoa",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-09T19:45:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Lazio",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-16T17:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Atalanta",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-22T19:45:00Z"
+        }
+      ],
+      "Lecce": [
+        {
+          "matchday": 17,
+          "opponent": "Como",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-03T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Parma",
           "home": true,
           "difficulty": 1,
+          "date": "2027-01-06T14:00:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Fiorentina",
+          "home": false,
+          "difficulty": 3,
           "date": "2027-01-10T14:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Inter",
+          "opponent": "Udinese",
           "home": true,
-          "difficulty": 4,
-          "date": "2027-01-15T17:30:00Z"
+          "difficulty": 1,
+          "date": "2027-01-17T11:30:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Genoa",
+          "opponent": "Torino",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-23T14:00:00Z"
+        }
+      ],
+      "Atalanta": [
+        {
+          "matchday": 17,
+          "opponent": "Udinese",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-03T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Como",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-06T17:00:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Torino",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-10T17:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Roma",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-15T19:45:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Bologna",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-22T19:45:00Z"
+        }
+      ],
+      "Udinese": [
+        {
+          "matchday": 17,
+          "opponent": "Atalanta",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-03T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Sassuolo",
           "home": false,
           "difficulty": 3,
-          "date": "2027-01-24T11:30:00Z"
+          "date": "2027-01-07T17:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Napoli",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-11T19:45:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Lecce",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-17T11:30:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Roma",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-23T19:45:00Z"
         }
       ],
       "Juventus": [
@@ -4982,41 +4982,41 @@
           "date": "2027-01-24T19:45:00Z"
         }
       ],
-      "Lecce": [
+      "Monza": [
         {
           "matchday": 17,
-          "opponent": "Como",
-          "home": false,
+          "opponent": "Milan",
+          "home": true,
           "difficulty": 4,
-          "date": "2027-01-03T14:00:00Z"
+          "date": "2027-01-02T19:45:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Parma",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-06T14:00:00Z"
+          "opponent": "Genoa",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-05T17:30:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Fiorentina",
-          "home": false,
+          "opponent": "Frosinone",
+          "home": true,
           "difficulty": 3,
-          "date": "2027-01-10T14:00:00Z"
+          "date": "2027-01-09T14:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Udinese",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-17T11:30:00Z"
+          "opponent": "Sassuolo",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-17T14:00:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Torino",
+          "opponent": "Lazio",
           "home": true,
-          "difficulty": 3,
-          "date": "2027-01-23T14:00:00Z"
+          "difficulty": 4,
+          "date": "2027-01-25T19:45:00Z"
         }
       ]
     }
