@@ -3,7 +3,7 @@
     "schema_version": "3.0",
     "mode": "auto_zero_excel_core_v2",
     "season": "2026/27",
-    "generated_at": "2026-12-31T14:50:16Z",
+    "generated_at": "2027-01-01T15:16:58Z",
     "current_matchday": 17,
     "sources": {
       "calendar": "football-data.org v4 (SA)",
@@ -13,9 +13,9 @@
     },
     "players_with_stats": 482,
     "players_with_minutes": 482,
-    "players_with_history": 422,
-    "matched_live": 529,
-    "history_fetched_this_run": 90,
+    "players_with_history": 445,
+    "matched_live": 528,
+    "history_fetched_this_run": 36,
     "mv_model": "Base 6.00 + contesto squadra (W-L & difesa) + impatto bonus sul voto + prestazione ruolo (tiri/parate/CS) - disciplinare, pesato sul minutaggio",
     "fmv_formula": "MV* + (Gol*3 + Assist*1 - Amm*0.5 - Esp*1 - GS_portiere*1) / PG (+ CS/PG se Imbattibilità ON)"
   },
@@ -4281,115 +4281,78 @@
       ]
     },
     "next_by_team": {
-      "Inter": [
+      "Genoa": [
         {
           "matchday": 17,
-          "opponent": "Sassuolo",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-03T11:30:00Z"
+          "opponent": "Cagliari",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-02T11:30:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Lazio",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-06T19:45:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Juventus",
+          "opponent": "Monza",
           "home": true,
           "difficulty": 3,
-          "date": "2027-01-10T19:45:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Parma",
-          "home": false,
-          "difficulty": 2,
-          "date": "2027-01-15T17:30:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Venezia",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-23T17:00:00Z"
-        }
-      ],
-      "Atalanta": [
-        {
-          "matchday": 17,
-          "opponent": "Udinese",
-          "home": false,
-          "difficulty": 2,
-          "date": "2027-01-03T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Como",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-06T17:00:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Torino",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-10T17:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Roma",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-15T19:45:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Bologna",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-22T19:45:00Z"
-        }
-      ],
-      "Roma": [
-        {
-          "matchday": 17,
-          "opponent": "Frosinone",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-02T17:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Venezia",
-          "home": false,
-          "difficulty": 2,
           "date": "2027-01-05T17:30:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Milan",
-          "home": true,
+          "opponent": "Bologna",
+          "home": false,
           "difficulty": 4,
-          "date": "2027-01-09T17:00:00Z"
+          "date": "2027-01-09T19:45:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Atalanta",
+          "opponent": "Juventus",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-15T19:45:00Z"
+          "date": "2027-01-17T19:45:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Udinese",
+          "opponent": "Parma",
           "home": true,
           "difficulty": 1,
-          "date": "2027-01-23T19:45:00Z"
+          "date": "2027-01-24T11:30:00Z"
+        }
+      ],
+      "Frosinone": [
+        {
+          "matchday": 17,
+          "opponent": "Roma",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Bologna",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-06T14:00:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Monza",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-09T14:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Venezia",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-18T19:45:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Milan",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-24T17:00:00Z"
         }
       ],
       "Juventus": [
@@ -4429,41 +4392,41 @@
           "date": "2027-01-24T19:45:00Z"
         }
       ],
-      "Cagliari": [
+      "Torino": [
         {
           "matchday": 17,
-          "opponent": "Genoa",
+          "opponent": "Venezia",
           "home": true,
-          "difficulty": 2,
-          "date": "2027-01-02T11:30:00Z"
+          "difficulty": 1,
+          "date": "2027-01-02T14:00:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Napoli",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-07T19:45:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Sassuolo",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-11T17:30:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Como",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-16T14:00:00Z"
-        },
-        {
-          "matchday": 21,
           "opponent": "Juventus",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-24T19:45:00Z"
+          "date": "2027-01-06T11:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Atalanta",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-10T17:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Milan",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-17T17:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Lecce",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-23T14:00:00Z"
         }
       ],
       "Fiorentina": [
@@ -4503,115 +4466,41 @@
           "date": "2027-01-23T14:00:00Z"
         }
       ],
-      "Como": [
+      "Lecce": [
         {
           "matchday": 17,
-          "opponent": "Lecce",
-          "home": true,
-          "difficulty": 2,
+          "opponent": "Como",
+          "home": false,
+          "difficulty": 4,
           "date": "2027-01-03T14:00:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Atalanta",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-06T17:00:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Lazio",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-10T11:30:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Cagliari",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-16T14:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Napoli",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-24T14:00:00Z"
-        }
-      ],
-      "Torino": [
-        {
-          "matchday": 17,
-          "opponent": "Venezia",
+          "opponent": "Parma",
           "home": true,
           "difficulty": 1,
-          "date": "2027-01-02T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Juventus",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-06T11:30:00Z"
+          "date": "2027-01-06T14:00:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Atalanta",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-10T17:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Milan",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-17T17:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Lecce",
+          "opponent": "Fiorentina",
           "home": false,
           "difficulty": 3,
-          "date": "2027-01-23T14:00:00Z"
-        }
-      ],
-      "Venezia": [
-        {
-          "matchday": 17,
-          "opponent": "Torino",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-02T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Roma",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-05T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Parma",
-          "home": false,
-          "difficulty": 2,
           "date": "2027-01-10T14:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Frosinone",
+          "opponent": "Udinese",
           "home": true,
-          "difficulty": 3,
-          "date": "2027-01-18T19:45:00Z"
+          "difficulty": 1,
+          "date": "2027-01-17T11:30:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Inter",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-23T17:00:00Z"
+          "opponent": "Torino",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-23T14:00:00Z"
         }
       ],
       "Milan": [
@@ -4651,6 +4540,117 @@
           "date": "2027-01-24T17:00:00Z"
         }
       ],
+      "Cagliari": [
+        {
+          "matchday": 17,
+          "opponent": "Genoa",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-02T11:30:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Napoli",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-07T19:45:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Sassuolo",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-11T17:30:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Como",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-16T14:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Juventus",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-24T19:45:00Z"
+        }
+      ],
+      "Como": [
+        {
+          "matchday": 17,
+          "opponent": "Lecce",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-03T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Atalanta",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-06T17:00:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Lazio",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-10T11:30:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Cagliari",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-16T14:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Napoli",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-24T14:00:00Z"
+        }
+      ],
+      "Venezia": [
+        {
+          "matchday": 17,
+          "opponent": "Torino",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-02T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Roma",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-05T17:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Parma",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-10T14:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Frosinone",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-18T19:45:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Inter",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-23T17:00:00Z"
+        }
+      ],
       "Napoli": [
         {
           "matchday": 17,
@@ -4688,41 +4688,115 @@
           "date": "2027-01-24T14:00:00Z"
         }
       ],
-      "Lecce": [
+      "Sassuolo": [
         {
           "matchday": 17,
-          "opponent": "Como",
+          "opponent": "Inter",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-03T11:30:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Udinese",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-07T17:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Cagliari",
           "home": false,
           "difficulty": 4,
+          "date": "2027-01-11T17:30:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Monza",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-17T14:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Fiorentina",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-23T14:00:00Z"
+        }
+      ],
+      "Atalanta": [
+        {
+          "matchday": 17,
+          "opponent": "Udinese",
+          "home": false,
+          "difficulty": 2,
           "date": "2027-01-03T14:00:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Parma",
+          "opponent": "Como",
           "home": true,
-          "difficulty": 1,
-          "date": "2027-01-06T14:00:00Z"
+          "difficulty": 3,
+          "date": "2027-01-06T17:00:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Fiorentina",
+          "opponent": "Torino",
           "home": false,
-          "difficulty": 3,
-          "date": "2027-01-10T14:00:00Z"
+          "difficulty": 4,
+          "date": "2027-01-10T17:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Udinese",
+          "opponent": "Roma",
           "home": true,
-          "difficulty": 1,
+          "difficulty": 4,
+          "date": "2027-01-15T19:45:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Bologna",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-22T19:45:00Z"
+        }
+      ],
+      "Udinese": [
+        {
+          "matchday": 17,
+          "opponent": "Atalanta",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-03T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Sassuolo",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-07T17:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Napoli",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-11T19:45:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Lecce",
+          "home": false,
+          "difficulty": 3,
           "date": "2027-01-17T11:30:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Torino",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-23T14:00:00Z"
+          "opponent": "Roma",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-23T19:45:00Z"
         }
       ],
       "Monza": [
@@ -4799,154 +4873,6 @@
           "date": "2027-01-24T11:30:00Z"
         }
       ],
-      "Udinese": [
-        {
-          "matchday": 17,
-          "opponent": "Atalanta",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-03T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Sassuolo",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-07T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Napoli",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-11T19:45:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Lecce",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-17T11:30:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Roma",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-23T19:45:00Z"
-        }
-      ],
-      "Sassuolo": [
-        {
-          "matchday": 17,
-          "opponent": "Inter",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-03T11:30:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Udinese",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-07T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Cagliari",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-11T17:30:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Monza",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-17T14:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Fiorentina",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-23T14:00:00Z"
-        }
-      ],
-      "Lazio": [
-        {
-          "matchday": 17,
-          "opponent": "Fiorentina",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-02T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Inter",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-06T19:45:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Como",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-10T11:30:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Bologna",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-16T17:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Monza",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-25T19:45:00Z"
-        }
-      ],
-      "Frosinone": [
-        {
-          "matchday": 17,
-          "opponent": "Roma",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-02T17:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Bologna",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-06T14:00:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Monza",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-09T14:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Venezia",
-          "home": false,
-          "difficulty": 2,
-          "date": "2027-01-18T19:45:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Milan",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-24T17:00:00Z"
-        }
-      ],
       "Bologna": [
         {
           "matchday": 17,
@@ -4984,41 +4910,115 @@
           "date": "2027-01-22T19:45:00Z"
         }
       ],
-      "Genoa": [
+      "Inter": [
         {
           "matchday": 17,
-          "opponent": "Cagliari",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-02T11:30:00Z"
+          "opponent": "Sassuolo",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-03T11:30:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Monza",
+          "opponent": "Lazio",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-06T19:45:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Juventus",
           "home": true,
           "difficulty": 3,
+          "date": "2027-01-10T19:45:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Parma",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-15T17:30:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Venezia",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-23T17:00:00Z"
+        }
+      ],
+      "Roma": [
+        {
+          "matchday": 17,
+          "opponent": "Frosinone",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Venezia",
+          "home": false,
+          "difficulty": 2,
           "date": "2027-01-05T17:30:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Bologna",
-          "home": false,
+          "opponent": "Milan",
+          "home": true,
           "difficulty": 4,
-          "date": "2027-01-09T19:45:00Z"
+          "date": "2027-01-09T17:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Juventus",
+          "opponent": "Atalanta",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-17T19:45:00Z"
+          "date": "2027-01-15T19:45:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Parma",
+          "opponent": "Udinese",
           "home": true,
           "difficulty": 1,
-          "date": "2027-01-24T11:30:00Z"
+          "date": "2027-01-23T19:45:00Z"
+        }
+      ],
+      "Lazio": [
+        {
+          "matchday": 17,
+          "opponent": "Fiorentina",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-02T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Inter",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-06T19:45:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Como",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-10T11:30:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Bologna",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-16T17:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Monza",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-25T19:45:00Z"
         }
       ]
     }
@@ -11261,8 +11261,8 @@
       "name": "Vasquez D.",
       "team": "Roma",
       "role": "P",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -11324,6 +11324,40 @@
             "role_perf": 0.06,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2024/25",
+          "league": "Serie A",
+          "team": "Empoli",
+          "pg": 32,
+          "tit": 32,
+          "sub": 0,
+          "min": 2880,
+          "gol": 0,
+          "ast": 0,
+          "gs": 45,
+          "cs": null,
+          "saves": 83,
+          "amm": 2,
+          "esp": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "mv_est": 6.07,
+          "bm_total": -46.0,
+          "bm_pg": -1.44,
+          "fmv_est": 4.63,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.05,
+            "role_perf": 0.04,
+            "discipline": -0.01
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": null,
+          "conv_pct": null,
+          "save_pct": 64.8,
+          "gs_90": 1.41
         }
       ]
     },
@@ -36550,8 +36584,8 @@
       "name": "Bakoune",
       "team": "Monza",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -36611,6 +36645,38 @@
             "role_perf": -0.05,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie B",
+          "team": "Monza",
+          "pg": 22,
+          "tit": 9,
+          "sub": 13,
+          "min": 1047,
+          "gol": 0,
+          "ast": 3,
+          "amm": 2,
+          "esp": 0,
+          "shots": 7,
+          "shots_on_target": 3,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 6.04,
+          "bm_total": 2.0,
+          "bm_pg": 0.09,
+          "fmv_est": 6.13,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.04,
+            "role_perf": 0.01,
+            "discipline": -0.01
+          },
+          "ga_90": 0.26,
+          "shot_acc_pct": 42.9,
+          "conv_pct": 0.0
         }
       ]
     },
@@ -36620,8 +36686,8 @@
       "name": "Dembelè A.",
       "team": "Lecce",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -36681,6 +36747,70 @@
             "role_perf": -0.1,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Torino",
+          "pg": 2,
+          "tit": 0,
+          "sub": 2,
+          "min": 19,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 1,
+          "shots_on_target": 0,
+          "mv_est": 5.99,
+          "bm_total": 0.0,
+          "bm_pg": 0.0,
+          "fmv_est": 5.99,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": -0.01,
+            "discipline": -0.0
+          },
+          "ga_90": null,
+          "shot_acc_pct": 0.0,
+          "conv_pct": null
+        },
+        {
+          "season": "2024/25",
+          "league": "Serie A",
+          "team": "Torino",
+          "pg": 15,
+          "tit": 4,
+          "sub": 11,
+          "min": 448,
+          "gol": 1,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 2,
+          "esp": 1,
+          "shots": 6,
+          "shots_on_target": 2,
+          "mv_est": 5.97,
+          "bm_total": 1.0,
+          "bm_pg": 0.07,
+          "fmv_est": 6.04,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.02,
+            "role_perf": -0.01,
+            "discipline": -0.04
+          },
+          "ga_90": 0.2,
+          "shot_acc_pct": 33.3,
+          "conv_pct": 50.0
         }
       ]
     },
@@ -36690,8 +36820,8 @@
       "name": "Amey",
       "team": "Frosinone",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -36760,8 +36890,8 @@
       "name": "De Silvestri",
       "team": "Bologna",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -36821,6 +36951,134 @@
             "role_perf": 0.01,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Bologna",
+          "pg": 12,
+          "tit": 6,
+          "sub": 6,
+          "min": 491,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 2,
+          "esp": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "mv_est": 5.98,
+          "bm_total": -1.0,
+          "bm_pg": -0.08,
+          "fmv_est": 5.9,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.0,
+            "discipline": -0.02
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": null,
+          "conv_pct": null
+        },
+        {
+          "season": "2024/25",
+          "league": "Serie A",
+          "team": "Bologna",
+          "pg": 18,
+          "tit": 13,
+          "sub": 5,
+          "min": 1069,
+          "gol": 1,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 1,
+          "esp": 0,
+          "shots": 9,
+          "shots_on_target": 4,
+          "mv_est": 6.04,
+          "bm_total": 2.5,
+          "bm_pg": 0.14,
+          "fmv_est": 6.18,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.04,
+            "role_perf": 0.02,
+            "discipline": -0.01
+          },
+          "ga_90": 0.08,
+          "shot_acc_pct": 44.4,
+          "conv_pct": 25.0
+        },
+        {
+          "season": "2023/24",
+          "league": "Serie A",
+          "team": "Bologna",
+          "pg": 15,
+          "tit": 7,
+          "sub": 8,
+          "min": 680,
+          "gol": 2,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 4,
+          "shots_on_target": 2,
+          "mv_est": 6.07,
+          "bm_total": 6.0,
+          "bm_pg": 0.4,
+          "fmv_est": 6.47,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.07,
+            "role_perf": 0.01,
+            "discipline": -0.0
+          },
+          "ga_90": 0.26,
+          "shot_acc_pct": 50.0,
+          "conv_pct": 100.0
+        },
+        {
+          "season": "2022/23",
+          "league": "Serie A",
+          "team": "Bologna",
+          "pg": 15,
+          "tit": 6,
+          "sub": 9,
+          "min": 675,
+          "gol": 1,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 1,
+          "esp": 0,
+          "shots": 6,
+          "shots_on_target": 4,
+          "mv_est": 6.04,
+          "bm_total": 2.5,
+          "bm_pg": 0.17,
+          "fmv_est": 6.21,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.03,
+            "role_perf": 0.02,
+            "discipline": -0.01
+          },
+          "ga_90": 0.13,
+          "shot_acc_pct": 66.7,
+          "conv_pct": 25.0
         }
       ]
     },
@@ -36830,8 +37088,8 @@
       "name": "Drobnic",
       "team": "Parma",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -36900,8 +37158,8 @@
       "name": "Antov",
       "team": "Monza",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -36961,6 +37219,38 @@
             "role_perf": -0.05,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2022/23",
+          "league": "Serie A",
+          "team": "Monza",
+          "pg": 9,
+          "tit": 2,
+          "sub": 7,
+          "min": 308,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 2,
+          "esp": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "mv_est": 5.98,
+          "bm_total": -1.0,
+          "bm_pg": -0.11,
+          "fmv_est": 5.87,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.0,
+            "discipline": -0.02
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": null,
+          "conv_pct": null
         }
       ]
     },
@@ -37005,8 +37295,8 @@
       "name": "Franjic",
       "team": "Venezia",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -37066,6 +37356,70 @@
             "role_perf": 0.03,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie B",
+          "team": "Venezia",
+          "pg": 19,
+          "tit": 15,
+          "sub": 4,
+          "min": 1244,
+          "gol": 0,
+          "ast": 2,
+          "amm": 2,
+          "esp": 0,
+          "shots": 6,
+          "shots_on_target": 1,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 6.05,
+          "bm_total": 1.0,
+          "bm_pg": 0.05,
+          "fmv_est": 6.1,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.04,
+            "role_perf": 0.02,
+            "discipline": -0.02
+          },
+          "ga_90": 0.14,
+          "shot_acc_pct": 16.7,
+          "conv_pct": 0.0
+        },
+        {
+          "season": "2023/24",
+          "league": "Bundesliga",
+          "team": "SV Darmstadt 98",
+          "pg": 20,
+          "tit": 14,
+          "sub": 6,
+          "min": 1237,
+          "gol": 0,
+          "ast": 1,
+          "amm": 5,
+          "esp": 0,
+          "shots": 4,
+          "shots_on_target": 0,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 5.99,
+          "bm_total": -1.5,
+          "bm_pg": -0.07,
+          "fmv_est": 5.92,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.02,
+            "role_perf": 0.02,
+            "discipline": -0.04
+          },
+          "ga_90": 0.07,
+          "shot_acc_pct": 0.0,
+          "conv_pct": null
         }
       ]
     },
@@ -37145,8 +37499,8 @@
       "name": "Idrissi R.",
       "team": "Cagliari",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -37206,6 +37560,38 @@
             "role_perf": -0.02,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Cagliari",
+          "pg": 23,
+          "tit": 4,
+          "sub": 19,
+          "min": 767,
+          "gol": 2,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 3,
+          "esp": 0,
+          "shots": 6,
+          "shots_on_target": 6,
+          "mv_est": 6.03,
+          "bm_total": 4.5,
+          "bm_pg": 0.2,
+          "fmv_est": 6.23,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.03,
+            "role_perf": 0.01,
+            "discipline": -0.01
+          },
+          "ga_90": 0.23,
+          "shot_acc_pct": 100.0,
+          "conv_pct": 33.3
         }
       ]
     },
@@ -37215,8 +37601,8 @@
       "name": "Jean",
       "team": "Lecce",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -37276,6 +37662,70 @@
             "role_perf": -0.05,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Lecce",
+          "pg": 7,
+          "tit": 1,
+          "sub": 6,
+          "min": 191,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 1,
+          "esp": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "mv_est": 5.97,
+          "bm_total": -0.5,
+          "bm_pg": -0.07,
+          "fmv_est": 5.9,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": -0.02,
+            "discipline": -0.01
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": null,
+          "conv_pct": null
+        },
+        {
+          "season": "2024/25",
+          "league": "Serie A",
+          "team": "Lecce",
+          "pg": 19,
+          "tit": 16,
+          "sub": 3,
+          "min": 1391,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 1,
+          "shots_on_target": 1,
+          "mv_est": 6.02,
+          "bm_total": 0.0,
+          "bm_pg": 0.0,
+          "fmv_est": 6.02,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.02,
+            "discipline": -0.0
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 100.0,
+          "conv_pct": 0.0
         }
       ]
     },
@@ -37285,8 +37735,8 @@
       "name": "Maye",
       "team": "Monza",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -37355,8 +37805,8 @@
       "name": "Obric",
       "team": "Atalanta",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -37425,8 +37875,8 @@
       "name": "Omar Fayed",
       "team": "Frosinone",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -37486,6 +37936,38 @@
             "role_perf": -0.05,
             "discipline": -0.02
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Liga Portugal",
+          "team": "Arouca",
+          "pg": 8,
+          "tit": 6,
+          "sub": 2,
+          "min": 553,
+          "gol": 0,
+          "ast": 0,
+          "amm": 4,
+          "esp": 0,
+          "shots": 1,
+          "shots_on_target": 0,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 5.93,
+          "bm_total": -2.0,
+          "bm_pg": -0.25,
+          "fmv_est": 5.68,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.02,
+            "discipline": -0.09
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 0.0,
+          "conv_pct": null
         }
       ]
     },
@@ -37530,8 +38012,8 @@
       "name": "Puczka",
       "team": "Genoa",
       "role": "D",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63012,8 +63494,8 @@
       "name": "Cremaschi",
       "team": "Parma",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63073,6 +63555,38 @@
             "role_perf": 0.0,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Parma",
+          "pg": 8,
+          "tit": 2,
+          "sub": 6,
+          "min": 129,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 1,
+          "shots_on_target": 0,
+          "mv_est": 5.99,
+          "bm_total": 0.0,
+          "bm_pg": 0.0,
+          "fmv_est": 5.99,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": -0.01,
+            "discipline": -0.0
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 0.0,
+          "conv_pct": null
         }
       ]
     },
@@ -63082,8 +63596,8 @@
       "name": "Hasa",
       "team": "Frosinone",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63143,6 +63657,38 @@
             "role_perf": -0.0,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie B",
+          "team": "Carrarese",
+          "pg": 31,
+          "tit": 27,
+          "sub": 4,
+          "min": 2292,
+          "gol": 5,
+          "ast": 4,
+          "amm": 4,
+          "esp": 0,
+          "shots": 61,
+          "shots_on_target": 19,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 6.19,
+          "bm_total": 17.0,
+          "bm_pg": 0.55,
+          "fmv_est": 6.74,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.14,
+            "role_perf": 0.08,
+            "discipline": -0.02
+          },
+          "ga_90": 0.35,
+          "shot_acc_pct": 31.1,
+          "conv_pct": 26.3
         }
       ]
     },
@@ -63152,8 +63698,8 @@
       "name": "Venturino",
       "team": "Genoa",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63213,6 +63759,70 @@
             "role_perf": -0.01,
             "discipline": -0.02
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Roma",
+          "pg": 12,
+          "tit": 1,
+          "sub": 11,
+          "min": 236,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 5,
+          "shots_on_target": 1,
+          "mv_est": 5.99,
+          "bm_total": 0.0,
+          "bm_pg": 0.0,
+          "fmv_est": 5.99,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": -0.01,
+            "discipline": -0.0
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 20.0,
+          "conv_pct": 0.0
+        },
+        {
+          "season": "2024/25",
+          "league": "Serie A",
+          "team": "Genoa",
+          "pg": 6,
+          "tit": 1,
+          "sub": 5,
+          "min": 168,
+          "gol": 2,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 4,
+          "shots_on_target": 3,
+          "mv_est": 6.09,
+          "bm_total": 6.0,
+          "bm_pg": 1.0,
+          "fmv_est": 7.09,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.09,
+            "role_perf": 0.0,
+            "discipline": -0.0
+          },
+          "ga_90": 1.07,
+          "shot_acc_pct": 75.0,
+          "conv_pct": 66.7
         }
       ]
     },
@@ -63222,8 +63832,8 @@
       "name": "Aboukhlal",
       "team": "Torino",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63283,6 +63893,38 @@
             "role_perf": -0.0,
             "discipline": -0.02
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Torino",
+          "pg": 15,
+          "tit": 6,
+          "sub": 9,
+          "min": 508,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 4,
+          "esp": 0,
+          "shots": 7,
+          "shots_on_target": 2,
+          "mv_est": 5.98,
+          "bm_total": -2.0,
+          "bm_pg": -0.13,
+          "fmv_est": 5.85,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.01,
+            "discipline": -0.03
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 28.6,
+          "conv_pct": 0.0
         }
       ]
     },
@@ -63292,8 +63934,8 @@
       "name": "Diallo O.",
       "team": "Parma",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63362,8 +64004,8 @@
       "name": "El Azzouzi A.",
       "team": "Frosinone",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63423,6 +64065,70 @@
             "role_perf": -0.01,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2024/25",
+          "league": "Eredivisie",
+          "team": "PEC Zwolle",
+          "pg": 33,
+          "tit": 33,
+          "sub": 0,
+          "min": 2884,
+          "gol": 1,
+          "ast": 0,
+          "amm": 7,
+          "esp": 0,
+          "shots": 36,
+          "shots_on_target": 5,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 6.03,
+          "bm_total": -0.5,
+          "bm_pg": -0.02,
+          "fmv_est": 6.01,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.02,
+            "role_perf": 0.05,
+            "discipline": -0.04
+          },
+          "ga_90": 0.03,
+          "shot_acc_pct": 13.9,
+          "conv_pct": 20.0
+        },
+        {
+          "season": "2023/24",
+          "league": "Eredivisie",
+          "team": "PEC Zwolle",
+          "pg": 22,
+          "tit": 14,
+          "sub": 8,
+          "min": 1322,
+          "gol": 0,
+          "ast": 0,
+          "amm": 4,
+          "esp": 1,
+          "shots": 9,
+          "shots_on_target": 2,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 5.96,
+          "bm_total": -3.0,
+          "bm_pg": -0.14,
+          "fmv_est": 5.82,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.03,
+            "discipline": -0.07
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 22.2,
+          "conv_pct": 0.0
         }
       ]
     },
@@ -63432,8 +64138,8 @@
       "name": "Fofana Sa.",
       "team": "Lecce",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63493,6 +64199,38 @@
             "role_perf": -0.01,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Lecce",
+          "pg": 5,
+          "tit": 1,
+          "sub": 4,
+          "min": 81,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 2,
+          "shots_on_target": 0,
+          "mv_est": 5.99,
+          "bm_total": 0.0,
+          "bm_pg": 0.0,
+          "fmv_est": 5.99,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": -0.01,
+            "discipline": -0.0
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 0.0,
+          "conv_pct": null
         }
       ]
     },
@@ -63502,8 +64240,8 @@
       "name": "Lahdo",
       "team": "Como",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63572,8 +64310,8 @@
       "name": "Mout",
       "team": "Monza",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63677,8 +64415,8 @@
       "name": "Ciervo",
       "team": "Cagliari",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63738,6 +64476,102 @@
             "role_perf": -0.01,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie B",
+          "team": "Cesena",
+          "pg": 37,
+          "tit": 34,
+          "sub": 3,
+          "min": 2819,
+          "gol": 5,
+          "ast": 3,
+          "amm": 3,
+          "esp": 0,
+          "shots": 32,
+          "shots_on_target": 15,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 6.17,
+          "bm_total": 16.5,
+          "bm_pg": 0.45,
+          "fmv_est": 6.62,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.11,
+            "role_perf": 0.08,
+            "discipline": -0.01
+          },
+          "ga_90": 0.26,
+          "shot_acc_pct": 46.9,
+          "conv_pct": 33.3
+        },
+        {
+          "season": "2024/25",
+          "league": "Serie B",
+          "team": "Cosenza",
+          "pg": 30,
+          "tit": 17,
+          "sub": 13,
+          "min": 1515,
+          "gol": 1,
+          "ast": 2,
+          "amm": 2,
+          "esp": 0,
+          "shots": 30,
+          "shots_on_target": 9,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 6.05,
+          "bm_total": 4.0,
+          "bm_pg": 0.13,
+          "fmv_est": 6.18,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.04,
+            "role_perf": 0.02,
+            "discipline": -0.01
+          },
+          "ga_90": 0.18,
+          "shot_acc_pct": 30.0,
+          "conv_pct": 11.1
+        },
+        {
+          "season": "2023/24",
+          "league": "Serie B",
+          "team": "Sudtirol",
+          "pg": 27,
+          "tit": 14,
+          "sub": 13,
+          "min": 1370,
+          "gol": 2,
+          "ast": 0,
+          "amm": 1,
+          "esp": 0,
+          "shots": 2,
+          "shots_on_target": 2,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 6.04,
+          "bm_total": 5.5,
+          "bm_pg": 0.2,
+          "fmv_est": 6.24,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.04,
+            "role_perf": 0.01,
+            "discipline": -0.01
+          },
+          "ga_90": 0.13,
+          "shot_acc_pct": 100.0,
+          "conv_pct": 100.0
         }
       ]
     },
@@ -63782,8 +64616,8 @@
       "name": "Comotto",
       "team": "Milan",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63843,6 +64677,38 @@
             "role_perf": -0.01,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie B",
+          "team": "Spezia",
+          "pg": 28,
+          "tit": 9,
+          "sub": 19,
+          "min": 1247,
+          "gol": 0,
+          "ast": 0,
+          "amm": 3,
+          "esp": 0,
+          "shots": 18,
+          "shots_on_target": 5,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 6.0,
+          "bm_total": -1.5,
+          "bm_pg": -0.05,
+          "fmv_est": 5.95,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.01,
+            "discipline": -0.01
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 27.8,
+          "conv_pct": 0.0
         }
       ]
     },
@@ -63887,8 +64753,8 @@
       "name": "Forson O.",
       "team": "Monza",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -63948,6 +64814,38 @@
             "role_perf": -0.01,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2024/25",
+          "league": "Serie A",
+          "team": "Monza",
+          "pg": 9,
+          "tit": 1,
+          "sub": 8,
+          "min": 224,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 5,
+          "shots_on_target": 1,
+          "mv_est": 5.99,
+          "bm_total": 0.0,
+          "bm_pg": 0.0,
+          "fmv_est": 5.99,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": -0.01,
+            "discipline": -0.0
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 20.0,
+          "conv_pct": 0.0
         }
       ]
     },
@@ -63992,8 +64890,8 @@
       "name": "Kaba",
       "team": "Lecce",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -64053,6 +64951,102 @@
             "role_perf": 0.01,
             "discipline": -0.01
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Lecce",
+          "pg": 15,
+          "tit": 5,
+          "sub": 10,
+          "min": 626,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 1,
+          "esp": 0,
+          "shots": 9,
+          "shots_on_target": 4,
+          "mv_est": 6.01,
+          "bm_total": -0.5,
+          "bm_pg": -0.03,
+          "fmv_est": 5.98,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.02,
+            "discipline": -0.01
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 44.4,
+          "conv_pct": 0.0
+        },
+        {
+          "season": "2024/25",
+          "league": "Serie A",
+          "team": "Lecce",
+          "pg": 15,
+          "tit": 2,
+          "sub": 13,
+          "min": 451,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 1,
+          "esp": 0,
+          "shots": 4,
+          "shots_on_target": 0,
+          "mv_est": 5.99,
+          "bm_total": -0.5,
+          "bm_pg": -0.03,
+          "fmv_est": 5.96,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.0,
+            "discipline": -0.01
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 0.0,
+          "conv_pct": null
+        },
+        {
+          "season": "2023/24",
+          "league": "Serie A",
+          "team": "Lecce",
+          "pg": 23,
+          "tit": 15,
+          "sub": 8,
+          "min": 1390,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 3,
+          "esp": 1,
+          "shots": 14,
+          "shots_on_target": 6,
+          "mv_est": 5.98,
+          "bm_total": -2.5,
+          "bm_pg": -0.11,
+          "fmv_est": 5.87,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.04,
+            "discipline": -0.06
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": 42.9,
+          "conv_pct": 0.0
         }
       ]
     },
@@ -64097,8 +65091,8 @@
       "name": "Libra",
       "team": "Bologna",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -64167,8 +65161,8 @@
       "name": "Liteta",
       "team": "Cagliari",
       "role": "C",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -64228,6 +65222,38 @@
             "role_perf": -0.01,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Cagliari",
+          "pg": 4,
+          "tit": 4,
+          "sub": 0,
+          "min": 266,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 0,
+          "shots_on_target": 0,
+          "mv_est": 6.02,
+          "bm_total": 0.0,
+          "bm_pg": 0.0,
+          "fmv_est": 6.02,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": 0.02,
+            "discipline": -0.0
+          },
+          "ga_90": 0.0,
+          "shot_acc_pct": null,
+          "conv_pct": null
         }
       ]
     },
@@ -74954,8 +75980,8 @@
       "name": "Lauberbach",
       "team": "Venezia",
       "role": "A",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -75015,6 +76041,38 @@
             "role_perf": -0.03,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie B",
+          "team": "Venezia",
+          "pg": 12,
+          "tit": 4,
+          "sub": 8,
+          "min": 488,
+          "gol": 1,
+          "ast": 0,
+          "amm": 0,
+          "esp": 0,
+          "shots": 17,
+          "shots_on_target": 6,
+          "gs": 0,
+          "saves": null,
+          "cs": null,
+          "mv_est": 6.03,
+          "bm_total": 3.0,
+          "bm_pg": 0.25,
+          "fmv_est": 6.28,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.03,
+            "role_perf": 0.0,
+            "discipline": -0.0
+          },
+          "ga_90": 0.18,
+          "shot_acc_pct": 35.3,
+          "conv_pct": 16.7
         }
       ]
     },
@@ -75024,8 +76082,8 @@
       "name": "Trepy",
       "team": "Cagliari",
       "role": "A",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -75085,6 +76143,38 @@
             "role_perf": -0.02,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Cagliari",
+          "pg": 8,
+          "tit": 0,
+          "sub": 8,
+          "min": 83,
+          "gol": 1,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 7,
+          "shots_on_target": 2,
+          "mv_est": 6.01,
+          "bm_total": 3.0,
+          "bm_pg": 0.38,
+          "fmv_est": 6.39,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.02,
+            "role_perf": -0.02,
+            "discipline": -0.0
+          },
+          "ga_90": 1.08,
+          "shot_acc_pct": 28.6,
+          "conv_pct": 50.0
         }
       ]
     },
@@ -75094,8 +76184,8 @@
       "name": "De Martis",
       "team": "Parma",
       "role": "A",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -75164,8 +76254,8 @@
       "name": "Havel",
       "team": "Genoa",
       "role": "A",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -75304,8 +76394,8 @@
       "name": "Robinho Junior",
       "team": "Genoa",
       "role": "A",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -75374,8 +76464,8 @@
       "name": "Skjellerup",
       "team": "Sassuolo",
       "role": "A",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
@@ -75435,6 +76525,38 @@
             "role_perf": -0.03,
             "discipline": -0.0
           }
+        },
+        {
+          "season": "2025/26",
+          "league": "Serie A",
+          "team": "Sassuolo",
+          "pg": 1,
+          "tit": 0,
+          "sub": 1,
+          "min": 9,
+          "gol": 0,
+          "ast": 0,
+          "gs": 0,
+          "cs": null,
+          "saves": null,
+          "amm": 0,
+          "esp": 0,
+          "shots": 1,
+          "shots_on_target": 0,
+          "mv_est": 5.97,
+          "bm_total": 0.0,
+          "bm_pg": 0.0,
+          "fmv_est": 5.97,
+          "mv_breakdown": {
+            "base": 6.0,
+            "team": 0.0,
+            "bonus_impact": 0.0,
+            "role_perf": -0.03,
+            "discipline": -0.0
+          },
+          "ga_90": null,
+          "shot_acc_pct": 0.0,
+          "conv_pct": null
         }
       ]
     },
@@ -75444,8 +76566,8 @@
       "name": "Vinciati",
       "team": "Udinese",
       "role": "A",
-      "history_updated_at": null,
-      "history_schema": null,
+      "history_updated_at": "2027-01-01T15:16:58Z",
+      "history_schema": "3.0",
       "current": {
         "season": "2026/27",
         "league": "Serie A",
