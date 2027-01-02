@@ -3,7 +3,7 @@
     "schema_version": "3.0",
     "mode": "auto_zero_excel_core_v2",
     "season": "2026/27",
-    "generated_at": "2027-01-01T15:16:58Z",
+    "generated_at": "2027-01-02T13:59:09Z",
     "current_matchday": 17,
     "sources": {
       "calendar": "football-data.org v4 (SA)",
@@ -14,8 +14,8 @@
     "players_with_stats": 482,
     "players_with_minutes": 482,
     "players_with_history": 445,
-    "matched_live": 528,
-    "history_fetched_this_run": 36,
+    "matched_live": 527,
+    "history_fetched_this_run": 0,
     "mv_model": "Base 6.00 + contesto squadra (W-L & difesa) + impatto bonus sul voto + prestazione ruolo (tiri/parate/CS) - disciplinare, pesato sul minutaggio",
     "fmv_formula": "MV* + (Gol*3 + Assist*1 - Amm*0.5 - Esp*1 - GS_portiere*1) / PG (+ CS/PG se Imbattibilità ON)"
   },
@@ -1819,11 +1819,11 @@
         {
           "matchday": 17,
           "date": "2027-01-02T11:30:00Z",
-          "status": "TIMED",
+          "status": "FINISHED",
           "home": "Cagliari",
           "away": "Genoa",
-          "home_score": null,
-          "away_score": null,
+          "home_score": 2,
+          "away_score": 1,
           "home_diff": 2,
           "away_diff": 4
         },
@@ -4281,14 +4281,303 @@
       ]
     },
     "next_by_team": {
-      "Genoa": [
+      "Roma": [
         {
           "matchday": 17,
+          "opponent": "Frosinone",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-02T17:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Venezia",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-05T17:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Milan",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-09T17:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Atalanta",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-15T19:45:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Udinese",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-23T19:45:00Z"
+        }
+      ],
+      "Inter": [
+        {
+          "matchday": 17,
+          "opponent": "Sassuolo",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-03T11:30:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Lazio",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-06T19:45:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Juventus",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-10T19:45:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Parma",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-15T17:30:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Venezia",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-23T17:00:00Z"
+        }
+      ],
+      "Cagliari": [
+        {
+          "matchday": 18,
+          "opponent": "Napoli",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-07T19:45:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Sassuolo",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-11T17:30:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Como",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-16T14:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Juventus",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-24T19:45:00Z"
+        },
+        {
+          "matchday": 22,
+          "opponent": "Parma",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-31T00:00:00Z"
+        }
+      ],
+      "Monza": [
+        {
+          "matchday": 17,
+          "opponent": "Milan",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-02T19:45:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Genoa",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-05T17:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Frosinone",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-09T14:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Sassuolo",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-17T14:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Lazio",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-25T19:45:00Z"
+        }
+      ],
+      "Sassuolo": [
+        {
+          "matchday": 17,
+          "opponent": "Inter",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-03T11:30:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Udinese",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-07T17:30:00Z"
+        },
+        {
+          "matchday": 19,
           "opponent": "Cagliari",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-02T11:30:00Z"
+          "date": "2027-01-11T17:30:00Z"
         },
+        {
+          "matchday": 20,
+          "opponent": "Monza",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-17T14:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Fiorentina",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-23T14:00:00Z"
+        }
+      ],
+      "Lecce": [
+        {
+          "matchday": 17,
+          "opponent": "Como",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-03T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Parma",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-06T14:00:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Fiorentina",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-10T14:00:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Udinese",
+          "home": true,
+          "difficulty": 1,
+          "date": "2027-01-17T11:30:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Torino",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-23T14:00:00Z"
+        }
+      ],
+      "Udinese": [
+        {
+          "matchday": 17,
+          "opponent": "Atalanta",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-03T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Sassuolo",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-07T17:30:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Napoli",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-11T19:45:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Lecce",
+          "home": false,
+          "difficulty": 3,
+          "date": "2027-01-17T11:30:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Roma",
+          "home": false,
+          "difficulty": 5,
+          "date": "2027-01-23T19:45:00Z"
+        }
+      ],
+      "Como": [
+        {
+          "matchday": 17,
+          "opponent": "Lecce",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-03T14:00:00Z"
+        },
+        {
+          "matchday": 18,
+          "opponent": "Atalanta",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-06T17:00:00Z"
+        },
+        {
+          "matchday": 19,
+          "opponent": "Lazio",
+          "home": true,
+          "difficulty": 4,
+          "date": "2027-01-10T11:30:00Z"
+        },
+        {
+          "matchday": 20,
+          "opponent": "Cagliari",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-16T14:00:00Z"
+        },
+        {
+          "matchday": 21,
+          "opponent": "Napoli",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-24T14:00:00Z"
+        }
+      ],
+      "Genoa": [
         {
           "matchday": 18,
           "opponent": "Monza",
@@ -4316,80 +4605,50 @@
           "home": true,
           "difficulty": 1,
           "date": "2027-01-24T11:30:00Z"
+        },
+        {
+          "matchday": 22,
+          "opponent": "Lecce",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-31T00:00:00Z"
         }
       ],
-      "Frosinone": [
+      "Milan": [
         {
           "matchday": 17,
-          "opponent": "Roma",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-02T17:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Bologna",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-06T14:00:00Z"
-        },
-        {
-          "matchday": 19,
           "opponent": "Monza",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-09T14:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Venezia",
-          "home": false,
-          "difficulty": 2,
-          "date": "2027-01-18T19:45:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Milan",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-24T17:00:00Z"
-        }
-      ],
-      "Juventus": [
-        {
-          "matchday": 17,
-          "opponent": "Bologna",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-03T19:45:00Z"
+          "date": "2027-01-02T19:45:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Torino",
+          "opponent": "Fiorentina",
           "home": true,
-          "difficulty": 3,
-          "date": "2027-01-06T11:30:00Z"
+          "difficulty": 2,
+          "date": "2027-01-05T19:45:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Inter",
+          "opponent": "Roma",
           "home": false,
           "difficulty": 5,
-          "date": "2027-01-10T19:45:00Z"
+          "date": "2027-01-09T17:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Genoa",
+          "opponent": "Torino",
           "home": true,
-          "difficulty": 2,
-          "date": "2027-01-17T19:45:00Z"
+          "difficulty": 3,
+          "date": "2027-01-17T17:00:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Cagliari",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-24T19:45:00Z"
+          "opponent": "Frosinone",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-24T17:00:00Z"
         }
       ],
       "Torino": [
@@ -4466,151 +4725,77 @@
           "date": "2027-01-23T14:00:00Z"
         }
       ],
-      "Lecce": [
+      "Frosinone": [
         {
           "matchday": 17,
-          "opponent": "Como",
+          "opponent": "Roma",
           "home": false,
-          "difficulty": 4,
-          "date": "2027-01-03T14:00:00Z"
+          "difficulty": 5,
+          "date": "2027-01-02T17:00:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Parma",
+          "opponent": "Bologna",
           "home": true,
-          "difficulty": 1,
+          "difficulty": 3,
           "date": "2027-01-06T14:00:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Fiorentina",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-10T14:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Udinese",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-17T11:30:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Torino",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-23T14:00:00Z"
-        }
-      ],
-      "Milan": [
-        {
-          "matchday": 17,
           "opponent": "Monza",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-02T19:45:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Fiorentina",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-05T19:45:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Roma",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-09T17:00:00Z"
+          "date": "2027-01-09T14:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Torino",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-17T17:00:00Z"
+          "opponent": "Venezia",
+          "home": false,
+          "difficulty": 2,
+          "date": "2027-01-18T19:45:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Frosinone",
-          "home": false,
+          "opponent": "Milan",
+          "home": true,
           "difficulty": 4,
           "date": "2027-01-24T17:00:00Z"
         }
       ],
-      "Cagliari": [
+      "Napoli": [
         {
           "matchday": 17,
-          "opponent": "Genoa",
-          "home": true,
+          "opponent": "Parma",
+          "home": false,
           "difficulty": 2,
-          "date": "2027-01-02T11:30:00Z"
+          "date": "2027-01-03T17:00:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Napoli",
-          "home": false,
-          "difficulty": 4,
+          "opponent": "Cagliari",
+          "home": true,
+          "difficulty": 3,
           "date": "2027-01-07T19:45:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Sassuolo",
-          "home": true,
+          "opponent": "Udinese",
+          "home": false,
           "difficulty": 2,
-          "date": "2027-01-11T17:30:00Z"
+          "date": "2027-01-11T19:45:00Z"
         },
         {
           "matchday": 20,
+          "opponent": "Fiorentina",
+          "home": true,
+          "difficulty": 2,
+          "date": "2027-01-16T19:45:00Z"
+        },
+        {
+          "matchday": 21,
           "opponent": "Como",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-16T14:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Juventus",
           "home": false,
           "difficulty": 4,
-          "date": "2027-01-24T19:45:00Z"
-        }
-      ],
-      "Como": [
-        {
-          "matchday": 17,
-          "opponent": "Lecce",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-03T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Atalanta",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-06T17:00:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Lazio",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-10T11:30:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Cagliari",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-16T14:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Napoli",
-          "home": true,
-          "difficulty": 3,
           "date": "2027-01-24T14:00:00Z"
         }
       ],
@@ -4651,78 +4836,41 @@
           "date": "2027-01-23T17:00:00Z"
         }
       ],
-      "Napoli": [
+      "Parma": [
         {
           "matchday": 17,
-          "opponent": "Parma",
-          "home": false,
-          "difficulty": 2,
+          "opponent": "Napoli",
+          "home": true,
+          "difficulty": 3,
           "date": "2027-01-03T17:00:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Cagliari",
-          "home": true,
+          "opponent": "Lecce",
+          "home": false,
           "difficulty": 3,
-          "date": "2027-01-07T19:45:00Z"
+          "date": "2027-01-06T14:00:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Udinese",
-          "home": false,
-          "difficulty": 2,
-          "date": "2027-01-11T19:45:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Fiorentina",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-16T19:45:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Como",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-24T14:00:00Z"
-        }
-      ],
-      "Sassuolo": [
-        {
-          "matchday": 17,
-          "opponent": "Inter",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-03T11:30:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Udinese",
+          "opponent": "Venezia",
           "home": true,
           "difficulty": 1,
-          "date": "2027-01-07T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Cagliari",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-11T17:30:00Z"
+          "date": "2027-01-10T14:00:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Monza",
+          "opponent": "Inter",
           "home": true,
-          "difficulty": 3,
-          "date": "2027-01-17T14:00:00Z"
+          "difficulty": 4,
+          "date": "2027-01-15T17:30:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Fiorentina",
+          "opponent": "Genoa",
           "home": false,
           "difficulty": 3,
-          "date": "2027-01-23T14:00:00Z"
+          "date": "2027-01-24T11:30:00Z"
         }
       ],
       "Atalanta": [
@@ -4762,117 +4910,6 @@
           "date": "2027-01-22T19:45:00Z"
         }
       ],
-      "Udinese": [
-        {
-          "matchday": 17,
-          "opponent": "Atalanta",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-03T14:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Sassuolo",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-07T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Napoli",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-11T19:45:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Lecce",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-17T11:30:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Roma",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-23T19:45:00Z"
-        }
-      ],
-      "Monza": [
-        {
-          "matchday": 17,
-          "opponent": "Milan",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-02T19:45:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Genoa",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-05T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Frosinone",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-09T14:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Sassuolo",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-17T14:00:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Lazio",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-25T19:45:00Z"
-        }
-      ],
-      "Parma": [
-        {
-          "matchday": 17,
-          "opponent": "Napoli",
-          "home": true,
-          "difficulty": 3,
-          "date": "2027-01-03T17:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Lecce",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-06T14:00:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Venezia",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-10T14:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Inter",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-15T17:30:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Genoa",
-          "home": false,
-          "difficulty": 3,
-          "date": "2027-01-24T11:30:00Z"
-        }
-      ],
       "Bologna": [
         {
           "matchday": 17,
@@ -4910,78 +4947,41 @@
           "date": "2027-01-22T19:45:00Z"
         }
       ],
-      "Inter": [
+      "Juventus": [
         {
           "matchday": 17,
-          "opponent": "Sassuolo",
-          "home": true,
-          "difficulty": 2,
-          "date": "2027-01-03T11:30:00Z"
+          "opponent": "Bologna",
+          "home": false,
+          "difficulty": 4,
+          "date": "2027-01-03T19:45:00Z"
         },
         {
           "matchday": 18,
-          "opponent": "Lazio",
-          "home": false,
-          "difficulty": 5,
-          "date": "2027-01-06T19:45:00Z"
+          "opponent": "Torino",
+          "home": true,
+          "difficulty": 3,
+          "date": "2027-01-06T11:30:00Z"
         },
         {
           "matchday": 19,
-          "opponent": "Juventus",
-          "home": true,
-          "difficulty": 3,
+          "opponent": "Inter",
+          "home": false,
+          "difficulty": 5,
           "date": "2027-01-10T19:45:00Z"
         },
         {
           "matchday": 20,
-          "opponent": "Parma",
-          "home": false,
+          "opponent": "Genoa",
+          "home": true,
           "difficulty": 2,
-          "date": "2027-01-15T17:30:00Z"
+          "date": "2027-01-17T19:45:00Z"
         },
         {
           "matchday": 21,
-          "opponent": "Venezia",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-23T17:00:00Z"
-        }
-      ],
-      "Roma": [
-        {
-          "matchday": 17,
-          "opponent": "Frosinone",
+          "opponent": "Cagliari",
           "home": true,
           "difficulty": 3,
-          "date": "2027-01-02T17:00:00Z"
-        },
-        {
-          "matchday": 18,
-          "opponent": "Venezia",
-          "home": false,
-          "difficulty": 2,
-          "date": "2027-01-05T17:30:00Z"
-        },
-        {
-          "matchday": 19,
-          "opponent": "Milan",
-          "home": true,
-          "difficulty": 4,
-          "date": "2027-01-09T17:00:00Z"
-        },
-        {
-          "matchday": 20,
-          "opponent": "Atalanta",
-          "home": false,
-          "difficulty": 4,
-          "date": "2027-01-15T19:45:00Z"
-        },
-        {
-          "matchday": 21,
-          "opponent": "Udinese",
-          "home": true,
-          "difficulty": 1,
-          "date": "2027-01-23T19:45:00Z"
+          "date": "2027-01-24T19:45:00Z"
         }
       ],
       "Lazio": [
@@ -5176,6 +5176,21 @@
     },
     {
       "pos": 11,
+      "team": "Cagliari",
+      "pg": 17,
+      "w": 6,
+      "d": 2,
+      "l": 9,
+      "gf": 13,
+      "ga": 23,
+      "gd": -10,
+      "pts": 20,
+      "cs": 5,
+      "form": "",
+      "difficulty_rating": 3
+    },
+    {
+      "pos": 12,
       "team": "Torino",
       "pg": 16,
       "w": 5,
@@ -5190,7 +5205,7 @@
       "difficulty_rating": 3
     },
     {
-      "pos": 12,
+      "pos": 13,
       "team": "Monza",
       "pg": 16,
       "w": 6,
@@ -5205,30 +5220,15 @@
       "difficulty_rating": 3
     },
     {
-      "pos": 13,
-      "team": "Cagliari",
-      "pg": 16,
-      "w": 5,
-      "d": 2,
-      "l": 9,
-      "gf": 11,
-      "ga": 22,
-      "gd": -11,
-      "pts": 17,
-      "cs": 5,
-      "form": "",
-      "difficulty_rating": 3
-    },
-    {
       "pos": 14,
       "team": "Genoa",
-      "pg": 16,
+      "pg": 17,
       "w": 5,
       "d": 2,
-      "l": 9,
-      "gf": 15,
-      "ga": 27,
-      "gd": -12,
+      "l": 10,
+      "gf": 16,
+      "ga": 29,
+      "gd": -13,
       "pts": 17,
       "cs": 3,
       "form": "",
@@ -6362,17 +6362,17 @@
         "saves": 68,
         "bm_total": -22.0,
         "bm_pg": -1.38,
-        "fmv_est": 4.9,
+        "fmv_est": 4.91,
         "ga_90": 0.0,
         "shot_acc_pct": null,
         "conv_pct": null,
         "save_pct": 75.6,
         "gs_90": 1.38,
-        "mv_est": 6.28,
+        "mv_est": 6.29,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
-          "bonus_impact": 0.31,
+          "team": -0.05,
+          "bonus_impact": 0.3,
           "role_perf": 0.03,
           "discipline": -0.0
         }
@@ -6394,14 +6394,14 @@
           "saves": 68,
           "bm_total": -22.0,
           "bm_pg": -1.38,
-          "fmv_est": 4.9,
+          "fmv_est": 4.91,
           "tit": 16,
           "sub": 0,
-          "mv_est": 6.28,
+          "mv_est": 6.29,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
-            "bonus_impact": 0.31,
+            "team": -0.05,
+            "bonus_impact": 0.3,
             "role_perf": 0.03,
             "discipline": -0.0
           }
@@ -8208,17 +8208,17 @@
         "saves": 53,
         "bm_total": -27.0,
         "bm_pg": -1.69,
-        "fmv_est": 4.36,
+        "fmv_est": 4.34,
         "ga_90": 0.0,
         "shot_acc_pct": null,
         "conv_pct": null,
         "save_pct": 66.2,
         "gs_90": 1.69,
-        "mv_est": 6.05,
+        "mv_est": 6.03,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
-          "bonus_impact": 0.1,
+          "team": -0.08,
+          "bonus_impact": 0.09,
           "role_perf": 0.01,
           "discipline": -0.0
         }
@@ -8240,14 +8240,14 @@
           "saves": 53,
           "bm_total": -27.0,
           "bm_pg": -1.69,
-          "fmv_est": 4.36,
+          "fmv_est": 4.34,
           "tit": 16,
           "sub": 0,
-          "mv_est": 6.05,
+          "mv_est": 6.03,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
-            "bonus_impact": 0.1,
+            "team": -0.08,
+            "bonus_impact": 0.09,
             "role_perf": 0.01,
             "discipline": -0.0
           }
@@ -15548,16 +15548,16 @@
         "saves": null,
         "bm_total": -2.0,
         "bm_pg": -0.17,
-        "fmv_est": 5.72,
+        "fmv_est": 5.71,
         "ga_90": 0.0,
         "shot_acc_pct": 55.6,
         "conv_pct": 0.0,
-        "mv_est": 5.89,
+        "mv_est": 5.88,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.0,
-          "role_perf": 0.02,
+          "role_perf": 0.01,
           "discipline": -0.06
         }
       },
@@ -15578,15 +15578,15 @@
           "saves": null,
           "bm_total": -2.0,
           "bm_pg": -0.17,
-          "fmv_est": 5.72,
+          "fmv_est": 5.71,
           "tit": 12,
           "sub": 0,
-          "mv_est": 5.89,
+          "mv_est": 5.88,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.0,
-            "role_perf": 0.02,
+            "role_perf": 0.01,
             "discipline": -0.06
           }
         },
@@ -17546,14 +17546,14 @@
         "saves": null,
         "bm_total": 1.0,
         "bm_pg": 0.07,
-        "fmv_est": 5.96,
+        "fmv_est": 5.95,
         "ga_90": 0.07,
         "shot_acc_pct": 12.5,
         "conv_pct": 50.0,
-        "mv_est": 5.89,
+        "mv_est": 5.88,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.04,
           "role_perf": -0.01,
           "discipline": -0.08
@@ -17576,13 +17576,13 @@
           "saves": null,
           "bm_total": 1.0,
           "bm_pg": 0.07,
-          "fmv_est": 5.96,
+          "fmv_est": 5.95,
           "tit": 15,
           "sub": 0,
-          "mv_est": 5.89,
+          "mv_est": 5.88,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.04,
             "role_perf": -0.01,
             "discipline": -0.08
@@ -18414,14 +18414,14 @@
         "saves": null,
         "bm_total": -1.5,
         "bm_pg": -0.09,
-        "fmv_est": 5.84,
+        "fmv_est": 5.87,
         "ga_90": 0.0,
         "shot_acc_pct": 25.0,
         "conv_pct": 0.0,
-        "mv_est": 5.93,
+        "mv_est": 5.96,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.0,
           "role_perf": 0.03,
           "discipline": -0.03
@@ -18444,13 +18444,13 @@
           "saves": null,
           "bm_total": -1.5,
           "bm_pg": -0.09,
-          "fmv_est": 5.84,
+          "fmv_est": 5.87,
           "tit": 15,
           "sub": 1,
-          "mv_est": 5.93,
+          "mv_est": 5.96,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.0,
             "role_perf": 0.03,
             "discipline": -0.03
@@ -19946,14 +19946,14 @@
         "saves": null,
         "bm_total": -1.5,
         "bm_pg": -0.09,
-        "fmv_est": 5.84,
+        "fmv_est": 5.86,
         "ga_90": 0.0,
         "shot_acc_pct": 0.0,
         "conv_pct": null,
-        "mv_est": 5.93,
+        "mv_est": 5.95,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.0,
           "role_perf": 0.03,
           "discipline": -0.03
@@ -19976,13 +19976,13 @@
           "saves": null,
           "bm_total": -1.5,
           "bm_pg": -0.09,
-          "fmv_est": 5.84,
+          "fmv_est": 5.86,
           "tit": 16,
           "sub": 0,
-          "mv_est": 5.93,
+          "mv_est": 5.95,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.0,
             "role_perf": 0.03,
             "discipline": -0.03
@@ -20048,11 +20048,11 @@
         "saves": null,
         "bm_total": -0.5,
         "bm_pg": -0.12,
-        "fmv_est": 5.82,
+        "fmv_est": 5.83,
         "ga_90": 0.0,
         "shot_acc_pct": null,
         "conv_pct": null,
-        "mv_est": 5.94,
+        "mv_est": 5.95,
         "mv_breakdown": {
           "base": 6.0,
           "team": -0.02,
@@ -20078,10 +20078,10 @@
           "saves": null,
           "bm_total": -0.5,
           "bm_pg": -0.12,
-          "fmv_est": 5.82,
+          "fmv_est": 5.83,
           "tit": 0,
           "sub": 4,
-          "mv_est": 5.94,
+          "mv_est": 5.95,
           "mv_breakdown": {
             "base": 6.0,
             "team": -0.02,
@@ -24045,14 +24045,14 @@
         "saves": null,
         "bm_total": 2.0,
         "bm_pg": 0.17,
-        "fmv_est": 6.1,
+        "fmv_est": 6.08,
         "ga_90": 0.11,
         "shot_acc_pct": 9.1,
         "conv_pct": 100.0,
-        "mv_est": 5.93,
+        "mv_est": 5.91,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.05,
           "role_perf": -0.03,
           "discipline": -0.03
@@ -24075,13 +24075,13 @@
           "saves": null,
           "bm_total": 2.0,
           "bm_pg": 0.17,
-          "fmv_est": 6.1,
+          "fmv_est": 6.08,
           "tit": 10,
           "sub": 2,
-          "mv_est": 5.93,
+          "mv_est": 5.91,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.05,
             "role_perf": -0.03,
             "discipline": -0.03
@@ -24639,14 +24639,14 @@
         "saves": null,
         "bm_total": -1.5,
         "bm_pg": -0.09,
-        "fmv_est": 5.79,
+        "fmv_est": 5.78,
         "ga_90": 0.0,
         "shot_acc_pct": 0.0,
         "conv_pct": null,
-        "mv_est": 5.88,
+        "mv_est": 5.87,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.0,
           "role_perf": -0.02,
           "discipline": -0.03
@@ -24669,13 +24669,13 @@
           "saves": null,
           "bm_total": -1.5,
           "bm_pg": -0.09,
-          "fmv_est": 5.79,
+          "fmv_est": 5.78,
           "tit": 14,
           "sub": 2,
-          "mv_est": 5.88,
+          "mv_est": 5.87,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.0,
             "role_perf": -0.02,
             "discipline": -0.03
@@ -26771,16 +26771,16 @@
         "saves": null,
         "bm_total": -0.5,
         "bm_pg": -0.1,
-        "fmv_est": 5.84,
+        "fmv_est": 5.86,
         "ga_90": 0.0,
         "shot_acc_pct": 33.3,
         "conv_pct": 0.0,
-        "mv_est": 5.94,
+        "mv_est": 5.96,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.0,
-          "role_perf": 0.04,
+          "role_perf": 0.05,
           "discipline": -0.04
         }
       },
@@ -26801,15 +26801,15 @@
           "saves": null,
           "bm_total": -0.5,
           "bm_pg": -0.1,
-          "fmv_est": 5.84,
+          "fmv_est": 5.86,
           "tit": 5,
           "sub": 0,
-          "mv_est": 5.94,
+          "mv_est": 5.96,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.0,
-            "role_perf": 0.04,
+            "role_perf": 0.05,
             "discipline": -0.04
           }
         },
@@ -31625,14 +31625,14 @@
         "saves": null,
         "bm_total": -0.5,
         "bm_pg": -0.08,
-        "fmv_est": 5.81,
+        "fmv_est": 5.79,
         "ga_90": 0.0,
         "shot_acc_pct": 0.0,
         "conv_pct": null,
-        "mv_est": 5.89,
+        "mv_est": 5.87,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.0,
           "role_perf": -0.02,
           "discipline": -0.03
@@ -31655,13 +31655,13 @@
           "saves": null,
           "bm_total": -0.5,
           "bm_pg": -0.08,
-          "fmv_est": 5.81,
+          "fmv_est": 5.79,
           "tit": 5,
           "sub": 1,
-          "mv_est": 5.89,
+          "mv_est": 5.87,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.0,
             "role_perf": -0.02,
             "discipline": -0.03
@@ -32091,14 +32091,14 @@
         "saves": null,
         "bm_total": -1.0,
         "bm_pg": -0.2,
-        "fmv_est": 5.7,
+        "fmv_est": 5.72,
         "ga_90": 0.0,
         "shot_acc_pct": 100.0,
         "conv_pct": 0.0,
-        "mv_est": 5.9,
+        "mv_est": 5.92,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.0,
           "role_perf": 0.04,
           "discipline": -0.07
@@ -32121,13 +32121,13 @@
           "saves": null,
           "bm_total": -1.0,
           "bm_pg": -0.2,
-          "fmv_est": 5.7,
+          "fmv_est": 5.72,
           "tit": 3,
           "sub": 2,
-          "mv_est": 5.9,
+          "mv_est": 5.92,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.0,
             "role_perf": 0.04,
             "discipline": -0.07
@@ -32161,11 +32161,11 @@
         "saves": null,
         "bm_total": -1.0,
         "bm_pg": -0.5,
-        "fmv_est": 5.35,
+        "fmv_est": 5.34,
         "ga_90": 0.0,
         "shot_acc_pct": null,
         "conv_pct": null,
-        "mv_est": 5.85,
+        "mv_est": 5.84,
         "mv_breakdown": {
           "base": 6.0,
           "team": -0.03,
@@ -32191,10 +32191,10 @@
           "saves": null,
           "bm_total": -1.0,
           "bm_pg": -0.5,
-          "fmv_est": 5.35,
+          "fmv_est": 5.34,
           "tit": 1,
           "sub": 1,
-          "mv_est": 5.85,
+          "mv_est": 5.84,
           "mv_breakdown": {
             "base": 6.0,
             "team": -0.03,
@@ -32861,14 +32861,14 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.94,
+        "fmv_est": 5.96,
         "ga_90": 0.0,
         "shot_acc_pct": 0.0,
         "conv_pct": null,
-        "mv_est": 5.94,
+        "mv_est": 5.96,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.05,
+          "team": -0.03,
           "bonus_impact": 0.0,
           "role_perf": -0.01,
           "discipline": -0.0
@@ -32891,13 +32891,13 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.94,
+          "fmv_est": 5.96,
           "tit": 3,
           "sub": 5,
-          "mv_est": 5.94,
+          "mv_est": 5.96,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.05,
+            "team": -0.03,
             "bonus_impact": 0.0,
             "role_perf": -0.01,
             "discipline": -0.0
@@ -33700,14 +33700,14 @@
         "saves": null,
         "bm_total": -1.0,
         "bm_pg": -0.2,
-        "fmv_est": 5.63,
+        "fmv_est": 5.61,
         "ga_90": 0.0,
         "shot_acc_pct": null,
         "conv_pct": null,
-        "mv_est": 5.83,
+        "mv_est": 5.81,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.0,
           "role_perf": -0.04,
           "discipline": -0.07
@@ -33730,13 +33730,13 @@
           "saves": null,
           "bm_total": -1.0,
           "bm_pg": -0.2,
-          "fmv_est": 5.63,
+          "fmv_est": 5.61,
           "tit": 4,
           "sub": 1,
-          "mv_est": 5.83,
+          "mv_est": 5.81,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.0,
             "role_perf": -0.04,
             "discipline": -0.07
@@ -34204,14 +34204,14 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.94,
+        "fmv_est": 5.95,
         "ga_90": 0.0,
         "shot_acc_pct": 0.0,
         "conv_pct": null,
-        "mv_est": 5.94,
+        "mv_est": 5.95,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.05,
+          "team": -0.04,
           "bonus_impact": 0.0,
           "role_perf": -0.01,
           "discipline": -0.0
@@ -34234,13 +34234,13 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.94,
+          "fmv_est": 5.95,
           "tit": 3,
           "sub": 4,
-          "mv_est": 5.94,
+          "mv_est": 5.95,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.05,
+            "team": -0.04,
             "bonus_impact": 0.0,
             "role_perf": -0.01,
             "discipline": -0.0
@@ -35605,11 +35605,11 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.96,
+        "fmv_est": 5.97,
         "ga_90": null,
         "shot_acc_pct": null,
         "conv_pct": null,
-        "mv_est": 5.96,
+        "mv_est": 5.97,
         "mv_breakdown": {
           "base": 6.0,
           "team": -0.02,
@@ -35635,10 +35635,10 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.96,
+          "fmv_est": 5.97,
           "tit": 0,
           "sub": 2,
-          "mv_est": 5.96,
+          "mv_est": 5.97,
           "mv_breakdown": {
             "base": 6.0,
             "team": -0.02,
@@ -37519,14 +37519,14 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.95,
+        "fmv_est": 5.96,
         "ga_90": null,
         "shot_acc_pct": null,
         "conv_pct": null,
-        "mv_est": 5.95,
+        "mv_est": 5.96,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.03,
+          "team": -0.02,
           "bonus_impact": 0.0,
           "role_perf": -0.02,
           "discipline": -0.0
@@ -37549,13 +37549,13 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.95,
+          "fmv_est": 5.96,
           "tit": 0,
           "sub": 1,
-          "mv_est": 5.95,
+          "mv_est": 5.96,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.03,
+            "team": -0.02,
             "bonus_impact": 0.0,
             "role_perf": -0.02,
             "discipline": -0.0
@@ -38032,11 +38032,11 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.93,
+        "fmv_est": 5.92,
         "ga_90": 0.0,
         "shot_acc_pct": 0.0,
         "conv_pct": null,
-        "mv_est": 5.93,
+        "mv_est": 5.92,
         "mv_breakdown": {
           "base": 6.0,
           "team": -0.04,
@@ -38062,10 +38062,10 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.93,
+          "fmv_est": 5.92,
           "tit": 1,
           "sub": 3,
-          "mv_est": 5.93,
+          "mv_est": 5.92,
           "mv_breakdown": {
             "base": 6.0,
             "team": -0.04,
@@ -44166,14 +44166,14 @@
         "saves": null,
         "bm_total": 10.0,
         "bm_pg": 0.62,
-        "fmv_est": 6.72,
+        "fmv_est": 6.71,
         "ga_90": 0.39,
         "shot_acc_pct": 31.8,
         "conv_pct": 42.9,
-        "mv_est": 6.1,
+        "mv_est": 6.09,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.06,
+          "team": -0.07,
           "bonus_impact": 0.13,
           "role_perf": 0.04,
           "discipline": -0.0
@@ -44196,13 +44196,13 @@
           "saves": null,
           "bm_total": 10.0,
           "bm_pg": 0.62,
-          "fmv_est": 6.72,
+          "fmv_est": 6.71,
           "tit": 11,
           "sub": 5,
-          "mv_est": 6.1,
+          "mv_est": 6.09,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.06,
+            "team": -0.07,
             "bonus_impact": 0.13,
             "role_perf": 0.04,
             "discipline": -0.0
@@ -45928,14 +45928,14 @@
         "saves": null,
         "bm_total": 4.0,
         "bm_pg": 0.4,
-        "fmv_est": 6.47,
+        "fmv_est": 6.46,
         "ga_90": 0.36,
         "shot_acc_pct": 30.0,
         "conv_pct": 33.3,
-        "mv_est": 6.07,
+        "mv_est": 6.06,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.13,
           "role_perf": 0.05,
           "discipline": -0.04
@@ -45958,13 +45958,13 @@
           "saves": null,
           "bm_total": 4.0,
           "bm_pg": 0.4,
-          "fmv_est": 6.47,
+          "fmv_est": 6.46,
           "tit": 9,
           "sub": 1,
-          "mv_est": 6.07,
+          "mv_est": 6.06,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.13,
             "role_perf": 0.05,
             "discipline": -0.04
@@ -46528,14 +46528,14 @@
         "saves": null,
         "bm_total": 6.0,
         "bm_pg": 0.38,
-        "fmv_est": 6.44,
+        "fmv_est": 6.43,
         "ga_90": 0.2,
         "shot_acc_pct": 23.1,
         "conv_pct": 66.7,
-        "mv_est": 6.06,
+        "mv_est": 6.05,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.09,
           "role_perf": 0.06,
           "discipline": -0.02
@@ -46558,13 +46558,13 @@
           "saves": null,
           "bm_total": 6.0,
           "bm_pg": 0.38,
-          "fmv_est": 6.44,
+          "fmv_est": 6.43,
           "tit": 16,
           "sub": 0,
-          "mv_est": 6.06,
+          "mv_est": 6.05,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.09,
             "role_perf": 0.06,
             "discipline": -0.02
@@ -47224,14 +47224,14 @@
         "saves": null,
         "bm_total": 8.0,
         "bm_pg": 0.5,
-        "fmv_est": 6.63,
+        "fmv_est": 6.65,
         "ga_90": 0.26,
         "shot_acc_pct": 50.0,
         "conv_pct": 25.0,
-        "mv_est": 6.13,
+        "mv_est": 6.15,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.11,
           "role_perf": 0.08,
           "discipline": -0.0
@@ -47254,13 +47254,13 @@
           "saves": null,
           "bm_total": 8.0,
           "bm_pg": 0.5,
-          "fmv_est": 6.63,
+          "fmv_est": 6.65,
           "tit": 16,
           "sub": 0,
-          "mv_est": 6.13,
+          "mv_est": 6.15,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.11,
             "role_perf": 0.08,
             "discipline": -0.0
@@ -47524,14 +47524,14 @@
         "saves": null,
         "bm_total": 2.5,
         "bm_pg": 0.16,
-        "fmv_est": 6.21,
+        "fmv_est": 6.23,
         "ga_90": 0.07,
         "shot_acc_pct": 45.0,
         "conv_pct": 11.1,
-        "mv_est": 6.05,
+        "mv_est": 6.07,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.04,
           "role_perf": 0.09,
           "discipline": -0.01
@@ -47554,13 +47554,13 @@
           "saves": null,
           "bm_total": 2.5,
           "bm_pg": 0.16,
-          "fmv_est": 6.21,
+          "fmv_est": 6.23,
           "tit": 15,
           "sub": 1,
-          "mv_est": 6.05,
+          "mv_est": 6.07,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.04,
             "role_perf": 0.09,
             "discipline": -0.01
@@ -48724,11 +48724,11 @@
         "saves": null,
         "bm_total": 2.0,
         "bm_pg": 0.22,
-        "fmv_est": 6.25,
+        "fmv_est": 6.24,
         "ga_90": 0.47,
         "shot_acc_pct": 25.0,
         "conv_pct": 0.0,
-        "mv_est": 6.03,
+        "mv_est": 6.02,
         "mv_breakdown": {
           "base": 6.0,
           "team": -0.05,
@@ -48754,10 +48754,10 @@
           "saves": null,
           "bm_total": 2.0,
           "bm_pg": 0.22,
-          "fmv_est": 6.25,
+          "fmv_est": 6.24,
           "tit": 4,
           "sub": 5,
-          "mv_est": 6.03,
+          "mv_est": 6.02,
           "mv_breakdown": {
             "base": 6.0,
             "team": -0.05,
@@ -49992,14 +49992,14 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.98,
+        "fmv_est": 5.97,
         "ga_90": 0.0,
         "shot_acc_pct": 33.3,
         "conv_pct": 0.0,
-        "mv_est": 5.98,
+        "mv_est": 5.97,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.0,
           "role_perf": 0.05,
           "discipline": -0.0
@@ -50022,13 +50022,13 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.98,
+          "fmv_est": 5.97,
           "tit": 12,
           "sub": 3,
-          "mv_est": 5.98,
+          "mv_est": 5.97,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.0,
             "role_perf": 0.05,
             "discipline": -0.0
@@ -50592,14 +50592,14 @@
         "saves": null,
         "bm_total": 5.0,
         "bm_pg": 0.5,
-        "fmv_est": 6.57,
+        "fmv_est": 6.56,
         "ga_90": 0.51,
         "shot_acc_pct": 12.5,
         "conv_pct": 50.0,
-        "mv_est": 6.07,
+        "mv_est": 6.06,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.06,
+          "team": -0.07,
           "bonus_impact": 0.11,
           "role_perf": 0.02,
           "discipline": -0.0
@@ -50622,13 +50622,13 @@
           "saves": null,
           "bm_total": 5.0,
           "bm_pg": 0.5,
-          "fmv_est": 6.57,
+          "fmv_est": 6.56,
           "tit": 7,
           "sub": 3,
-          "mv_est": 6.07,
+          "mv_est": 6.06,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.06,
+            "team": -0.07,
             "bonus_impact": 0.11,
             "role_perf": 0.02,
             "discipline": -0.0
@@ -52188,14 +52188,14 @@
         "saves": null,
         "bm_total": -0.5,
         "bm_pg": -0.04,
-        "fmv_est": 5.95,
+        "fmv_est": 5.97,
         "ga_90": 0.0,
         "shot_acc_pct": 50.0,
         "conv_pct": 0.0,
-        "mv_est": 5.99,
+        "mv_est": 6.01,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.0,
           "role_perf": 0.07,
           "discipline": -0.01
@@ -52218,13 +52218,13 @@
           "saves": null,
           "bm_total": -0.5,
           "bm_pg": -0.04,
-          "fmv_est": 5.95,
+          "fmv_est": 5.97,
           "tit": 12,
           "sub": 0,
-          "mv_est": 5.99,
+          "mv_est": 6.01,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.0,
             "role_perf": 0.07,
             "discipline": -0.01
@@ -54550,14 +54550,14 @@
         "saves": null,
         "bm_total": -0.5,
         "bm_pg": -0.04,
-        "fmv_est": 5.9,
+        "fmv_est": 5.92,
         "ga_90": 0.17,
         "shot_acc_pct": 14.3,
         "conv_pct": 0.0,
-        "mv_est": 5.94,
+        "mv_est": 5.96,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.05,
+          "team": -0.03,
           "bonus_impact": 0.02,
           "role_perf": 0.01,
           "discipline": -0.03
@@ -54580,13 +54580,13 @@
           "saves": null,
           "bm_total": -0.5,
           "bm_pg": -0.04,
-          "fmv_est": 5.9,
+          "fmv_est": 5.92,
           "tit": 7,
           "sub": 5,
-          "mv_est": 5.94,
+          "mv_est": 5.96,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.05,
+            "team": -0.03,
             "bonus_impact": 0.02,
             "role_perf": 0.01,
             "discipline": -0.03
@@ -54882,14 +54882,14 @@
         "saves": null,
         "bm_total": 0.5,
         "bm_pg": 0.05,
-        "fmv_est": 6.01,
+        "fmv_est": 6.0,
         "ga_90": 0.17,
         "shot_acc_pct": 0.0,
         "conv_pct": null,
-        "mv_est": 5.96,
+        "mv_est": 5.95,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.06,
+          "team": -0.07,
           "bonus_impact": 0.03,
           "role_perf": 0.0,
           "discipline": -0.02
@@ -54912,13 +54912,13 @@
           "saves": null,
           "bm_total": 0.5,
           "bm_pg": 0.05,
-          "fmv_est": 6.01,
+          "fmv_est": 6.0,
           "tit": 7,
           "sub": 3,
-          "mv_est": 5.96,
+          "mv_est": 5.95,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.06,
+            "team": -0.07,
             "bonus_impact": 0.03,
             "role_perf": 0.0,
             "discipline": -0.02
@@ -56682,14 +56682,14 @@
         "saves": null,
         "bm_total": 0.5,
         "bm_pg": 0.04,
-        "fmv_est": 6.0,
+        "fmv_est": 6.01,
         "ga_90": 0.22,
         "shot_acc_pct": 22.2,
         "conv_pct": 0.0,
-        "mv_est": 5.96,
+        "mv_est": 5.97,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.03,
+          "team": -0.02,
           "bonus_impact": 0.01,
           "role_perf": -0.01,
           "discipline": -0.01
@@ -56712,13 +56712,13 @@
           "saves": null,
           "bm_total": 0.5,
           "bm_pg": 0.04,
-          "fmv_est": 6.0,
+          "fmv_est": 6.01,
           "tit": 3,
           "sub": 11,
-          "mv_est": 5.96,
+          "mv_est": 5.97,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.03,
+            "team": -0.02,
             "bonus_impact": 0.01,
             "role_perf": -0.01,
             "discipline": -0.01
@@ -57714,14 +57714,14 @@
         "saves": null,
         "bm_total": -2.5,
         "bm_pg": -0.17,
-        "fmv_est": 5.75,
+        "fmv_est": 5.76,
         "ga_90": 0.0,
         "shot_acc_pct": 0.0,
         "conv_pct": null,
-        "mv_est": 5.92,
+        "mv_est": 5.93,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.0,
           "role_perf": 0.04,
           "discipline": -0.06
@@ -57744,13 +57744,13 @@
           "saves": null,
           "bm_total": -2.5,
           "bm_pg": -0.17,
-          "fmv_est": 5.75,
+          "fmv_est": 5.76,
           "tit": 12,
           "sub": 3,
-          "mv_est": 5.92,
+          "mv_est": 5.93,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.0,
             "role_perf": 0.04,
             "discipline": -0.06
@@ -61562,11 +61562,11 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.98,
+        "fmv_est": 5.99,
         "ga_90": null,
         "shot_acc_pct": 100.0,
         "conv_pct": 0.0,
-        "mv_est": 5.98,
+        "mv_est": 5.99,
         "mv_breakdown": {
           "base": 6.0,
           "team": -0.02,
@@ -61592,10 +61592,10 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.98,
+          "fmv_est": 5.99,
           "tit": 0,
           "sub": 2,
-          "mv_est": 5.98,
+          "mv_est": 5.99,
           "mv_breakdown": {
             "base": 6.0,
             "team": -0.02,
@@ -62296,14 +62296,14 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.98,
+        "fmv_est": 5.99,
         "ga_90": 0.0,
         "shot_acc_pct": 100.0,
         "conv_pct": 0.0,
-        "mv_est": 5.98,
+        "mv_est": 5.99,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.03,
+          "team": -0.02,
           "bonus_impact": 0.0,
           "role_perf": 0.02,
           "discipline": -0.0
@@ -62326,13 +62326,13 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.98,
+          "fmv_est": 5.99,
           "tit": 2,
           "sub": 4,
-          "mv_est": 5.98,
+          "mv_est": 5.99,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.03,
+            "team": -0.02,
             "bonus_impact": 0.0,
             "role_perf": 0.02,
             "discipline": -0.0
@@ -62902,14 +62902,14 @@
         "saves": null,
         "bm_total": -0.5,
         "bm_pg": -0.05,
-        "fmv_est": 5.9,
+        "fmv_est": 5.89,
         "ga_90": 0.0,
         "shot_acc_pct": 28.6,
         "conv_pct": 0.0,
-        "mv_est": 5.95,
+        "mv_est": 5.94,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.05,
+          "team": -0.06,
           "bonus_impact": 0.0,
           "role_perf": 0.01,
           "discipline": -0.01
@@ -62932,13 +62932,13 @@
           "saves": null,
           "bm_total": -0.5,
           "bm_pg": -0.05,
-          "fmv_est": 5.9,
+          "fmv_est": 5.89,
           "tit": 5,
           "sub": 5,
-          "mv_est": 5.95,
+          "mv_est": 5.94,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.05,
+            "team": -0.06,
             "bonus_impact": 0.0,
             "role_perf": 0.01,
             "discipline": -0.01
@@ -63113,7 +63113,7 @@
         "mv_est": 5.96,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.02,
+          "team": -0.03,
           "bonus_impact": 0.0,
           "role_perf": -0.01,
           "discipline": -0.0
@@ -63142,7 +63142,7 @@
           "mv_est": 5.96,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.02,
+            "team": -0.03,
             "bonus_impact": 0.0,
             "role_perf": -0.01,
             "discipline": -0.0
@@ -63718,14 +63718,14 @@
         "saves": null,
         "bm_total": -0.5,
         "bm_pg": -0.12,
-        "fmv_est": 5.83,
+        "fmv_est": 5.82,
         "ga_90": 0.0,
         "shot_acc_pct": null,
         "conv_pct": null,
-        "mv_est": 5.95,
+        "mv_est": 5.94,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.02,
+          "team": -0.03,
           "bonus_impact": 0.0,
           "role_perf": -0.01,
           "discipline": -0.02
@@ -63748,13 +63748,13 @@
           "saves": null,
           "bm_total": -0.5,
           "bm_pg": -0.12,
-          "fmv_est": 5.83,
+          "fmv_est": 5.82,
           "tit": 0,
           "sub": 4,
-          "mv_est": 5.95,
+          "mv_est": 5.94,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.02,
+            "team": -0.03,
             "bonus_impact": 0.0,
             "role_perf": -0.01,
             "discipline": -0.02
@@ -64435,11 +64435,11 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.96,
+        "fmv_est": 5.97,
         "ga_90": null,
         "shot_acc_pct": 0.0,
         "conv_pct": null,
-        "mv_est": 5.96,
+        "mv_est": 5.97,
         "mv_breakdown": {
           "base": 6.0,
           "team": -0.02,
@@ -64465,10 +64465,10 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.96,
+          "fmv_est": 5.97,
           "tit": 0,
           "sub": 2,
-          "mv_est": 5.96,
+          "mv_est": 5.97,
           "mv_breakdown": {
             "base": 6.0,
             "team": -0.02,
@@ -65181,11 +65181,11 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.96,
+        "fmv_est": 5.97,
         "ga_90": 0.0,
         "shot_acc_pct": null,
         "conv_pct": null,
-        "mv_est": 5.96,
+        "mv_est": 5.97,
         "mv_breakdown": {
           "base": 6.0,
           "team": -0.02,
@@ -65211,10 +65211,10 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.96,
+          "fmv_est": 5.97,
           "tit": 0,
           "sub": 4,
-          "mv_est": 5.96,
+          "mv_est": 5.97,
           "mv_breakdown": {
             "base": 6.0,
             "team": -0.02,
@@ -67150,14 +67150,14 @@
         "saves": null,
         "bm_total": 19.0,
         "bm_pg": 1.27,
-        "fmv_est": 7.53,
+        "fmv_est": 7.52,
         "ga_90": 0.51,
         "shot_acc_pct": 39.3,
         "conv_pct": 54.5,
-        "mv_est": 6.26,
+        "mv_est": 6.25,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.08,
           "bonus_impact": 0.23,
           "role_perf": 0.09,
           "discipline": -0.0
@@ -67180,13 +67180,13 @@
           "saves": null,
           "bm_total": 19.0,
           "bm_pg": 1.27,
-          "fmv_est": 7.53,
+          "fmv_est": 7.52,
           "tit": 14,
           "sub": 1,
-          "mv_est": 6.26,
+          "mv_est": 6.25,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.08,
             "bonus_impact": 0.23,
             "role_perf": 0.09,
             "discipline": -0.0
@@ -68624,14 +68624,14 @@
         "saves": null,
         "bm_total": 15.0,
         "bm_pg": 0.94,
-        "fmv_est": 7.09,
+        "fmv_est": 7.11,
         "ga_90": 0.49,
         "shot_acc_pct": 33.3,
         "conv_pct": 62.5,
-        "mv_est": 6.15,
+        "mv_est": 6.17,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.19,
           "role_perf": 0.06,
           "discipline": -0.02
@@ -68654,13 +68654,13 @@
           "saves": null,
           "bm_total": 15.0,
           "bm_pg": 0.94,
-          "fmv_est": 7.09,
+          "fmv_est": 7.11,
           "tit": 15,
           "sub": 1,
-          "mv_est": 6.15,
+          "mv_est": 6.17,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.19,
             "role_perf": 0.06,
             "discipline": -0.02
@@ -71158,14 +71158,14 @@
         "saves": null,
         "bm_total": 6.0,
         "bm_pg": 0.75,
-        "fmv_est": 6.84,
+        "fmv_est": 6.85,
         "ga_90": 0.45,
         "shot_acc_pct": 36.4,
         "conv_pct": 50.0,
-        "mv_est": 6.09,
+        "mv_est": 6.1,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.05,
+          "team": -0.04,
           "bonus_impact": 0.11,
           "role_perf": 0.03,
           "discipline": -0.0
@@ -71188,13 +71188,13 @@
           "saves": null,
           "bm_total": 6.0,
           "bm_pg": 0.75,
-          "fmv_est": 6.84,
+          "fmv_est": 6.85,
           "tit": 5,
           "sub": 3,
-          "mv_est": 6.09,
+          "mv_est": 6.1,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.05,
+            "team": -0.04,
             "bonus_impact": 0.11,
             "role_perf": 0.03,
             "discipline": -0.0
@@ -72670,14 +72670,14 @@
         "saves": null,
         "bm_total": 2.0,
         "bm_pg": 0.2,
-        "fmv_est": 6.19,
+        "fmv_est": 6.18,
         "ga_90": 0.47,
         "shot_acc_pct": 33.3,
         "conv_pct": 0.0,
-        "mv_est": 5.99,
+        "mv_est": 5.98,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.04,
+          "team": -0.05,
           "bonus_impact": 0.04,
           "role_perf": -0.01,
           "discipline": -0.0
@@ -72700,13 +72700,13 @@
           "saves": null,
           "bm_total": 2.0,
           "bm_pg": 0.2,
-          "fmv_est": 6.19,
+          "fmv_est": 6.18,
           "tit": 4,
           "sub": 6,
-          "mv_est": 5.99,
+          "mv_est": 5.98,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.04,
+            "team": -0.05,
             "bonus_impact": 0.04,
             "role_perf": -0.01,
             "discipline": -0.0
@@ -73040,14 +73040,14 @@
         "saves": null,
         "bm_total": 4.0,
         "bm_pg": 0.29,
-        "fmv_est": 6.28,
+        "fmv_est": 6.3,
         "ga_90": 0.28,
         "shot_acc_pct": 33.3,
         "conv_pct": 12.5,
-        "mv_est": 5.99,
+        "mv_est": 6.01,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.07,
+          "team": -0.05,
           "bonus_impact": 0.08,
           "role_perf": 0.04,
           "discipline": -0.06
@@ -73070,13 +73070,13 @@
           "saves": null,
           "bm_total": 4.0,
           "bm_pg": 0.29,
-          "fmv_est": 6.28,
+          "fmv_est": 6.3,
           "tit": 12,
           "sub": 2,
-          "mv_est": 5.99,
+          "mv_est": 6.01,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.07,
+            "team": -0.05,
             "bonus_impact": 0.08,
             "role_perf": 0.04,
             "discipline": -0.06
@@ -74419,7 +74419,7 @@
         "mv_est": 5.93,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.04,
+          "team": -0.05,
           "bonus_impact": 0.0,
           "role_perf": -0.01,
           "discipline": -0.02
@@ -74448,7 +74448,7 @@
           "mv_est": 5.93,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.04,
+            "team": -0.05,
             "bonus_impact": 0.0,
             "role_perf": -0.01,
             "discipline": -0.02
@@ -76102,11 +76102,11 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.96,
+        "fmv_est": 5.97,
         "ga_90": 0.0,
         "shot_acc_pct": 50.0,
         "conv_pct": 0.0,
-        "mv_est": 5.96,
+        "mv_est": 5.97,
         "mv_breakdown": {
           "base": 6.0,
           "team": -0.02,
@@ -76132,10 +76132,10 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.96,
+          "fmv_est": 5.97,
           "tit": 1,
           "sub": 4,
-          "mv_est": 5.96,
+          "mv_est": 5.97,
           "mv_breakdown": {
             "base": 6.0,
             "team": -0.02,
@@ -76274,14 +76274,14 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.95,
+        "fmv_est": 5.94,
         "ga_90": null,
         "shot_acc_pct": null,
         "conv_pct": null,
-        "mv_est": 5.95,
+        "mv_est": 5.94,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.02,
+          "team": -0.03,
           "bonus_impact": 0.0,
           "role_perf": -0.03,
           "discipline": -0.0
@@ -76304,13 +76304,13 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.95,
+          "fmv_est": 5.94,
           "tit": 0,
           "sub": 1,
-          "mv_est": 5.95,
+          "mv_est": 5.94,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.02,
+            "team": -0.03,
             "bonus_impact": 0.0,
             "role_perf": -0.03,
             "discipline": -0.0
@@ -76414,14 +76414,14 @@
         "saves": null,
         "bm_total": 0.0,
         "bm_pg": 0.0,
-        "fmv_est": 5.95,
+        "fmv_est": 5.94,
         "ga_90": null,
         "shot_acc_pct": null,
         "conv_pct": null,
-        "mv_est": 5.95,
+        "mv_est": 5.94,
         "mv_breakdown": {
           "base": 6.0,
-          "team": -0.02,
+          "team": -0.03,
           "bonus_impact": 0.0,
           "role_perf": -0.03,
           "discipline": -0.0
@@ -76444,13 +76444,13 @@
           "saves": null,
           "bm_total": 0.0,
           "bm_pg": 0.0,
-          "fmv_est": 5.95,
+          "fmv_est": 5.94,
           "tit": 0,
           "sub": 1,
-          "mv_est": 5.95,
+          "mv_est": 5.94,
           "mv_breakdown": {
             "base": 6.0,
-            "team": -0.02,
+            "team": -0.03,
             "bonus_impact": 0.0,
             "role_perf": -0.03,
             "discipline": -0.0
